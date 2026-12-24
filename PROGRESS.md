@@ -242,6 +242,51 @@ round and confirmed the 1136px-wide, 10-word layout had no overlaps at
 desktop width (1280px) and no console errors, alongside the earlier
 375px/1280px passes from Phases 2–4.
 
+## Post-v1: Correct/wrong feedback (confetti, sound, 2s popup)
+
+Added at the user's request after Phase 5: a visually prominent result on
+every answer, not just the small text already in the round-end card.
+
+- `components/Confetti.jsx`: a burst of 28 randomly-coloured, randomly-timed
+  pieces on a correct answer, pure CSS animation, `aria-hidden` since it's
+  decorative.
+- `components/AnswerFeedback.jsx`: a full-screen overlay showing a large
+  "Correct!"/"Wrong!" with a ✓/✗ icon, visible for a fixed 2000ms, then
+  calls back to clear itself. `role="status"`/`aria-live="assertive"` for
+  screen reader users.
+- `hooks/useSound.js`: `correct`/`wrong` now play the user-supplied
+  `public/sfx/tada.mp3`/`boo.mp3` files instead of synthesised tones (tick,
+  buzz and fanfare are unchanged, still Web Audio API). This is a
+  deliberate, explicit exception to design.md section 8's "no audio files"
+  — the user asked for these specific files by name mid-session.
+- `components/GameRound.jsx`: triggers the feedback overlay in the same
+  places it already called `sound.correct()`/`sound.wrong()`.
+
+### Bug found and fixed: feedback was easy to miss and could visually clash with the word cloud
+
+The user has a deaf student in mind for this feature, so the visual cue
+carries the full weight that sound normally would — it can't be "mostly
+fine, there's also a sound." Reported two problems after trying it: the
+wrong popup could partially overlap/blend with word-cloud text still
+showing behind it, and the correct popup "did not show" at all.
+
+Investigated by reproducing both in the browser. The component logic was
+firing correctly in both cases (confirmed via direct DOM/computed-style
+inspection, not just visual inspection — screenshots kept missing the 2
+second window due to this tool's own round-trip latency, which is a
+separate, harmless testing artifact, not an app bug). The real issue was
+design: the overlay had no backdrop, so it was just large text floating
+directly over a busy, scattered word cloud — easy for it to visually blend
+with or sit oddly next to revealed words, and easy to miss if you looked
+away for even a moment, since there was nothing to visually announce "a
+distinct thing just happened" independent of the text itself.
+
+Fixed by adding a dimming backdrop (`rgb(5 10 24 / 0.78)`) behind the
+message box, and a large ✓/✗ icon alongside the text so the signal doesn't
+depend on reading speed or colour alone. Verified via computed styles that
+both variants render with the correct backdrop, box colour, icon and text,
+and confirmed the correct-answer confetti renders (28 pieces) alongside it.
+
 ## Version 1 scope — complete
 
 All of design.md section 1's "in version 1" list is built: solo play, JSON

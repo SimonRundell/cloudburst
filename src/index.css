@@ -448,6 +448,88 @@ kbd {
   gap: var(--space-4);
 }
 
+/* Answer feedback and confetti */
+
+.answer-feedback {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  background: rgb(5 10 24 / 0.78);
+}
+
+.answer-feedback__text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-2xl);
+  font-weight: bold;
+  line-height: 1;
+  padding: var(--space-8) var(--space-12);
+  border: var(--border-width) solid var(--colour-text);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  animation: answer-feedback-pop var(--duration-base) var(--ease);
+}
+
+.answer-feedback__icon {
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.answer-feedback--correct .answer-feedback__text {
+  background: var(--colour-success);
+  color: var(--colour-text);
+}
+
+.answer-feedback--wrong .answer-feedback__text {
+  background: var(--colour-accent);
+  color: var(--colour-text);
+}
+
+@keyframes answer-feedback-pop {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.confetti {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.confetti__piece {
+  position: absolute;
+  top: -5%;
+  width: 10px;
+  height: 14px;
+  opacity: 0;
+  animation-name: confetti-fall;
+  animation-timing-function: ease-in;
+  animation-fill-mode: forwards;
+}
+
+@keyframes confetti-fall {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--confetti-drift), 90vh) rotate(var(--confetti-rotate));
+    opacity: 0;
+  }
+}
+
 /* Editor page */
 
 .editor-page {

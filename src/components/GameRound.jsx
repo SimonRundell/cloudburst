@@ -3,12 +3,13 @@
  * scoring, then reports the result so the parent `Game` page can move on to
  * the next puzzle or finish the game.
  */
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useGameRound } from '../hooks/useGameRound.js';
 import { useSpaceBuzzer } from '../hooks/useSpaceBuzzer.js';
 import WordCloud from './WordCloud.jsx';
 import AnswerBox from './AnswerBox.jsx';
 import ScoreBar from './ScoreBar.jsx';
+import AnswerFeedback from './AnswerFeedback.jsx';
 
 /**
  * @param {object} props
@@ -36,6 +37,7 @@ export default function GameRound({
   const finishedRef = useRef(false);
   const lastRevealedRef = useRef(0);
   const lastWrongRef = useRef(0);
+  const [feedback, setFeedback] = useState(null);
 
   useSpaceBuzzer({
     active: round.phase === 'revealing' || round.phase === 'grace',
@@ -53,6 +55,7 @@ export default function GameRound({
     if (round.wrongGuesses > lastWrongRef.current) {
       lastWrongRef.current = round.wrongGuesses;
       sound.wrong();
+      setFeedback('wrong');
     }
   }, [round.wrongGuesses, sound]);
 
@@ -61,6 +64,7 @@ export default function GameRound({
     if (round.phase === 'solved') {
       finishedRef.current = true;
       sound.correct();
+      setFeedback('correct');
       onFinish({
         puzzleId: puzzle.id,
         category: puzzle.category,
@@ -90,6 +94,8 @@ export default function GameRound({
 
   return (
     <div className="game-page">
+      {feedback && <AnswerFeedback type={feedback} onDone={() => setFeedback(null)} />}
+
       <ScoreBar
         category={puzzle.category}
         puzzleNumber={puzzleNumber}

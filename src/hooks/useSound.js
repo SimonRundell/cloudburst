@@ -1,11 +1,29 @@
 /**
- * Game sound effects generated with the Web Audio API, so there are no audio
- * files to ship. Audio only starts after a user gesture (handled by the
- * caller triggering the first play from a click or keydown), and the mute
- * setting is persisted through `scoreService`.
+ * Game sound effects. The tick and buzz are generated with the Web Audio
+ * API, so there are no files for those. Correct and wrong play the supplied
+ * `public/sfx/tada.mp3` and `public/sfx/boo.mp3`. Audio only starts after a
+ * user gesture (handled by the caller triggering the first play from a
+ * click or keydown), and the mute setting is persisted through
+ * `scoreService`.
  */
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { getSettings, saveSettings } from '../services/scoreService.js';
+
+/**
+ * Play an audio file from `public/`, restarting it if it's already playing.
+ * @param {string} path - Path to the audio file, relative to the site root.
+ * @returns {void}
+ */
+function playFile(path) {
+  try {
+    const audio = new Audio(path);
+    audio.play().catch(() => {
+      // Playback blocked (e.g. no user gesture yet); the game still plays.
+    });
+  } catch {
+    // Audio unavailable; the game still plays without sound.
+  }
+}
 
 /**
  * Lazily create (or reuse) a single shared AudioContext.
@@ -101,23 +119,13 @@ export function useSound() {
     [play]
   );
 
-  const correct = useCallback(
-    () =>
-      play((ctx) => {
-        playTone(ctx, { frequency: 523.25, durationMs: 120, gain: 0.15 });
-        playTone(ctx, { frequency: 659.25, durationMs: 160, gain: 0.15, startAt: 0.1 });
-        playTone(ctx, { frequency: 783.99, durationMs: 220, gain: 0.15, startAt: 0.2 });
-      }),
-    [play]
-  );
+  const correct = useCallback(() => {
+    if (!muted) playFile('/sfx/tada.mp3');
+  }, [muted]);
 
-  const wrong = useCallback(
-    () =>
-      play((ctx) =>
-        playTone(ctx, { frequency: 110, durationMs: 220, type: 'sawtooth', gain: 0.12 })
-      ),
-    [play]
-  );
+  const wrong = useCallback(() => {
+    if (!muted) playFile('/sfx/boo.mp3');
+  }, [muted]);
 
   const fanfare = useCallback(
     () =>
