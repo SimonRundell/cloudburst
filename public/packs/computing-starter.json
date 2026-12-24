@@ -9,8 +9,8 @@
       "answer": "Router",
       "aliases": [],
       "strict": false,
-      "words": ["Network", "Hardware", "Box", "Lights", "Signal", "Packets",
-                "Wi-Fi", "Address", "Gateway", "Forwards"]
+      "words": ["Network", "Hardware box", "Blinking lights", "Signal", "Packets",
+                "Wi-Fi", "IP address", "Gateway", "Forwards traffic", "Home broadband"]
     },
     {
       "id": "sql-injection",
@@ -18,7 +18,7 @@
       "answer": "SQL Injection",
       "aliases": ["SQLi"],
       "strict": true,
-      "words": ["Form", "Input", "Database", "Query", "Attacker",
+      "words": ["Login form", "User input", "Database", "Query", "Attacker",
                 "Apostrophe", "Statement", "Unvalidated", "Bypass", "Drop table"]
     },
     {
@@ -27,8 +27,8 @@
       "answer": "Recursion",
       "aliases": [],
       "strict": false,
-      "words": ["Function", "Calls itself", "Base case", "Stack", "Repeats",
-                "Smaller problem", "Loop alternative", "Factorial", "Depth", "Return"]
+      "words": ["Function", "Calls itself", "Base case", "Call stack", "Repeats",
+                "Smaller problem", "Loop alternative", "Factorial", "Depth", "Return value"]
     },
     {
       "id": "https",
@@ -36,8 +36,44 @@
       "answer": "HTTPS",
       "aliases": [],
       "strict": true,
-      "words": ["Protocol", "Browser", "Padlock", "Certificate", "Secure",
-                "Encrypted", "Port 443", "Handshake", "Trust", "Web"]
+      "words": ["Protocol", "Browser", "Padlock icon", "Certificate", "Secure",
+                "Encrypted", "Port 443", "Handshake", "Trust", "Web address"]
+    },
+    {
+      "id": "firewall",
+      "category": "Computing",
+      "answer": "Firewall",
+      "aliases": [],
+      "strict": false,
+      "words": ["Network security", "Barrier", "Rules list", "Packet filter", "Blocks traffic",
+                "Hardware or software", "Perimeter", "Inbound", "Outbound", "Trusted zone"]
+    },
+    {
+      "id": "binary",
+      "category": "Computing",
+      "answer": "Binary",
+      "aliases": [],
+      "strict": false,
+      "words": ["Digital", "Base two", "Switches", "On or off", "Bits",
+                "Byte", "Zeros", "Ones", "Computer language", "Data storage"]
+    },
+    {
+      "id": "algorithm",
+      "category": "Computing",
+      "answer": "Algorithm",
+      "aliases": [],
+      "strict": false,
+      "words": ["Steps", "Instructions", "Flowchart", "Pseudocode", "Input",
+                "Output", "Logic", "Problem solving", "Sequence", "Recipe"]
+    },
+    {
+      "id": "phishing",
+      "category": "Computing",
+      "answer": "Phishing",
+      "aliases": [],
+      "strict": true,
+      "words": ["Email scam", "Fake link", "Password theft", "Spoofed sender", "Urgency",
+                "Suspicious attachment", "Social engineering", "Fraud", "Click bait", "Impersonation"]
     }
   ]
 }

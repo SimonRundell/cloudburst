@@ -38,6 +38,106 @@
       "strict": false,
       "words": ["Mogwai", "Pet shop", "Midnight", "Water", "Bright light",
                 "Stripe", "Gizmo", "Blender", "Microwave", "Chinatown"]
+    },
+    {
+      "id": "die-hard",
+      "category": "Film",
+      "answer": "Die Hard",
+      "aliases": [],
+      "strict": false,
+      "words": ["Los Angeles", "Office party", "Skyscraper", "Barefoot", "Vents",
+                "Terrorists", "Vest", "Yippee-ki-yay", "John McClane", "Nakatomi Plaza"]
+    },
+    {
+      "id": "its-a-wonderful-life",
+      "category": "Film",
+      "answer": "It's a Wonderful Life",
+      "aliases": [],
+      "strict": false,
+      "words": ["Bridge", "Guardian angel", "Bedford Falls", "Wish", "Building society",
+                "Bell rings", "Black and white", "George Bailey", "Clarence", "Zuzu's petals"]
+    },
+    {
+      "id": "a-christmas-carol",
+      "category": "Film",
+      "answer": "A Christmas Carol",
+      "aliases": [],
+      "strict": false,
+      "words": ["Miser", "Chains", "Counting house", "Three spirits", "Candlelit",
+                "Humbug", "Clerk", "Tiny Tim", "Victorian London", "Scrooge"]
+    },
+    {
+      "id": "the-muppet-christmas-carol",
+      "category": "Film",
+      "answer": "The Muppet Christmas Carol",
+      "aliases": ["Muppet Christmas Carol"],
+      "strict": false,
+      "words": ["Puppets", "Narrator pig", "Frog clerk", "Counting house", "Three spirits",
+                "Humbug", "Singing", "Felt characters", "Kermit", "Gonzo narrates"]
+    },
+    {
+      "id": "christmas-vacation",
+      "category": "Film",
+      "answer": "National Lampoon's Christmas Vacation",
+      "aliases": ["Christmas Vacation"],
+      "strict": false,
+      "words": ["Lights", "Cousin Eddie", "Fuse box", "Turkey", "Squirrel",
+                "Sledging", "Suburban house", "Relatives", "Griswold", "Office bonus"]
+    },
+    {
+      "id": "nightmare-before-christmas",
+      "category": "Film",
+      "answer": "The Nightmare Before Christmas",
+      "aliases": ["Nightmare Before Christmas"],
+      "strict": false,
+      "words": ["Stop motion", "Pumpkin King", "Spiral hill", "Ragdoll", "Present sacks",
+                "Bone-shaped", "Skeleton", "Halloween Town", "Jack Skellington", "Sandy Claws"]
+    },
+    {
+      "id": "miracle-on-34th-street",
+      "category": "Film",
+      "answer": "Miracle on 34th Street",
+      "aliases": [],
+      "strict": false,
+      "words": ["Parade", "Department store", "Courtroom", "Letters", "Post office",
+                "White beard", "Skeptical mother", "Kris Kringle", "Macy's", "Real Santa"]
+    },
+    {
+      "id": "love-actually",
+      "category": "Film",
+      "answer": "Love Actually",
+      "aliases": [],
+      "strict": false,
+      "words": ["Airport arrivals", "Cue cards", "Prime minister", "Interlocking stories",
+                "Nativity play", "Number one single", "Lobster", "Portuguese housekeeper",
+                "Downing Street", "Billy Mack"]
+    },
+    {
+      "id": "the-grinch",
+      "category": "Film",
+      "answer": "The Grinch",
+      "aliases": ["How the Grinch Stole Christmas"],
+      "strict": false,
+      "words": ["Cave", "Whoville", "Small heart", "Green fur", "Stolen presents",
+                "Sleigh down chimney", "Dog named Max", "Grouchy", "Mount Crumpit", "Roast beast"]
+    },
+    {
+      "id": "arthur-christmas",
+      "category": "Film",
+      "answer": "Arthur Christmas",
+      "aliases": [],
+      "strict": false,
+      "words": ["North Pole base", "High-tech sleigh", "Forgotten present", "Reindeer sleigh",
+                "Youngest son", "Grandsanta", "Elves", "Wrapping paper", "Mission control", "Bicycle"]
+    },
+    {
+      "id": "klaus",
+      "category": "Film",
+      "answer": "Klaus",
+      "aliases": [],
+      "strict": false,
+      "words": ["Postman", "Feuding town", "Remote island", "Toymaker", "Letters to send",
+                "Chimney deliveries", "Animated", "Fishermen", "Woodcutter", "Lighthouse"]
     }
   ]
 }

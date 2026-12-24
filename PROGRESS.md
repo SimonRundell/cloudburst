@@ -164,11 +164,88 @@ pack; exported it, discarded the draft, re-imported the exported file, and
 confirmed the puzzles and the reordered words came back unchanged — the
 "exported pack imports and plays unchanged" requirement.
 
-## Next: Phase 5
+## Phase 5: Content, theme, branding, accessibility, deployment — done
 
-Fact-checked content (15 Christmas films, 15 books, 8 computing-starter
-puzzles replacing today's placeholders) listed in `CONTENT.md`; branding
-(`cmFloatAd.jsx`, CC and Buy Me a Coffee graphics, favicon); an
-`accessibility-review` pass; and the deployment files (`.htaccess` for
-`.config.json` protection and the SPA fallback). Done when `npm run build`
-output works under Apache.
+- Replaced the placeholder packs with the full fact-checked content from
+  design.md section 6.1: 15 Christmas films, 15 books, 8 computing-starter
+  puzzles (`public/packs/*.json`), all listed in `CONTENT.md` for review.
+  Every puzzle passes `lib/validatePack.js` (checked with a one-off script,
+  not just eyeballed). `SQL Injection`, `HTTPS` and `Phishing` are `strict`,
+  since a one-letter slip changes their meaning.
+- Branding: copied `cmFloatAd.jsx` and the CC/Buy Me a Coffee PNGs from
+  `E:\` (the paths in CLAUDE.md point at a different user profile on this
+  machine — noted directly in this project's CLAUDE.md so future sessions
+  here don't hit the same dead end). Generated `public/favicon.png`
+  programmatically (a gold starburst on night-blue, built with a small
+  Node/zlib script since no source favicon existed for this project) rather
+  than leaving the default Vite icon.
+- Footer with the CC licence graphic (linking to the full licence text) and
+  a Buy Me a Coffee link, plus the floating branding badge on every page.
+- Manual accessibility pass (the `design:accessibility-review` skill named
+  in this project's CLAUDE.md isn't actually installed in this environment,
+  so this was done by hand against the Accessibility minimums list):
+  measured contrast ratios for every colour pairing actually used in the
+  UI. `--colour-danger` (used for the wrong-guess hint and editor
+  validation errors) was 4.40:1 on the page background and 3.95:1 on card
+  surfaces — both under the 4.5:1 minimum for normal text. Replaced it with
+  `#fe666d`, which clears 4.5:1 against both backgrounds. Added
+  `aria-label`s to the repeated "Play" links (home page) and the puzzle
+  list's move/delete buttons (editor) so screen reader users navigating by
+  link/button list get "Play Christmas Films" instead of three identical
+  "Play"s.
+- `public/.htaccess`: blocks `.config.json`, lets real files/`/api/*`
+  resolve normally, falls back to `index.html` for client-side routes.
+  Confirmed it lands in `dist/` after `npm run build`.
+- Ran `react-doctor`: fixed a real one (`useSound`'s `toggleMuted` called
+  the `saveSettings` side effect inside a `setState` updater, which could
+  double-fire under React 18 Strict Mode double-invoking) and converted the
+  editor's test-play overlay from a custom `<div>` to a native `<dialog>`
+  (built-in focus trap, backdrop, and Escape-to-close). Reviewed the
+  remaining findings and kept the code as-is: `GameRound`'s
+  effect-notifies-parent pattern is how the `solved`/`expired` terminal
+  states (one of which fires from an internal timer, not a user action)
+  reach the parent without threading callbacks into the reducer;
+  `PuzzleForm`'s array-index keys are safe because `lib/validatePack.js`
+  already forbids duplicate words, and a stable per-word id would mean
+  changing the pack JSON schema that design.md section 6 fixes as a plain
+  string array; and the editor's autosave-on-change effect is the
+  textbook-correct use of `useEffect` for syncing to `localStorage`, not
+  "event logic".
+
+### Bugs found and fixed during this phase
+
+1. **Giveaway word in content**: "Factory gates" as a clue word for
+   *Charlie and the Chocolate Factory* contained the answer's own
+   significant word ("factory"), which `validatePack.js` is specifically
+   designed to catch — caught by running the validator against all three
+   packs rather than assuming the hand-written content was clean. Changed
+   to "Iron gates".
+2. **`npm run build` (production) failed** with a CSS parse error from a
+   stray `background` property with no value, which only surfaced once
+   `lightningcss`'s minifier ran — the earlier `--mode development` builds
+   used throughout Phases 1–4 don't minify CSS, so this had been silently
+   broken. This is why the Phase 5 "done when" criterion specifically
+   checks a real production build, not just the dev-mode one used for fast
+   iteration.
+3. A React "change in the order of Hooks" warning appeared on `Home` after
+   editing `useSound.js` mid-session; traced it to stale Fast Refresh state
+   in the long-lived dev server rather than a real bug — confirmed clean
+   (zero console errors) on a freshly started dev server and a fresh
+   browser tab, both before and after a full gameplay round.
+
+### Smoke testing
+
+Fresh `npm run build` (production, not dev mode) plus `npm run preview`:
+played a full Christmas Films round end to end on the built output.
+Separately, on a freshly restarted dev server, played a Computing Starter
+round and confirmed the 1136px-wide, 10-word layout had no overlaps at
+desktop width (1280px) and no console errors, alongside the earlier
+375px/1280px passes from Phases 2–4.
+
+## Version 1 scope — complete
+
+All of design.md section 1's "in version 1" list is built: solo play, JSON
+puzzle packs, browser-stored scores and bests, muteable sound, an editor
+with import/export, and a service layer ready for a future PHP/MySQL
+backend swap. `npm run build` output is ready to deploy under Apache
+(Hostinger or DreamHost) as a static site with `public/.htaccess` in place.

@@ -61,6 +61,17 @@ export default function Editor() {
   const [testingPuzzle, setTestingPuzzle] = useState(null);
   const [saveMessage, setSaveMessage] = useState('');
   const fileInputRef = useRef(null);
+  const testDialogRef = useRef(null);
+
+  useEffect(() => {
+    const dialog = testDialogRef.current;
+    if (!dialog) return;
+    if (testingPuzzle && !dialog.open) {
+      dialog.showModal();
+    } else if (!testingPuzzle && dialog.open) {
+      dialog.close();
+    }
+  }, [testingPuzzle]);
 
   useEffect(() => {
     listPacks().then(setAvailablePacks);
@@ -233,16 +244,38 @@ export default function Editor() {
           <ul>
             {pack.puzzles.map((puzzle, index) => (
               <li key={puzzle.id} className={index === selectedIndex ? 'is-selected' : ''}>
-                <button type="button" className="editor-page__puzzle-select" onClick={() => setSelectedIndex(index)}>
+                <button
+                  type="button"
+                  className="editor-page__puzzle-select"
+                  onClick={() => setSelectedIndex(index)}
+                  aria-current={index === selectedIndex ? 'true' : undefined}
+                >
                   {puzzle.answer || '(no answer yet)'}
                 </button>
-                <button type="button" className="btn btn--secondary" onClick={() => movePuzzle(index, -1)} disabled={index === 0} aria-label="Move puzzle up">
+                <button
+                  type="button"
+                  className="btn btn--secondary"
+                  onClick={() => movePuzzle(index, -1)}
+                  disabled={index === 0}
+                  aria-label={`Move "${puzzle.answer || 'this puzzle'}" up`}
+                >
                   ↑
                 </button>
-                <button type="button" className="btn btn--secondary" onClick={() => movePuzzle(index, 1)} disabled={index === pack.puzzles.length - 1} aria-label="Move puzzle down">
+                <button
+                  type="button"
+                  className="btn btn--secondary"
+                  onClick={() => movePuzzle(index, 1)}
+                  disabled={index === pack.puzzles.length - 1}
+                  aria-label={`Move "${puzzle.answer || 'this puzzle'}" down`}
+                >
                   ↓
                 </button>
-                <button type="button" className="btn btn--danger" onClick={() => deletePuzzle(index)} aria-label="Delete puzzle">
+                <button
+                  type="button"
+                  className="btn btn--danger"
+                  onClick={() => deletePuzzle(index)}
+                  aria-label={`Delete "${puzzle.answer || 'this puzzle'}"`}
+                >
                   Delete
                 </button>
               </li>
@@ -295,8 +328,8 @@ export default function Editor() {
         </div>
       </div>
 
-      {testingPuzzle && (
-        <div className="editor-page__test-overlay" role="dialog" aria-label="Test play">
+      <dialog ref={testDialogRef} className="editor-page__test-dialog" aria-label="Test play" onClose={() => setTestingPuzzle(null)}>
+        {testingPuzzle && (
           <div className="editor-page__test-panel">
             <GameRound
               key={testingPuzzle.id}
@@ -313,8 +346,8 @@ export default function Editor() {
               Close test play
             </button>
           </div>
-        </div>
-      )}
+        )}
+      </dialog>
     </div>
   );
 }

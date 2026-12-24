@@ -18,7 +18,7 @@ export default function PackCard({ id, title, best }) {
       <p className="pack-card__best">
         {best != null ? `Personal best: ${best}` : 'Not played yet'}
       </p>
-      <Link className="btn pack-card__play" to={`/play/${id}`}>
+      <Link className="btn pack-card__play" to={`/play/${id}`} aria-label={`Play ${title}`}>
         Play
       </Link>
     </div>

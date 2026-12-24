@@ -26,6 +26,24 @@ Local development uses Laragon (Apache on `localhost:80`) if a PHP/MySQL
 backend is added later; for now this is a static front end with JSON puzzle
 packs under `public/packs/`.
 
+## Content
+
+Three packs ship out of the box: Christmas Films (15 puzzles), Books (15)
+and Computing Starter (8), proving the same engine runs a revision pack
+with no code changes. See [CONTENT.md](CONTENT.md) for every puzzle's
+answer and clue words, or `/editor` in the app to create or edit packs.
+
+## Deployment
+
+```bash
+npm run build
+```
+
+Upload the contents of `dist/` to an Apache host (e.g. Hostinger or
+DreamHost) as a static site. `public/.htaccess` is copied into `dist/` and
+blocks `.config.json` from being served while falling back to `index.html`
+for client-side routes.
+
 ## Licence
 
 Released under **Creative Commons Attribution-NonCommercial-ShareAlike 4.0

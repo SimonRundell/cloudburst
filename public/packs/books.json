@@ -18,7 +18,7 @@
       "answer": "Charlie and the Chocolate Factory",
       "aliases": [],
       "strict": false,
-      "words": ["Poverty", "Golden ticket", "Newspaper", "Factory gates", "River of chocolate",
+      "words": ["Poverty", "Golden ticket", "Newspaper", "Iron gates", "River of sweets",
                 "Oompa Loompa", "Television", "Squirrels", "Glass elevator", "Wonka"]
     },
     {
@@ -38,6 +38,105 @@
       "strict": false,
       "words": ["Deep wood", "Mouse", "Fox", "Owl", "Snake", "Terrible teeth",
                 "Terrible claws", "Logpile house", "Purple prickles", "Walk"]
+    },
+    {
+      "id": "matilda",
+      "category": "Book",
+      "answer": "Matilda",
+      "aliases": [],
+      "strict": false,
+      "words": ["Neglected", "Library card", "Chokey", "Headmistress", "Newt",
+                "Telekinesis", "Genius", "Miss Honey", "Trunchbull", "Hammer throw"]
+    },
+    {
+      "id": "the-bfg",
+      "category": "Book",
+      "answer": "The BFG",
+      "aliases": [],
+      "strict": false,
+      "words": ["Orphanage window", "Cloak", "Snozzcumber", "Dream jar", "Frobscottle",
+                "Buckingham Palace", "Sophie", "Man-eating", "Trumpet", "Whizzpopping"]
+    },
+    {
+      "id": "alices-adventures-in-wonderland",
+      "category": "Book",
+      "answer": "Alice's Adventures in Wonderland",
+      "aliases": ["Alice in Wonderland"],
+      "strict": false,
+      "words": ["Pocket watch", "Rabbit hole", "Shrinking potion", "Tea party",
+                "Playing cards", "Grinning cat", "Croquet", "Mad Hatter", "Queen of Hearts", "White Rabbit"]
+    },
+    {
+      "id": "charlottes-web",
+      "category": "Book",
+      "answer": "Charlotte's Web",
+      "aliases": [],
+      "strict": false,
+      "words": ["Farm", "Barn", "Runt", "Spider", "Silk writing", "Fair",
+                "Friendship", "Some Pig", "Templeton", "Wilbur"]
+    },
+    {
+      "id": "lion-witch-wardrobe",
+      "category": "Book",
+      "answer": "The Lion, the Witch and the Wardrobe",
+      "aliases": ["Lion, the Witch and the Wardrobe"],
+      "strict": false,
+      "words": ["Professor's house", "Fur coats", "Always winter", "Turkish delight",
+                "Ice queen", "Talking beavers", "Four children", "Stone table", "Aslan", "Narnia"]
+    },
+    {
+      "id": "goodnight-mister-tom",
+      "category": "Book",
+      "answer": "Goodnight Mister Tom",
+      "aliases": [],
+      "strict": false,
+      "words": ["Evacuee", "Village", "Air raid", "Allotment", "Piano",
+                "Grief", "Friendship", "London return", "Sammy the dog", "World War Two"]
+    },
+    {
+      "id": "war-horse",
+      "category": "Book",
+      "answer": "War Horse",
+      "aliases": [],
+      "strict": false,
+      "words": ["Farm", "Auction", "Devon", "Trenches", "No man's land",
+                "Barbed wire", "Cavalry charge", "Tank", "Reunion", "Joey"]
+    },
+    {
+      "id": "holes",
+      "category": "Book",
+      "answer": "Holes",
+      "aliases": [],
+      "strict": false,
+      "words": ["Camp Green Lake", "Desert", "Digging", "Onions", "Yellow-spotted lizard",
+                "Shovel", "Curse", "Treasure", "Juvenile detention", "Dried-up lakebed"]
+    },
+    {
+      "id": "the-hunger-games",
+      "category": "Book",
+      "answer": "The Hunger Games",
+      "aliases": [],
+      "strict": false,
+      "words": ["District Twelve", "Reaping", "Arena", "Tribute", "Mockingjay pin",
+                "Bow and arrow", "Capitol", "Televised", "Survival", "Katniss"]
+    },
+    {
+      "id": "diary-of-a-wimpy-kid",
+      "category": "Book",
+      "answer": "Diary of a Wimpy Kid",
+      "aliases": [],
+      "strict": false,
+      "words": ["Middle school", "Journal", "Greg", "Cheese touch", "Best friend",
+                "Comic strip", "Embarrassment", "Family trouble", "Drawings", "Rowley"]
+    },
+    {
+      "id": "private-peaceful",
+      "category": "Book",
+      "answer": "Private Peaceful",
+      "aliases": [],
+      "strict": false,
+      "words": ["Devon countryside", "Brothers", "Trenches", "Desertion", "Firing squad",
+                "Farm boy", "Love triangle", "Soldier", "Execution", "World War One"]
     }
   ]
 }

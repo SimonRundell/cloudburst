@@ -60,18 +60,23 @@ function playTone(ctx, { frequency, durationMs, type = 'sine', gain = 0.15, star
 export function useSound() {
   const ctxRef = useRef(null);
   const [muted, setMuted] = useState(false);
+  const loadedRef = useRef(false);
 
   useEffect(() => {
-    getSettings().then((settings) => setMuted(Boolean(settings.muted)));
+    getSettings().then((settings) => {
+      setMuted(Boolean(settings.muted));
+      loadedRef.current = true;
+    });
   }, []);
 
   const toggleMuted = useCallback(() => {
-    setMuted((prev) => {
-      const next = !prev;
-      saveSettings({ muted: next });
-      return next;
-    });
+    setMuted((prev) => !prev);
   }, []);
+
+  useEffect(() => {
+    if (!loadedRef.current) return;
+    saveSettings({ muted });
+  }, [muted]);
 
   const play = useCallback(
     (effect) => {
