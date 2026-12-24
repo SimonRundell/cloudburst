@@ -29,6 +29,12 @@ Avoid: generic purple gradients, glassmorphism everywhere, centred hero with thr
 
 ## Design tokens (edit to taste)
 
+**Note (this project):** the starting template below was replaced with a
+flat, high-contrast poster style (cream paper, solid colour blocks, black
+ink, hard offset shadows, no gradients or blur) after a mid-build design
+review. The actual tokens live in `src/index.css`; the values below are
+the template defaults, kept here only as a record of where this started.
+
 ```css
 :root {
   /* Colour */

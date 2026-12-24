@@ -5,7 +5,14 @@
  */
 import { useMemo } from 'react';
 
-const COLOURS = ['var(--colour-primary)', 'var(--colour-accent)', 'var(--colour-success)', 'var(--colour-text)'];
+const COLOURS = [
+  'var(--colour-block-1)',
+  'var(--colour-block-2)',
+  'var(--colour-block-3)',
+  'var(--colour-block-4)',
+  'var(--colour-block-5)',
+  'var(--colour-primary-ink)',
+];
 const PIECE_COUNT = 28;
 
 /**

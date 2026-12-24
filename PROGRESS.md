@@ -287,6 +287,58 @@ depend on reading speed or colour alone. Verified via computed styles that
 both variants render with the correct backdrop, box colour, icon and text,
 and confirmed the correct-answer confetti renders (28 pieces) alongside it.
 
+## Post-v1: design pivot to flat poster style
+
+The user shared a reference (a cream-background, Swiss-poster-style
+portfolio page with bold flat colour blocks, black type and geometric
+icons) and said the original dark night-blue "Christmas glow" theme read
+as generic/AI-slop. Confirmed direction with a question first (full pivot
+vs. keep-dark-apply-flat vs. mockup-both) since this touches every screen —
+chose the full pivot.
+
+Rewrote every colour token in `src/index.css`:
+
+- Cream paper background (`#f2ede1`), white card surfaces, near-black ink
+  (`#15130f`) — the exact inverse of the previous dark-bg/light-text
+  scheme.
+- Radii dropped to 0 everywhere (sharp edges, no rounded cards).
+- Shadows changed from soft translucent blur to solid, opaque, offset
+  black (`4px 4px 0 var(--colour-border)`) — a flat "sticker" shadow
+  instead of a soft glow.
+- Five flat poster colours (`--colour-block-1` through `-5`: rust, mustard,
+  sage, blue, dusty rose) each paired with a pre-checked black-or-white
+  `-ink` variant, used to cycle pack cards into a grid of colour blocks
+  (`components/PackCard.jsx` now takes an `index` prop).
+- Home page title bumped to a new `--text-3xl` (4.5rem) token for a
+  confident, oversized headline treatment.
+- Confetti's colour list swapped from the old gold/red/white (now
+  black/black on the new palette — would have been invisible) to the new
+  poster blocks, which pop properly against the feedback overlay's dark
+  backdrop.
+
+### Bug found and fixed: flipping light/dark broke several "light text on dark surface" assumptions
+
+`--colour-text` changed meaning from "near-white, for text on a dark
+surface" to "near-black, for text on a light surface." Several rules had
+hardcoded `color: var(--colour-text)` specifically *because* it used to
+mean light-on-dark — `.btn--danger`'s text, and both
+`.answer-feedback--correct`/`--wrong`'s text, were about to render
+near-black text on red/green blocks. Caught by grepping every
+`var(--colour-text)` usage and checking each one's actual background
+rather than assuming the find-and-replace was safe. Fixed by introducing
+`--colour-primary-ink` as the explicit "text that sits on a solid colour
+block" token and using that instead wherever the surface wasn't the page
+background. Also found four leftover `var(--colour-bg-raised)` references
+(a token this rewrite removed) that would have silently fallen back to
+"unset" — fixed by pointing them at `--colour-surface` (white).
+
+Re-ran the same contrast-ratio methodology as the Phase 5 accessibility
+pass against the new palette before committing to it, not after: picked
+each of the five block colours' paired ink colour specifically to clear
+4.5:1, rather than eyeballing it and fixing failures later. Verified again
+in the browser against the actual rendered `.pack-card` elements
+(5.36/8.31/5.14 for rust/mustard/sage, all with a comfortable margin).
+
 ## Version 1 scope — complete
 
 All of design.md section 1's "in version 1" list is built: solo play, JSON

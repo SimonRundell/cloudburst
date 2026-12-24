@@ -2,26 +2,42 @@
  * Cloudburst design tokens and base styles. Single stylesheet per project
  * convention: no CSS-in-JS, no utility framework. Mobile first, flexbox
  * preferred over grid where either would do.
+ *
+ * Flat, high-contrast poster style: cream paper, solid colour blocks, black
+ * ink and hard-edged offset shadows. No gradients, no blur, no soft glow.
+ * One deliberate theme rather than a light/dark swap, since the palette
+ * itself is the brand.
  */
 
 :root {
-  /* Colour: deep night-blue with warm gold, holly red and snow white */
-  --colour-bg: #0b1733;
-  --colour-bg-raised: #0f1f42;
-  --colour-surface: #142a52;
-  --colour-surface-hover: #1b3463;
-  --colour-text: #f5f6fa;
-  --colour-text-muted: #aab4cf;
-  --colour-primary: #d4af37;
-  --colour-primary-hover: #e8c655;
-  --colour-primary-ink: #1a1203;
-  --colour-accent: #c81d25;
-  --colour-accent-hover: #e0272f;
-  --colour-success: #3fae53;
-  --colour-warning: #e0a526;
-  --colour-danger: #fe666d;
-  --colour-border: #2b3f6e;
-  --colour-focus: #8fd3ff;
+  /* Colour: cream paper, black ink, flat poster blocks */
+  --colour-bg: #f2ede1;
+  --colour-surface: #ffffff;
+  --colour-surface-hover: #e8e1d0;
+  --colour-text: #15130f;
+  --colour-text-muted: #5c5648;
+  --colour-primary: #15130f;
+  --colour-primary-hover: #b03d1d;
+  --colour-primary-ink: #f7f3e8;
+  --colour-accent: #b03d1d;
+  --colour-accent-hover: #8f3116;
+  --colour-success: #3a7344;
+  --colour-warning: #dba514;
+  --colour-danger: #c23b24;
+  --colour-border: #15130f;
+  --colour-focus: #1f5fbf;
+
+  /* Poster colour blocks, cycled for pack cards and similar groups */
+  --colour-block-1: #b03d1d;
+  --colour-block-1-ink: #f7f3e8;
+  --colour-block-2: #dba514;
+  --colour-block-2-ink: #15130f;
+  --colour-block-3: #5d6b51;
+  --colour-block-3-ink: #f7f3e8;
+  --colour-block-4: #35519c;
+  --colour-block-4-ink: #f7f3e8;
+  --colour-block-5: #cf9a9d;
+  --colour-block-5-ink: #15130f;
 
   /* Type */
   --font-body: "Trebuchet MS", system-ui, sans-serif;
@@ -30,7 +46,8 @@
   --text-base: 1rem;
   --text-lg: 1.25rem;
   --text-xl: 1.75rem;
-  --text-2xl: 2.5rem;
+  --text-2xl: 2.75rem;
+  --text-3xl: 4.5rem;
   --line-height: 1.55;
 
   /* Space (4px scale) */
@@ -42,26 +59,18 @@
   --space-8: 2rem;
   --space-12: 3rem;
 
-  /* Shape and depth: blocky, not soft */
-  --radius-sm: 4px;
-  --radius-md: 6px;
-  --radius-lg: 10px;
+  /* Shape and depth: flat and sharp-edged, offset shadows instead of blur */
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
   --border-width: 3px;
-  --shadow-sm: 3px 3px 0 rgb(0 0 0 / 0.35);
-  --shadow-md: 5px 5px 0 rgb(0 0 0 / 0.4);
+  --shadow-sm: 4px 4px 0 var(--colour-border);
+  --shadow-md: 7px 7px 0 var(--colour-border);
 
   /* Motion */
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
   --duration-fast: 120ms;
   --duration-base: 200ms;
-}
-
-@media (prefers-color-scheme: light) {
-  :root {
-    --colour-bg: #0b1733;
-    --colour-surface: #142a52;
-    --colour-text: #f5f6fa;
-  }
 }
 
 * {
@@ -188,9 +197,9 @@ textarea {
 }
 
 .btn--danger {
-  background: var(--colour-accent);
-  color: var(--colour-text);
-  border-color: var(--colour-text);
+  background: var(--colour-danger);
+  color: var(--colour-primary-ink);
+  border-color: var(--colour-border);
 }
 
 .btn--danger:hover {
@@ -341,7 +350,7 @@ textarea {
   padding: var(--space-2) var(--space-3);
   border: var(--border-width) solid var(--colour-text);
   border-radius: var(--radius-sm);
-  background: var(--colour-bg-raised);
+  background: var(--colour-surface);
   color: var(--colour-text);
 }
 
@@ -360,6 +369,14 @@ textarea {
   align-items: center;
   justify-content: space-between;
   gap: var(--space-4);
+}
+
+.home-page__title {
+  font-size: var(--text-3xl);
+  font-weight: bold;
+  letter-spacing: -0.02em;
+  line-height: 0.95;
+  margin: 0;
 }
 
 kbd {
@@ -381,6 +398,29 @@ kbd {
   flex-direction: column;
   gap: var(--space-2);
   align-items: flex-start;
+  background: var(--colour-block-1);
+  color: var(--colour-block-1-ink);
+  border-color: var(--colour-border);
+}
+
+.pack-card--b {
+  background: var(--colour-block-2);
+  color: var(--colour-block-2-ink);
+}
+
+.pack-card--c {
+  background: var(--colour-block-3);
+  color: var(--colour-block-3-ink);
+}
+
+.pack-card--d {
+  background: var(--colour-block-4);
+  color: var(--colour-block-4-ink);
+}
+
+.pack-card--e {
+  background: var(--colour-block-5);
+  color: var(--colour-block-5-ink);
 }
 
 .pack-card__title {
@@ -388,8 +428,17 @@ kbd {
 }
 
 .pack-card__best {
-  color: var(--colour-text-muted);
   margin: 0;
+  font-size: var(--text-sm);
+}
+
+.pack-card .btn {
+  background: var(--colour-surface);
+  color: var(--colour-text);
+}
+
+.pack-card .btn:hover {
+  background: var(--colour-surface-hover);
 }
 
 @media (min-width: 600px) {
@@ -483,12 +532,12 @@ kbd {
 
 .answer-feedback--correct .answer-feedback__text {
   background: var(--colour-success);
-  color: var(--colour-text);
+  color: var(--colour-primary-ink);
 }
 
 .answer-feedback--wrong .answer-feedback__text {
-  background: var(--colour-accent);
-  color: var(--colour-text);
+  background: var(--colour-danger);
+  color: var(--colour-primary-ink);
 }
 
 @keyframes answer-feedback-pop {
@@ -571,7 +620,7 @@ kbd {
   padding: var(--space-2) var(--space-3);
   border: var(--border-width) solid var(--colour-text);
   border-radius: var(--radius-sm);
-  background: var(--colour-bg-raised);
+  background: var(--colour-surface);
   color: var(--colour-text);
   font-weight: normal;
 }
@@ -659,7 +708,7 @@ kbd {
   padding: var(--space-2) var(--space-3);
   border: var(--border-width) solid var(--colour-text);
   border-radius: var(--radius-sm);
-  background: var(--colour-bg-raised);
+  background: var(--colour-surface);
   color: var(--colour-text);
   font-weight: normal;
 }
@@ -690,7 +739,7 @@ kbd {
   padding: var(--space-2) var(--space-3);
   border: 2px solid var(--colour-text);
   border-radius: var(--radius-sm);
-  background: var(--colour-bg-raised);
+  background: var(--colour-surface);
   color: var(--colour-text);
 }
 

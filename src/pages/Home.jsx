@@ -40,7 +40,7 @@ export default function Home() {
   return (
     <div className="home-page">
       <div className="home-page__header">
-        <h1>Cloudburst</h1>
+        <h1 className="home-page__title">Cloudburst</h1>
         <button type="button" className="btn btn--secondary" onClick={toggleMuted}>
           {muted ? 'Unmute sound' : 'Mute sound'}
         </button>
@@ -58,8 +58,14 @@ export default function Home() {
 
       {!loading && !error && (
         <div className="home-page__packs">
-          {packs.map((pack) => (
-            <PackCard key={pack.id} id={pack.id} title={pack.title} best={bests[pack.id] ?? null} />
+          {packs.map((pack, index) => (
+            <PackCard
+              key={pack.id}
+              id={pack.id}
+              title={pack.title}
+              best={bests[pack.id] ?? null}
+              index={index}
+            />
           ))}
         </div>
       )}
