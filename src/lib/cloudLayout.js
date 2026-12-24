@@ -163,8 +163,23 @@ export function fitsWithinBounds(layout, boundsWidth, boundsHeight) {
 }
 
 /**
+ * Check whether any two words in a layout overlap, e.g. because the spiral
+ * search ran out of room and a word fell back to a shared default position.
+ * @param {LayoutWord[]} layout - A computed layout.
+ * @returns {boolean} True if any pair of words overlaps.
+ */
+export function hasOverlaps(layout) {
+  for (let i = 0; i < layout.length; i++) {
+    for (let j = i + 1; j < layout.length; j++) {
+      if (boxesOverlap(layout[i], layout[j])) return true;
+    }
+  }
+  return false;
+}
+
+/**
  * Lay out words, shrinking all font sizes together and retrying until the
- * layout fits or a minimum scale is reached.
+ * layout fits and has no overlaps, or a minimum scale is reached.
  * @param {string[]} words - Words in reveal order.
  * @param {object} options - Same options as {@link layoutWords}.
  * @returns {LayoutWord[]} Best-effort layout, fitted to bounds where possible.
@@ -173,8 +188,12 @@ export function layoutWordsFitted(words, options) {
   let scale = 1;
   let layout = layoutWords(words, { ...options, scale });
 
-  while (!fitsWithinBounds(layout, options.boundsWidth, options.boundsHeight) && scale > 0.4) {
-    scale -= 0.1;
+  while (
+    (!fitsWithinBounds(layout, options.boundsWidth, options.boundsHeight) ||
+      hasOverlaps(layout)) &&
+    scale > 0.25
+  ) {
+    scale -= 0.05;
     layout = layoutWords(words, { ...options, scale });
   }
 
