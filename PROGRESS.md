@@ -122,9 +122,53 @@ fastest time and a "new best" breakdown; personal best and mute setting
 both survived a full page reload; "Play again" correctly restarted at
 puzzle 1 of 4 with score 0 (confirming the fix above).
 
-## Next: Phase 4
+## Phase 4: Editor with import/export and validation — done
 
-Puzzle editor: create/copy a pack, add/edit/delete/reorder puzzles, live
-preview and test play, import/export as `.json`, `localStorage` autosave,
-and validation via `lib/validatePack.js` before export or test play. Done
-when an exported pack imports and plays unchanged.
+- `lib/slugify.js`: turns a pack title into an id-safe slug, used when
+  creating a pack or renaming one.
+- `components/PuzzleForm.jsx`: category, answer, comma-separated aliases,
+  strict checkbox, and an ordered word list with per-word move-up/move-down/
+  delete controls, plus inline validation errors for that puzzle.
+- `components/GameRound.jsx` reused as-is for test play, passed a silent,
+  no-op sound object so it doesn't pull in `useSound`'s persisted mute
+  setting while testing.
+- `pages/Editor.jsx`: start screen to create a new pack, copy a built-in or
+  saved one (loaded via `puzzleService.loadPack`), or import a `.json` file;
+  once a pack is loaded, a puzzle list (add/delete/reorder) sits alongside
+  the form, a live `WordCloud` preview with every word shown, and a Test
+  play overlay. Save writes to `puzzleService.saveEditorPack` (shows up on
+  Home); Export validates with `lib/validatePack.js` first and downloads a
+  `.json` via a `Blob` and a temporary link; Discard clears the draft.
+- The whole draft pack autosaves to the `cloudburst.drafts` localStorage key
+  on every change (wrapped in try/catch), separate from
+  `cloudburst.editorPacks` which only gets written on an explicit Save —
+  so an in-progress edit survives a refresh without publishing itself to
+  the Home page.
+
+### Bug found and fixed during smoke testing
+
+`PuzzleForm`'s validation error list used the error message text itself as
+the React `key` (`key={err}`). Packs with several identical messages (e.g.
+multiple blank words all reporting "A word is blank.") produced duplicate
+keys, which React logged as a reconciliation warning and which could, in
+principle, cause stale list items to stick around across re-renders. Fixed
+by keying on the array index instead, which is safe here since the list is
+fully replaced on every validation pass rather than reordered.
+
+Smoke tested in-browser: created a new (invalid, all-blank) pack and
+confirmed every validation message and the disabled Save/Export/Test play
+buttons; copied the built-in Christmas Films pack, reordered a puzzle's
+words, confirmed the live preview and Test play overlay reflected it;
+saved it to the home page and confirmed it appeared there as a playable
+pack; exported it, discarded the draft, re-imported the exported file, and
+confirmed the puzzles and the reordered words came back unchanged — the
+"exported pack imports and plays unchanged" requirement.
+
+## Next: Phase 5
+
+Fact-checked content (15 Christmas films, 15 books, 8 computing-starter
+puzzles replacing today's placeholders) listed in `CONTENT.md`; branding
+(`cmFloatAd.jsx`, CC and Buy Me a Coffee graphics, favicon); an
+`accessibility-review` pass; and the deployment files (`.htaccess` for
+`.config.json` protection and the SPA fallback). Done when `npm run build`
+output works under Apache.

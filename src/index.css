@@ -447,3 +447,225 @@ kbd {
   flex-wrap: wrap;
   gap: var(--space-4);
 }
+
+/* Editor page */
+
+.editor-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.editor-page__start {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  align-items: flex-start;
+}
+
+.editor-page__copy,
+.editor-page__import {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.editor-page__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-4);
+}
+
+.editor-page__title-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  font-weight: bold;
+}
+
+.editor-page__title-field input {
+  min-height: 44px;
+  padding: var(--space-2) var(--space-3);
+  border: var(--border-width) solid var(--colour-text);
+  border-radius: var(--radius-sm);
+  background: var(--colour-bg-raised);
+  color: var(--colour-text);
+  font-weight: normal;
+}
+
+.editor-page__id {
+  color: var(--colour-text-muted);
+  font-family: var(--font-code);
+  margin: 0;
+}
+
+.editor-page__pack-errors {
+  border-color: var(--colour-danger);
+}
+
+.editor-page__layout {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.editor-page__puzzle-list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.editor-page__puzzle-list li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.editor-page__puzzle-list li.is-selected {
+  outline: 2px solid var(--colour-primary);
+  border-radius: var(--radius-sm);
+}
+
+.editor-page__puzzle-select {
+  flex: 1;
+  text-align: left;
+  min-height: 44px;
+  background: transparent;
+  color: var(--colour-text);
+  border: 2px solid var(--colour-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-2) var(--space-3);
+  cursor: pointer;
+}
+
+.editor-page__editing {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.puzzle-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  background: var(--colour-surface);
+  border: var(--border-width) solid var(--colour-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+}
+
+.puzzle-form__errors {
+  color: var(--colour-danger);
+  margin: 0;
+  padding-left: var(--space-6);
+}
+
+.puzzle-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  font-weight: bold;
+}
+
+.puzzle-form__field input {
+  min-height: 44px;
+  padding: var(--space-2) var(--space-3);
+  border: var(--border-width) solid var(--colour-text);
+  border-radius: var(--radius-sm);
+  background: var(--colour-bg-raised);
+  color: var(--colour-text);
+  font-weight: normal;
+}
+
+.puzzle-form__checkbox {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.puzzle-form__words {
+  border: 2px solid var(--colour-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.puzzle-form__word-row {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.puzzle-form__word-row input {
+  flex: 1;
+  min-height: 44px;
+  padding: var(--space-2) var(--space-3);
+  border: 2px solid var(--colour-text);
+  border-radius: var(--radius-sm);
+  background: var(--colour-bg-raised);
+  color: var(--colour-text);
+}
+
+.editor-page__preview {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.editor-page__actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.editor-page__action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.editor-page__test-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgb(0 0 0 / 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+  z-index: 10;
+}
+
+.editor-page__test-panel {
+  background: var(--colour-bg);
+  border: var(--border-width) solid var(--colour-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4);
+  max-width: 600px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+@media (min-width: 900px) {
+  .editor-page__layout {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .editor-page__puzzle-list {
+    flex: 0 0 280px;
+  }
+
+  .editor-page__editing {
+    flex: 1;
+  }
+}
