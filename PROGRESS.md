@@ -75,9 +75,56 @@ the penalty applied, correct guess scoring (one wrong guess: 451 base − 100
 penalty = 351, matching `lib/scoring.js`), and the grace-period expiry path
 (0 points, late buzz ignored).
 
-## Next: Phase 3
+## Phase 3: Home, Results, personal bests, sound — done
 
-Home page (pack cards, personal bests), Results page, `useSound` hook with
-the Web Audio API, and wiring `Game.jsx` to a full 10-puzzle sequence via
-`puzzleService`/`scoreService` instead of the one hardcoded sample puzzle.
-Done when a full 10-puzzle game works and survives a refresh.
+- `lib/selectPuzzles.js`: Fisher-Yates shuffle, draws `puzzlesPerGame`
+  puzzles from a pack with no repeats, or all of them if the pack is
+  smaller.
+- `hooks/useSound.js`: Web Audio API tones only, no audio files — a tick per
+  word reveal, a buzz on space/Guess, a three-note correct chime, a low
+  wrong thud, and a four-note end fanfare. Mute is persisted through
+  `scoreService.getSettings`/`saveSettings`.
+- `components/GameRound.jsx`: pulled the single-puzzle game loop out of
+  `pages/Game.jsx` so the page can mount a fresh instance (keyed by puzzle
+  id) for each puzzle in a game. Reports its result to the parent on
+  `solved`/`expired` and waits for an explicit "Next puzzle" / "See results"
+  button rather than auto-advancing, so screen reader and keyboard users
+  aren't rushed.
+- `pages/Game.jsx`: loads the pack, draws this game's puzzles, tracks
+  running score, breakdown and fastest correct answer across the sequence,
+  then calls `scoreService.recordResult` and navigates to `/results` with
+  the outcome in router state.
+- `pages/Home.jsx`: lists packs from `puzzleService.listPacks` with each
+  pack's personal best from `scoreService.getAllBests`, a mute toggle, a
+  short how-to, and a link to the editor.
+- `pages/Results.jsx`: total score, fastest correct answer, a per-puzzle
+  breakdown table, the pack's personal best with a "new best" flag, Play
+  again and Back to packs.
+- `public/packs/`: placeholder pack files (4 puzzles each for
+  `xmas-films`/`books`/`computing-starter`) so the full game loop could be
+  tested end to end. Phase 5 replaces these with the full fact-checked
+  15/15/8 content from design.md section 6.1.
+
+### Bug found and fixed during smoke testing
+
+"Play again" on the Results page navigates back to the same `/play/:packId`
+route. Since the path and params don't change, React Router doesn't remount
+`Game` by itself, so the running score, breakdown and puzzle index from the
+previous game would have carried over into the new one (doubled-up
+breakdown rows, wrong starting score). Fixed by also keying the reset
+effect off `location.key`, which React Router changes on every navigation
+even to an identical path, and explicitly resetting `breakdownRef`,
+`fastestRef` and `index` inside it.
+
+Smoke tested in-browser: played the 4-puzzle Books pack via an automated
+buzz/answer/next script, reached Results with the correct total (3536),
+fastest time and a "new best" breakdown; personal best and mute setting
+both survived a full page reload; "Play again" correctly restarted at
+puzzle 1 of 4 with score 0 (confirming the fix above).
+
+## Next: Phase 4
+
+Puzzle editor: create/copy a pack, add/edit/delete/reorder puzzles, live
+preview and test play, import/export as `.json`, `localStorage` autosave,
+and validation via `lib/validatePack.js` before export or test play. Done
+when an exported pack imports and plays unchanged.

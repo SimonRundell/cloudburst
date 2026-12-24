@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "xmas-films",
+  "title": "Christmas Films",
+  "puzzles": [
+    {
+      "id": "home-alone",
+      "category": "Film",
+      "answer": "Home Alone",
+      "aliases": [],
+      "strict": false,
+      "words": ["Family", "Airport", "Pizza", "Attic", "Church", "Tarantula",
+                "Paint tins", "Burglars", "Kevin", "McCallister"]
+    },
+    {
+      "id": "elf",
+      "category": "Film",
+      "answer": "Elf",
+      "aliases": [],
+      "strict": false,
+      "words": ["North Pole", "Syrup", "Adoption", "New York", "Department store",
+                "Four food groups", "Santa", "Buddy", "Yellow tights", "Narwhal"]
+    },
+    {
+      "id": "the-polar-express",
+      "category": "Film",
+      "answer": "The Polar Express",
+      "aliases": ["Polar Express"],
+      "strict": false,
+      "words": ["Pyjamas", "Steam", "Ticket", "North Pole", "Conductor",
+                "Hot chocolate", "Golden bell", "Hero boy", "Reindeer", "Santa"]
+    },
+    {
+      "id": "gremlins",
+      "category": "Film",
+      "answer": "Gremlins",
+      "aliases": [],
+      "strict": false,
+      "words": ["Mogwai", "Pet shop", "Midnight", "Water", "Bright light",
+                "Stripe", "Gizmo", "Blender", "Microwave", "Chinatown"]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "computing-starter",
+  "title": "Computing Starter",
+  "puzzles": [
+    {
+      "id": "router",
+      "category": "Computing",
+      "answer": "Router",
+      "aliases": [],
+      "strict": false,
+      "words": ["Network", "Hardware", "Box", "Lights", "Signal", "Packets",
+                "Wi-Fi", "Address", "Gateway", "Forwards"]
+    },
+    {
+      "id": "sql-injection",
+      "category": "Computing",
+      "answer": "SQL Injection",
+      "aliases": ["SQLi"],
+      "strict": true,
+      "words": ["Form", "Input", "Database", "Query", "Attacker",
+                "Apostrophe", "Statement", "Unvalidated", "Bypass", "Drop table"]
+    },
+    {
+      "id": "recursion",
+      "category": "Computing",
+      "answer": "Recursion",
+      "aliases": [],
+      "strict": false,
+      "words": ["Function", "Calls itself", "Base case", "Stack", "Repeats",
+                "Smaller problem", "Loop alternative", "Factorial", "Depth", "Return"]
+    },
+    {
+      "id": "https",
+      "category": "Computing",
+      "answer": "HTTPS",
+      "aliases": [],
+      "strict": true,
+      "words": ["Protocol", "Browser", "Padlock", "Certificate", "Secure",
+                "Encrypted", "Port 443", "Handshake", "Trust", "Web"]
+    }
+  ]
+}

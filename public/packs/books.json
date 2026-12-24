@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "books",
+  "title": "Books",
+  "puzzles": [
+    {
+      "id": "harry-potter-philosophers-stone",
+      "category": "Book",
+      "answer": "Harry Potter and the Philosopher's Stone",
+      "aliases": ["Harry Potter and the Sorcerer's Stone", "Philosopher's Stone"],
+      "strict": false,
+      "words": ["Cupboard", "Letter", "Owl", "Platform", "Castle", "Troll",
+                "Mirror", "Three-headed dog", "Wizard", "Scar"]
+    },
+    {
+      "id": "charlie-and-the-chocolate-factory",
+      "category": "Book",
+      "answer": "Charlie and the Chocolate Factory",
+      "aliases": [],
+      "strict": false,
+      "words": ["Poverty", "Golden ticket", "Newspaper", "Factory gates", "River of chocolate",
+                "Oompa Loompa", "Television", "Squirrels", "Glass elevator", "Wonka"]
+    },
+    {
+      "id": "the-hobbit",
+      "category": "Book",
+      "answer": "The Hobbit",
+      "aliases": ["Hobbit"],
+      "strict": false,
+      "words": ["Round door", "Unexpected party", "Dwarves", "Map", "Riddles",
+                "Ring", "Spiders", "Mountain", "Dragon", "Burglar"]
+    },
+    {
+      "id": "the-gruffalo",
+      "category": "Book",
+      "answer": "The Gruffalo",
+      "aliases": ["Gruffalo"],
+      "strict": false,
+      "words": ["Deep wood", "Mouse", "Fox", "Owl", "Snake", "Terrible teeth",
+                "Terrible claws", "Logpile house", "Purple prickles", "Walk"]
+    }
+  ]
+}

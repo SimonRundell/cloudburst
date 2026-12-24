@@ -1,0 +1,7 @@
+{
+  "packs": [
+    { "id": "xmas-films", "title": "Christmas Films", "file": "xmas-films.json" },
+    { "id": "books", "title": "Books", "file": "books.json" },
+    { "id": "computing-starter", "title": "Computing Starter", "file": "computing-starter.json" }
+  ]
+}
