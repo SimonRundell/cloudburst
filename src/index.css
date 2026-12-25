@@ -26,6 +26,7 @@
   --colour-danger: #c23b24;
   --colour-border: #15130f;
   --colour-focus: #1f5fbf;
+  --colour-icon-muted: #888888;
 
   /* Poster colour blocks, cycled for pack cards and similar groups */
   --colour-block-1: #b03d1d;
@@ -199,6 +200,25 @@ textarea {
 }
 
 .nav-bar__link--active {
+  border-bottom-color: var(--colour-accent);
+}
+
+.nav-bar__icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  color: var(--colour-icon-muted);
+  border-bottom: 3px solid transparent;
+}
+
+.nav-bar__icon-link:hover {
+  color: var(--colour-text);
+}
+
+.nav-bar__icon-link--active {
+  color: var(--colour-text);
   border-bottom-color: var(--colour-accent);
 }
 
