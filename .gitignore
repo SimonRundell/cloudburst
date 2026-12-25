@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Admin password hash for the puzzle editor. Not committed, even though
+# it's only a hash, to avoid making offline cracking attempts easier if
+# this repo is ever shared. See .admin.example.json for the shape.
+.admin.json

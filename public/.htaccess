@@ -1,9 +1,9 @@
 RewriteEngine On
 
-# Never serve the config file
-<Files ".config.json">
+# Never serve the config files
+<FilesMatch "^\.(config|admin)\.json$">
     Require all denied
-</Files>
+</FilesMatch>
 
 # Let real files/directories (including /api/*) resolve normally.
 RewriteCond %{REQUEST_FILENAME} -f [OR]

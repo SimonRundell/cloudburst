@@ -9,6 +9,7 @@ import Results from './pages/Results.jsx';
 import Editor from './pages/Editor.jsx';
 import CMFloatAd from './cmFloatAd.jsx';
 import NavBar from './components/NavBar.jsx';
+import AdminGate from './components/AdminGate.jsx';
 
 export default function App() {
   return (
@@ -20,7 +21,14 @@ export default function App() {
             <Route path="/" element={<Home />} />
             <Route path="/play/:packId" element={<Game />} />
             <Route path="/results" element={<Results />} />
-            <Route path="/editor" element={<Editor />} />
+            <Route
+              path="/editor"
+              element={
+                <AdminGate>
+                  <Editor />
+                </AdminGate>
+              }
+            />
           </Routes>
         </main>
 
