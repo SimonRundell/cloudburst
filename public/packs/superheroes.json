@@ -1,0 +1,4828 @@
+{
+  "schemaVersion": 1,
+  "id": "superheroes",
+  "title": "Superheroes",
+  "puzzles": [
+    {
+      "id": "spider-man",
+      "category": "Superheroes",
+      "answer": "Spider-Man",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Peter Parker",
+        "web-slinger",
+        "Queens",
+        "wall-crawler",
+        "arachnid",
+        "Mary Jane",
+        "Daily Bugle",
+        "great responsibility",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "miles-morales",
+      "category": "Superheroes",
+      "answer": "Miles Morales",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Brooklyn",
+        "Spider-Man",
+        "electric venom",
+        "camouflage",
+        "web-slinger",
+        "Gwen Stacy",
+        "multiverse",
+        "Aaron Davis",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "iron-man",
+      "category": "Superheroes",
+      "answer": "Iron Man",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Tony Stark",
+        "armoured suit",
+        "arc reactor",
+        "Stark Industries",
+        "Avengers",
+        "genius inventor",
+        "JARVIS",
+        "repulsor",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "captain-america",
+      "category": "Superheroes",
+      "answer": "Captain America",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Steve Rogers",
+        "super soldier",
+        "vibranium shield",
+        "Avengers",
+        "Bucky Barnes",
+        "Star-Spangled",
+        "serum",
+        "First Avenger",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "thor",
+      "category": "Superheroes",
+      "answer": "Thor",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Asgard",
+        "Mjolnir",
+        "thunder",
+        "lightning",
+        "Odin",
+        "Loki",
+        "Avengers",
+        "God of Thunder",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "hulk",
+      "category": "Superheroes",
+      "answer": "Hulk",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Bruce Banner",
+        "gamma radiation",
+        "green giant",
+        "anger",
+        "smash",
+        "Avengers",
+        "Betty Ross",
+        "strongest",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "black-widow",
+      "category": "Superheroes",
+      "answer": "Black Widow",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Natasha Romanoff",
+        "spy",
+        "Red Room",
+        "Avengers",
+        "S.H.I.E.L.D.",
+        "espionage",
+        "Yelena Belova",
+        "Russian",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "hawkeye",
+      "category": "Superheroes",
+      "answer": "Hawkeye",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Clint Barton",
+        "archer",
+        "bow and arrow",
+        "Avengers",
+        "Kate Bishop",
+        "trick arrows",
+        "Ronin",
+        "marksman",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "black-panther",
+      "category": "Superheroes",
+      "answer": "Black Panther",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "T'Challa",
+        "Wakanda",
+        "vibranium",
+        "Shuri",
+        "Dora Milaje",
+        "heart-shaped herb",
+        "King",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "shuri",
+      "category": "Superheroes",
+      "answer": "Shuri",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Wakanda",
+        "Black Panther",
+        "inventor",
+        "technology",
+        "T'Challa",
+        "vibranium",
+        "princess",
+        "genius",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "doctor-strange",
+      "category": "Superheroes",
+      "answer": "Doctor Strange",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "sorcerer",
+        "Eye of Agamotto",
+        "Kamar-Taj",
+        "Cloak of Levitation",
+        "magic",
+        "multiverse",
+        "Wong",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "scarlet-witch",
+      "category": "Superheroes",
+      "answer": "Scarlet Witch",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Wanda Maximoff",
+        "chaos magic",
+        "Agatha",
+        "Vision",
+        "Westview",
+        "Avengers",
+        "hex",
+        "probability",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "vision",
+      "category": "Superheroes",
+      "answer": "Vision",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Mind Stone",
+        "synthezoid",
+        "JARVIS",
+        "Wanda",
+        "Avengers",
+        "android",
+        "forehead gem",
+        "vibranium",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "falcon",
+      "category": "Superheroes",
+      "answer": "Falcon",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Sam Wilson",
+        "wingsuit",
+        "Redwing",
+        "Captain America",
+        "Avengers",
+        "airborne",
+        "Anthony Mackie",
+        "winged hero",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "winter-soldier",
+      "category": "Superheroes",
+      "answer": "Winter Soldier",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Bucky Barnes",
+        "metal arm",
+        "Hydra",
+        "Steve Rogers",
+        "brainwashing",
+        "assassin",
+        "Soviet",
+        "White Wolf",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "ant-man",
+      "category": "Superheroes",
+      "answer": "Ant-Man",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Scott Lang",
+        "Pym Particles",
+        "shrinking",
+        "Cassie Lang",
+        "Wasp",
+        "helmet",
+        "Marvel",
+        "Hank Pym",
+        "size-changing tech",
+        "Paul Rudd"
+      ]
+    },
+    {
+      "id": "wasp",
+      "category": "Superheroes",
+      "answer": "Wasp",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Hope van Dyne",
+        "wings",
+        "Pym Particles",
+        "shrinking",
+        "Ant-Man",
+        "Janet van Dyne",
+        "sting",
+        "Avengers",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "captain-marvel",
+      "category": "Superheroes",
+      "answer": "Captain Marvel",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Carol Danvers",
+        "Kree",
+        "cosmic energy",
+        "photon blasts",
+        "pilot",
+        "Avengers",
+        "binary",
+        "goose"
+      ]
+    },
+    {
+      "id": "ms-marvel",
+      "category": "Superheroes",
+      "answer": "Ms. Marvel",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kamala Khan",
+        "Jersey City",
+        "embiggen",
+        "bangle",
+        "Avengers",
+        "fan fiction",
+        "Inhuman",
+        "Pakistani-American",
+        "superfan",
+        "Disney+ series"
+      ]
+    },
+    {
+      "id": "she-hulk",
+      "category": "Superheroes",
+      "answer": "She-Hulk",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jennifer Walters",
+        "lawyer",
+        "green",
+        "Bruce Banner",
+        "super strength",
+        "courtroom",
+        "fourth wall",
+        "Avenger",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "daredevil",
+      "category": "Superheroes",
+      "answer": "Daredevil",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Matt Murdock",
+        "blind lawyer",
+        "Hell's Kitchen",
+        "radar sense",
+        "red suit",
+        "Kingpin",
+        "Stick",
+        "ninja",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "luke-cage",
+      "category": "Superheroes",
+      "answer": "Luke Cage",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Harlem",
+        "unbreakable skin",
+        "bulletproof",
+        "Jessica Jones",
+        "Heroes for Hire",
+        "Carl Lucas",
+        "super strength",
+        "hood",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "jessica-jones",
+      "category": "Superheroes",
+      "answer": "Jessica Jones",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "private investigator",
+        "super strength",
+        "Alias",
+        "Trish Walker",
+        "Luke Cage",
+        "purple",
+        "New York",
+        "detective",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "iron-fist",
+      "category": "Superheroes",
+      "answer": "Iron Fist",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Danny Rand",
+        "K'un-Lun",
+        "dragon",
+        "martial arts",
+        "Colleen Wing",
+        "Heroes for Hire",
+        "chi",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "moon-knight",
+      "category": "Superheroes",
+      "answer": "Moon Knight",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marc Spector",
+        "Khonshu",
+        "white suit",
+        "Steven Grant",
+        "Jake Lockley",
+        "crescent darts",
+        "Fist of Khonshu",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "shang-chi",
+      "category": "Superheroes",
+      "answer": "Shang-Chi",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Ten Rings",
+        "martial arts",
+        "Xu Wenwu",
+        "Katy",
+        "dragon",
+        "bus fight",
+        "Morris",
+        "master of kung fu",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "star-lord",
+      "category": "Superheroes",
+      "answer": "Star-Lord",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Peter Quill",
+        "Guardians of the Galaxy",
+        "Walkman",
+        "element guns",
+        "Gamora",
+        "Ravagers",
+        "dance-off",
+        "Celestial",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "gamora",
+      "category": "Superheroes",
+      "answer": "Gamora",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Guardians of the Galaxy",
+        "Thanos",
+        "Zehoberei",
+        "Nebula",
+        "assassin",
+        "green skin",
+        "sword",
+        "daughter",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "rocket-raccoon",
+      "category": "Superheroes",
+      "answer": "Rocket Raccoon",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Guardians of the Galaxy",
+        "Groot",
+        "blaster",
+        "mechanic",
+        "bounty hunter",
+        "experiment",
+        "fur",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "groot",
+      "category": "Superheroes",
+      "answer": "Groot",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "tree",
+        "Guardians of the Galaxy",
+        "Rocket",
+        "Flora colossus",
+        "sapling",
+        "wood",
+        "dancing",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "drax",
+      "category": "Superheroes",
+      "answer": "Drax",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Guardians of the Galaxy",
+        "Mantis",
+        "literal",
+        "Thanos",
+        "Destroyer",
+        "tattoos",
+        "warrior",
+        "invisible joke",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "mantis",
+      "category": "Superheroes",
+      "answer": "Mantis",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Guardians of the Galaxy",
+        "empath",
+        "antennae",
+        "Ego",
+        "Drax",
+        "feelings",
+        "touch",
+        "green",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "deadpool",
+      "category": "Superheroes",
+      "answer": "Deadpool",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Wade Wilson",
+        "regeneration",
+        "fourth wall",
+        "red suit",
+        "wisecracks",
+        "Mercenary",
+        "chimichangas",
+        "X-Men",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "wolverine",
+      "category": "Superheroes",
+      "answer": "Wolverine",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Logan",
+        "adamantium claws",
+        "healing factor",
+        "X-Men",
+        "Jean Grey",
+        "yellow suit",
+        "Canada",
+        "berserker",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "professor-x",
+      "category": "Superheroes",
+      "answer": "Professor X",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Charles Xavier",
+        "X-Men",
+        "telepathy",
+        "wheelchair",
+        "School for Gifted Youngsters",
+        "Cerebro",
+        "mutants",
+        "bald",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "cyclops",
+      "category": "Superheroes",
+      "answer": "Cyclops",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Scott Summers",
+        "optic blasts",
+        "visor",
+        "X-Men",
+        "Jean Grey",
+        "ruby quartz",
+        "team leader",
+        "mutant",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "jean-grey",
+      "category": "Superheroes",
+      "answer": "Jean Grey",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Phoenix",
+        "telepathy",
+        "telekinesis",
+        "X-Men",
+        "Scott Summers",
+        "red hair",
+        "Dark Phoenix",
+        "mutant",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "storm",
+      "category": "Superheroes",
+      "answer": "Storm",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Ororo Munroe",
+        "weather control",
+        "lightning",
+        "X-Men",
+        "white hair",
+        "Wakanda",
+        "wind",
+        "mutant",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "rogue",
+      "category": "Superheroes",
+      "answer": "Rogue",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Anna Marie",
+        "power absorption",
+        "touch",
+        "X-Men",
+        "Gambit",
+        "white streak",
+        "gloves",
+        "mutant",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "gambit",
+      "category": "Superheroes",
+      "answer": "Gambit",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Remy LeBeau",
+        "playing cards",
+        "kinetic energy",
+        "X-Men",
+        "Cajun",
+        "staff",
+        "Rogue",
+        "pink eyes",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "beast",
+      "category": "Superheroes",
+      "answer": "Beast",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Hank McCoy",
+        "blue fur",
+        "genius",
+        "X-Men",
+        "scientist",
+        "mutant",
+        "big feet",
+        "acrobatic",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "nightcrawler",
+      "category": "Superheroes",
+      "answer": "Nightcrawler",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kurt Wagner",
+        "teleportation",
+        "blue skin",
+        "tail",
+        "X-Men",
+        "BAMF",
+        "swords",
+        "German",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "mystique",
+      "category": "Superheroes",
+      "answer": "Mystique",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Raven Darkholme",
+        "shapeshifter",
+        "blue skin",
+        "X-Men",
+        "mutant",
+        "Magneto",
+        "disguise",
+        "yellow eyes",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "magneto",
+      "category": "Superheroes",
+      "answer": "Magneto",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Erik Lehnsherr",
+        "magnetism",
+        "metal",
+        "mutant",
+        "X-Men",
+        "helmet",
+        "Charles Xavier",
+        "Master of Magnetism",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "deadpool-s-friend-cable",
+      "category": "Superheroes",
+      "answer": "Deadpool's friend Cable",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Nathan Summers",
+        "time traveller",
+        "cybernetic arm",
+        "X-Force",
+        "future",
+        "son of Cyclops",
+        "weapon",
+        "telepath",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "fantastic-four",
+      "category": "Superheroes",
+      "answer": "Fantastic Four",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "team",
+        "Baxter Building",
+        "Reed Richards",
+        "Sue Storm",
+        "Johnny Storm",
+        "Ben Grimm",
+        "cosmic rays",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "mister-fantastic",
+      "category": "Superheroes",
+      "answer": "Mister Fantastic",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Reed Richards",
+        "stretching",
+        "elastic",
+        "scientist",
+        "Baxter Building",
+        "genius",
+        "Marvel",
+        "team leader",
+        "Sue Storm's husband",
+        "rubber-like body"
+      ]
+    },
+    {
+      "id": "invisible-woman",
+      "category": "Superheroes",
+      "answer": "Invisible Woman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Sue Storm",
+        "force fields",
+        "invisibility",
+        "Fantastic Four",
+        "force bubble",
+        "Franklin Richards",
+        "Reed Richards",
+        "Susan",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "human-torch",
+      "category": "Superheroes",
+      "answer": "Human Torch",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Johnny Storm",
+        "flame on",
+        "fire",
+        "Fantastic Four",
+        "flying",
+        "fiery",
+        "Ben Grimm",
+        "hothead",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "the-thing",
+      "category": "Superheroes",
+      "answer": "The Thing",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Ben Grimm",
+        "rocky skin",
+        "It's clobberin' time",
+        "Fantastic Four",
+        "orange",
+        "strong",
+        "pilot",
+        "Yancy Street",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "silver-surfer",
+      "category": "Superheroes",
+      "answer": "Silver Surfer",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Norrin Radd",
+        "surfboard",
+        "cosmic power",
+        "Galactus",
+        "chrome",
+        "space",
+        "Power Cosmic",
+        "Zenn-La",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "nova",
+      "category": "Superheroes",
+      "answer": "Nova",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Richard Rider",
+        "helmet",
+        "Xandar",
+        "space",
+        "energy",
+        "intergalactic",
+        "human rocket",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "squirrel-girl",
+      "category": "Superheroes",
+      "answer": "Squirrel Girl",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Doreen Green",
+        "Unbeatable",
+        "tail",
+        "Great Lakes Avengers",
+        "Tippy-Toe",
+        "comics",
+        "Marvel",
+        "nut-based powers",
+        "computer science student",
+        "cheerful hero"
+      ]
+    },
+    {
+      "id": "ghost-rider",
+      "category": "Superheroes",
+      "answer": "Ghost Rider",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Johnny Blaze",
+        "flaming skull",
+        "motorcycle",
+        "vengeance",
+        "chain",
+        "Spirit of Vengeance",
+        "hellfire",
+        "leather",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "blade",
+      "category": "Superheroes",
+      "answer": "Blade",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Eric Brooks",
+        "vampire hunter",
+        "daywalker",
+        "vampires",
+        "sword",
+        "Marvel",
+        "half vampire",
+        "Deacon Frost"
+      ]
+    },
+    {
+      "id": "elektra",
+      "category": "Superheroes",
+      "answer": "Elektra",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "sai",
+        "ninja",
+        "Daredevil",
+        "assassin",
+        "red",
+        "Hand",
+        "martial arts",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "punisher",
+      "category": "Superheroes",
+      "answer": "Punisher",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Frank Castle",
+        "skull emblem",
+        "vigilante",
+        "military",
+        "New York",
+        "crime",
+        "no superpowers",
+        "revenge",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "cloak-and-dagger",
+      "category": "Superheroes",
+      "answer": "Cloak and Dagger",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Tyrone Johnson",
+        "Tandy Bowen",
+        "darkness",
+        "light",
+        "duo",
+        "teleportation",
+        "Marvel",
+        "runaways"
+      ]
+    },
+    {
+      "id": "blue-beetle",
+      "category": "Superheroes",
+      "answer": "Blue Beetle",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jaime Reyes",
+        "scarab",
+        "alien armour",
+        "El Paso",
+        "Kord Industries",
+        "flight",
+        "DC",
+        "teenager",
+        "exoskeleton suit",
+        "sidekick support"
+      ]
+    },
+    {
+      "id": "batman",
+      "category": "Superheroes",
+      "answer": "Batman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Bruce Wayne",
+        "Gotham City",
+        "Batcave",
+        "Alfred",
+        "Robin",
+        "Batmobile",
+        "detective",
+        "no superpowers",
+        "DC"
+      ]
+    },
+    {
+      "id": "superman",
+      "category": "Superheroes",
+      "answer": "Superman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Clark Kent",
+        "Krypton",
+        "Metropolis",
+        "Daily Planet",
+        "Lois Lane",
+        "Kryptonite",
+        "flight",
+        "Man of Steel",
+        "DC"
+      ]
+    },
+    {
+      "id": "wonder-woman",
+      "category": "Superheroes",
+      "answer": "Wonder Woman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Diana Prince",
+        "Themyscira",
+        "lasso of truth",
+        "bracelets",
+        "Amazon",
+        "invisible jet",
+        "Steve Trevor",
+        "Justice League",
+        "DC"
+      ]
+    },
+    {
+      "id": "the-flash",
+      "category": "Superheroes",
+      "answer": "The Flash",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Barry Allen",
+        "speed force",
+        "Central City",
+        "lightning",
+        "scarlet suit",
+        "super speed",
+        "forensics",
+        "DC"
+      ]
+    },
+    {
+      "id": "kid-flash",
+      "category": "Superheroes",
+      "answer": "Kid Flash",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Wally West",
+        "speedster",
+        "yellow suit",
+        "Teen Titans",
+        "speed force",
+        "Keystone City",
+        "red hair",
+        "DC"
+      ]
+    },
+    {
+      "id": "green-lantern",
+      "category": "Superheroes",
+      "answer": "Green Lantern",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Hal Jordan",
+        "power ring",
+        "Oa",
+        "willpower",
+        "constructs",
+        "battery",
+        "emerald",
+        "DC"
+      ]
+    },
+    {
+      "id": "john-stewart",
+      "category": "Superheroes",
+      "answer": "John Stewart",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Green Lantern",
+        "architect",
+        "power ring",
+        "Marine",
+        "Justice League",
+        "Oa",
+        "willpower",
+        "DC"
+      ]
+    },
+    {
+      "id": "aquaman",
+      "category": "Superheroes",
+      "answer": "Aquaman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Arthur Curry",
+        "Atlantis",
+        "trident",
+        "underwater",
+        "Mera",
+        "ocean",
+        "sea life",
+        "Justice League",
+        "DC"
+      ]
+    },
+    {
+      "id": "cyborg",
+      "category": "Superheroes",
+      "answer": "Cyborg",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Victor Stone",
+        "Mother Box",
+        "half machine",
+        "Teen Titans",
+        "technology",
+        "Justice League",
+        "Gotham",
+        "cybernetic",
+        "DC"
+      ]
+    },
+    {
+      "id": "martian-manhunter",
+      "category": "Superheroes",
+      "answer": "Martian Manhunter",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "J'onn J'onzz",
+        "Mars",
+        "shapeshifting",
+        "telepathy",
+        "green",
+        "Justice League",
+        "weakness to fire",
+        "DC"
+      ]
+    },
+    {
+      "id": "green-arrow",
+      "category": "Superheroes",
+      "answer": "Green Arrow",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Oliver Queen",
+        "Star City",
+        "archer",
+        "Black Canary",
+        "hood",
+        "billionaire",
+        "Justice League",
+        "DC"
+      ]
+    },
+    {
+      "id": "black-canary",
+      "category": "Superheroes",
+      "answer": "Black Canary",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Dinah Lance",
+        "sonic scream",
+        "Green Arrow",
+        "martial arts",
+        "fishnets",
+        "Birds of Prey",
+        "DC",
+        "leather jacket",
+        "team leader",
+        "vigilante"
+      ]
+    },
+    {
+      "id": "shazam",
+      "category": "Superheroes",
+      "answer": "Shazam",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Billy Batson",
+        "magic word",
+        "lightning bolt",
+        "wizard",
+        "Captain Marvel",
+        "family",
+        "foster home",
+        "super strength",
+        "DC"
+      ]
+    },
+    {
+      "id": "supergirl",
+      "category": "Superheroes",
+      "answer": "Supergirl",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kara Zor-El",
+        "Krypton",
+        "cousin of Superman",
+        "flight",
+        "National City",
+        "red cape",
+        "Kryptonian",
+        "girl of steel",
+        "DC"
+      ]
+    },
+    {
+      "id": "batgirl",
+      "category": "Superheroes",
+      "answer": "Batgirl",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Barbara Gordon",
+        "Gotham",
+        "Oracle",
+        "Bat-family",
+        "Commissioner Gordon",
+        "purple",
+        "detective",
+        "DC"
+      ]
+    },
+    {
+      "id": "nightwing",
+      "category": "Superheroes",
+      "answer": "Nightwing",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Dick Grayson",
+        "first Robin",
+        "Bludhaven",
+        "acrobat",
+        "blue bird",
+        "Bat-family",
+        "Titans",
+        "Escrima sticks",
+        "DC"
+      ]
+    },
+    {
+      "id": "robin",
+      "category": "Superheroes",
+      "answer": "Robin",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "sidekick",
+        "Batman",
+        "Dick Grayson",
+        "Damian Wayne",
+        "Teen Titans",
+        "green and red",
+        "Boy Wonder",
+        "Gotham",
+        "DC"
+      ]
+    },
+    {
+      "id": "red-hood",
+      "category": "Superheroes",
+      "answer": "Red Hood",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jason Todd",
+        "former Robin",
+        "Gotham",
+        "Bat-family",
+        "Joker",
+        "guns",
+        "antihero",
+        "DC"
+      ]
+    },
+    {
+      "id": "batwoman",
+      "category": "Superheroes",
+      "answer": "Batwoman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kate Kane",
+        "Gotham",
+        "red hair",
+        "Bat-family",
+        "military",
+        "cousin",
+        "DC",
+        "vigilante"
+      ]
+    },
+    {
+      "id": "raven",
+      "category": "Superheroes",
+      "answer": "Raven",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Rachel Roth",
+        "Teen Titans",
+        "Trigon",
+        "empath",
+        "dark magic",
+        "cloak",
+        "Azarath",
+        "half demon",
+        "DC"
+      ]
+    },
+    {
+      "id": "starfire",
+      "category": "Superheroes",
+      "answer": "Starfire",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Koriand'r",
+        "Teen Titans",
+        "Tamaranean",
+        "orange skin",
+        "flight",
+        "starbolts",
+        "Blackfire",
+        "alien princess",
+        "DC"
+      ]
+    },
+    {
+      "id": "beast-boy",
+      "category": "Superheroes",
+      "answer": "Beast Boy",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Garfield Logan",
+        "green",
+        "shape-shifting",
+        "animals",
+        "Teen Titans",
+        "Changeling",
+        "monkey",
+        "DC"
+      ]
+    },
+    {
+      "id": "blue-beetle-ted-kord",
+      "category": "Superheroes",
+      "answer": "Blue Beetle Ted Kord",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "inventor",
+        "bug ship",
+        "Justice League International",
+        "gadget",
+        "no powers",
+        "DC",
+        "billionaire",
+        "wisecracks",
+        "Chicago"
+      ]
+    },
+    {
+      "id": "booster-gold",
+      "category": "Superheroes",
+      "answer": "Booster Gold",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Michael Jon Carter",
+        "future",
+        "time travel",
+        "skeets",
+        "Justice League",
+        "celebrity",
+        "hero",
+        "DC"
+      ]
+    },
+    {
+      "id": "zatanna",
+      "category": "Superheroes",
+      "answer": "Zatanna",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "backwards magic",
+        "stage magician",
+        "Zatara",
+        "Justice League",
+        "top hat",
+        "spells",
+        "backwards words",
+        "DC"
+      ]
+    },
+    {
+      "id": "john-constantine",
+      "category": "Superheroes",
+      "answer": "John Constantine",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "occult detective",
+        "Hellblazer",
+        "magic",
+        "trench coat",
+        "demon",
+        "Liverpool",
+        "cynical",
+        "DC"
+      ]
+    },
+    {
+      "id": "the-atom",
+      "category": "Superheroes",
+      "answer": "The Atom",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Ray Palmer",
+        "shrinking",
+        "size control",
+        "scientist",
+        "Justice League",
+        "belt",
+        "DC",
+        "physicist",
+        "white costume",
+        "founding member"
+      ]
+    },
+    {
+      "id": "plastic-man",
+      "category": "Superheroes",
+      "answer": "Plastic Man",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Eel O'Brian",
+        "stretching",
+        "rubber",
+        "shape-shifting",
+        "comedy",
+        "Justice League",
+        "red",
+        "DC"
+      ]
+    },
+    {
+      "id": "hawkman",
+      "category": "Superheroes",
+      "answer": "Hawkman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "wings",
+        "Nth metal",
+        "reincarnation",
+        "Thanagar",
+        "mace",
+        "Hawkgirl",
+        "Justice League",
+        "flight",
+        "DC"
+      ]
+    },
+    {
+      "id": "hawkgirl",
+      "category": "Superheroes",
+      "answer": "Hawkgirl",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kendra Saunders",
+        "wings",
+        "Nth metal",
+        "mace",
+        "Hawkman",
+        "Thanagarian",
+        "Justice League",
+        "flight",
+        "DC"
+      ]
+    },
+    {
+      "id": "power-girl",
+      "category": "Superheroes",
+      "answer": "Power Girl",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kara Zor-L",
+        "alternate Earth",
+        "Superman",
+        "Kryptonian",
+        "white costume",
+        "flight",
+        "strength",
+        "DC"
+      ]
+    },
+    {
+      "id": "static",
+      "category": "Superheroes",
+      "answer": "Static",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Virgil Hawkins",
+        "Dakota City",
+        "electricity",
+        "Milestone",
+        "magnetic disc",
+        "teen hero",
+        "shock",
+        "DC"
+      ]
+    },
+    {
+      "id": "the-question",
+      "category": "Superheroes",
+      "answer": "The Question",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Vic Sage",
+        "faceless mask",
+        "investigator",
+        "Hub City",
+        "journalist",
+        "mystery",
+        "no face",
+        "DC"
+      ]
+    },
+    {
+      "id": "the-sandman",
+      "category": "Superheroes",
+      "answer": "The Sandman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Dream",
+        "Morpheus",
+        "Endless",
+        "Dreaming",
+        "helm",
+        "ruby",
+        "Neil Gaiman",
+        "realm",
+        "DC"
+      ]
+    },
+    {
+      "id": "hellboy",
+      "category": "Superheroes",
+      "answer": "Hellboy",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Anung Un Rama",
+        "red demon",
+        "Right Hand of Doom",
+        "B.P.R.D.",
+        "paranormal",
+        "horns",
+        "Liz Sherman",
+        "Mike Mignola",
+        "Dark Horse"
+      ]
+    },
+    {
+      "id": "the-umbrella-academy",
+      "category": "Superheroes",
+      "answer": "The Umbrella Academy",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Hargreeves",
+        "dysfunctional team",
+        "Number Five",
+        "Vanya",
+        "Klaus",
+        "Diego",
+        "Luther",
+        "Netflix",
+        "Dark Horse"
+      ]
+    },
+    {
+      "id": "invincible",
+      "category": "Superheroes",
+      "answer": "Invincible",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Mark Grayson",
+        "Viltrumite",
+        "Omni-Man",
+        "Atom Eve",
+        "superhero",
+        "yellow and blue",
+        "Skybound",
+        "Robert Kirkman",
+        "Image"
+      ]
+    },
+    {
+      "id": "atom-eve",
+      "category": "Superheroes",
+      "answer": "Atom Eve",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "matter manipulation",
+        "pink",
+        "Invincible",
+        "Mark Grayson",
+        "energy constructs",
+        "Teen Team",
+        "Image Comics",
+        "Image"
+      ]
+    },
+    {
+      "id": "spawn",
+      "category": "Superheroes",
+      "answer": "Spawn",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Al Simmons",
+        "cape",
+        "chains",
+        "necromancy",
+        "Todd McFarlane",
+        "black and red",
+        "antihero",
+        "Image"
+      ]
+    },
+    {
+      "id": "the-tick",
+      "category": "Superheroes",
+      "answer": "The Tick",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "blue costume",
+        "antennae",
+        "Spoon",
+        "Arthur",
+        "parody",
+        "super strength",
+        "nonsense",
+        "comic",
+        "New England Comics"
+      ]
+    },
+    {
+      "id": "miraculous-ladybug",
+      "category": "Superheroes",
+      "answer": "Miraculous Ladybug",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marinette Dupain-Cheng",
+        "Paris",
+        "yo-yo",
+        "Tikki",
+        "kwami",
+        "red spots",
+        "Cat Noir",
+        "ZAG"
+      ]
+    },
+    {
+      "id": "cat-noir",
+      "category": "Superheroes",
+      "answer": "Cat Noir",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Adrien Agreste",
+        "Paris",
+        "Plagg",
+        "staff",
+        "black suit",
+        "Ladybug",
+        "kwami",
+        "ZAG"
+      ]
+    },
+    {
+      "id": "power-rangers",
+      "category": "Superheroes",
+      "answer": "Power Rangers",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "morphin grid",
+        "Zords",
+        "teenagers",
+        "colour-coded",
+        "Megazord",
+        "Rita Repulsa",
+        "morphers",
+        "team",
+        "Saban"
+      ]
+    },
+    {
+      "id": "he-man",
+      "category": "Superheroes",
+      "answer": "He-Man",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Prince Adam",
+        "Eternia",
+        "Power Sword",
+        "Castle Grayskull",
+        "By the Power of Grayskull",
+        "Skeletor",
+        "Masters of the Universe",
+        "Battle Cat",
+        "Mattel"
+      ]
+    },
+    {
+      "id": "she-ra",
+      "category": "Superheroes",
+      "answer": "She-Ra",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Adora",
+        "Princess of Power",
+        "Etheria",
+        "Sword of Protection",
+        "Horde",
+        "Swift Wind",
+        "Catra",
+        "Rebellion",
+        "Mattel"
+      ]
+    },
+    {
+      "id": "the-incredibles",
+      "category": "Superheroes",
+      "answer": "The Incredibles",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Mr Incredible",
+        "Elastigirl",
+        "Violet",
+        "Dash",
+        "Jack-Jack",
+        "Parr family",
+        "Edna Mode",
+        "superhero family",
+        "Pixar"
+      ]
+    },
+    {
+      "id": "miracleman",
+      "category": "Superheroes",
+      "answer": "Miracleman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Michael Moran",
+        "Alan Moore",
+        "British superhero",
+        "Shazam inspiration",
+        "flight",
+        "super strength",
+        "golden age",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "the-mask",
+      "category": "Superheroes",
+      "answer": "The Mask",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Stanley Ipkiss",
+        "green face",
+        "cartoon physics",
+        "chaos",
+        "yellow suit",
+        "comic",
+        "Dark Horse",
+        "Jim Carrey",
+        "wild transformation",
+        "bank clerk"
+      ]
+    },
+    {
+      "id": "the-crow",
+      "category": "Superheroes",
+      "answer": "The Crow",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Eric Draven",
+        "black makeup",
+        "revenge",
+        "resurrection",
+        "gothic",
+        "antihero",
+        "James O'Barr",
+        "Caliber"
+      ]
+    },
+    {
+      "id": "kick-ass",
+      "category": "Superheroes",
+      "answer": "Kick-Ass",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Dave Lizewski",
+        "real-world superhero",
+        "green suit",
+        "Hit-Girl",
+        "Mindy",
+        "no powers",
+        "comic",
+        "Mark Millar",
+        "Icon"
+      ]
+    },
+    {
+      "id": "hit-girl",
+      "category": "Superheroes",
+      "answer": "Hit-Girl",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Mindy McCready",
+        "Kick-Ass",
+        "purple wig",
+        "martial arts",
+        "assassin",
+        "Dave Lizewski",
+        "comic",
+        "young vigilante",
+        "Icon"
+      ]
+    },
+    {
+      "id": "the-phantom",
+      "category": "Superheroes",
+      "answer": "The Phantom",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kit Walker",
+        "Bengalla",
+        "purple suit",
+        "skull ring",
+        "jungle",
+        "Ghost Who Walks",
+        "horse Hero",
+        "masked hero",
+        "King Features"
+      ]
+    },
+    {
+      "id": "the-shadow",
+      "category": "Superheroes",
+      "answer": "The Shadow",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Lamont Cranston",
+        "Who knows what evil",
+        "hat",
+        "red scarf",
+        "radio hero",
+        "invisibility",
+        "crime fighter",
+        "pulp",
+        "Street & Smith"
+      ]
+    },
+    {
+      "id": "the-lone-ranger",
+      "category": "Superheroes",
+      "answer": "The Lone Ranger",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Tonto",
+        "silver bullets",
+        "masked",
+        "white horse",
+        "Kemosabe",
+        "western",
+        "justice",
+        "Texas",
+        "silver star badge"
+      ]
+    },
+    {
+      "id": "kamen-rider",
+      "category": "Superheroes",
+      "answer": "Kamen Rider",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "henshin",
+        "motorcycle",
+        "insect helmet",
+        "tokusatsu",
+        "belt",
+        "Japanese hero",
+        "masked",
+        "Toei"
+      ]
+    },
+    {
+      "id": "sailor-moon",
+      "category": "Superheroes",
+      "answer": "Sailor Moon",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Usagi Tsukino",
+        "Tuxedo Mask",
+        "Luna",
+        "Tokyo",
+        "magical girl",
+        "Kodansha",
+        "crescent wand",
+        "schoolgirl heroine",
+        "transformation phrase"
+      ]
+    },
+    {
+      "id": "astro-boy",
+      "category": "Superheroes",
+      "answer": "Astro Boy",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Atom",
+        "Mighty Atom",
+        "Dr Tenma",
+        "Osamu Tezuka",
+        "flight",
+        "robot",
+        "anime",
+        "Tezuka"
+      ]
+    },
+    {
+      "id": "the-powerpuff-girls",
+      "category": "Superheroes",
+      "answer": "The Powerpuff Girls",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Blossom",
+        "Bubbles",
+        "Buttercup",
+        "Townsville",
+        "Professor Utonium",
+        "Chemical X",
+        "Mojo Jojo",
+        "superpowered sisters",
+        "Cartoon Network"
+      ]
+    },
+    {
+      "id": "ben-10",
+      "category": "Superheroes",
+      "answer": "Ben 10",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Omnitrix",
+        "aliens",
+        "Gwen",
+        "Grandpa Max",
+        "10 years old",
+        "green watch",
+        "Heatblast",
+        "Cartoon Network"
+      ]
+    },
+    {
+      "id": "danny-phantom",
+      "category": "Superheroes",
+      "answer": "Danny Phantom",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "ghost powers",
+        "Amity Park",
+        "half ghost",
+        "Sam Manson",
+        "Tucker Foley",
+        "portal",
+        "Nickelodeon",
+        "intangibility",
+        "teen hero"
+      ]
+    },
+    {
+      "id": "kim-possible",
+      "category": "Superheroes",
+      "answer": "Kim Possible",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Ron Stoppable",
+        "Wade",
+        "Shego",
+        "Drakken",
+        "teen spy",
+        "Bueno Nacho",
+        "mission",
+        "suit",
+        "Disney"
+      ]
+    },
+    {
+      "id": "the-teenage-mutant-ninja-turtles",
+      "category": "Superheroes",
+      "answer": "The Teenage Mutant Ninja Turtles",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Leonardo",
+        "Raphael",
+        "Donatello",
+        "Michelangelo",
+        "Splinter",
+        "New York sewers",
+        "pizza",
+        "Mirage"
+      ]
+    },
+    {
+      "id": "april-o-neil",
+      "category": "Superheroes",
+      "answer": "April O'Neil",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "reporter",
+        "Teenage Mutant Ninja Turtles",
+        "yellow jumpsuit",
+        "Channel 6",
+        "New York",
+        "journalist",
+        "friend",
+        "TMNT",
+        "Mirage"
+      ]
+    },
+    {
+      "id": "casey-jones",
+      "category": "Superheroes",
+      "answer": "Casey Jones",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "hockey mask",
+        "vigilante",
+        "sports equipment",
+        "TMNT",
+        "New York",
+        "golf bag",
+        "April O'Neil",
+        "street fighter",
+        "Mirage"
+      ]
+    },
+    {
+      "id": "the-inhumans",
+      "category": "Superheroes",
+      "answer": "The Inhumans",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Black Bolt",
+        "Medusa",
+        "Attilan",
+        "Terrigen Mist",
+        "royal family",
+        "Lockjaw",
+        "Crystal",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "black-bolt",
+      "category": "Superheroes",
+      "answer": "Black Bolt",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "voice",
+        "Inhumans",
+        "Attilan",
+        "silent",
+        "Medusa",
+        "energy",
+        "king",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "medusa",
+      "category": "Superheroes",
+      "answer": "Medusa",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "prehenile hair",
+        "Inhumans",
+        "Attilan",
+        "Black Bolt",
+        "red hair",
+        "royal",
+        "Marvel",
+        "hair control"
+      ]
+    },
+    {
+      "id": "lockjaw",
+      "category": "Superheroes",
+      "answer": "Lockjaw",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "giant dog",
+        "Inhumans",
+        "teleportation",
+        "blue",
+        "Attilan",
+        "Crystal",
+        "pet",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "the-eternals",
+      "category": "Superheroes",
+      "answer": "The Eternals",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "immortals",
+        "Celestials",
+        "Ikaris",
+        "Sersi",
+        "Thena",
+        "Kingo",
+        "Earth",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "ikaris",
+      "category": "Superheroes",
+      "answer": "Ikaris",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Eternals",
+        "flight",
+        "eye beams",
+        "Celestial",
+        "Sersi",
+        "super strength",
+        "blue suit",
+        "immortal",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "sersi",
+      "category": "Superheroes",
+      "answer": "Sersi",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Eternals",
+        "matter transmutation",
+        "Ikaris",
+        "immortal",
+        "Earth",
+        "Kingo",
+        "Marvel",
+        "Celestial"
+      ]
+    },
+    {
+      "id": "the-watcher",
+      "category": "Superheroes",
+      "answer": "The Watcher",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Uatu",
+        "What If",
+        "cosmic observer",
+        "Earth",
+        "multiverse",
+        "big head",
+        "oath",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "spider-gwen",
+      "category": "Superheroes",
+      "answer": "Spider-Gwen",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Earth-65",
+        "drummer",
+        "white hood",
+        "webs",
+        "Peter Parker",
+        "Marvel",
+        "alternate universe",
+        "band member",
+        "mask with ponytail"
+      ]
+    },
+    {
+      "id": "spider-woman",
+      "category": "Superheroes",
+      "answer": "Spider-Woman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jessica Drew",
+        "hydra",
+        "venom blasts",
+        "webs",
+        "S.H.I.E.L.D.",
+        "red and yellow",
+        "arachnid",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "silk",
+      "category": "Superheroes",
+      "answer": "Silk",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Cindy Moon",
+        "radioactive spider",
+        "Peter Parker",
+        "webbing",
+        "Korean-American",
+        "Spider-Verse",
+        "Marvel",
+        "enhanced senses",
+        "confined in bunker"
+      ]
+    },
+    {
+      "id": "ironheart",
+      "category": "Superheroes",
+      "answer": "Ironheart",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Riri Williams",
+        "armour",
+        "MIT",
+        "Tony Stark",
+        "AI N.A.T.A.L.I.E.",
+        "Chicago",
+        "inventor",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "america-chavez",
+      "category": "Superheroes",
+      "answer": "America Chavez",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "star portals",
+        "multiverse",
+        "Utopian Parallel",
+        "punch",
+        "Young Avengers",
+        "Doctor Strange",
+        "denim jacket",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "kate-bishop",
+      "category": "Superheroes",
+      "answer": "Kate Bishop",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "archer",
+        "Hawkeye",
+        "Young Avengers",
+        "trick arrows",
+        "purple",
+        "Clint Barton",
+        "New York",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "wiccan",
+      "category": "Superheroes",
+      "answer": "Wiccan",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Billy Kaplan",
+        "magic",
+        "Scarlet Witch",
+        "Young Avengers",
+        "Teddy Altman",
+        "reality warping",
+        "Marvel",
+        "son"
+      ]
+    },
+    {
+      "id": "speed",
+      "category": "Superheroes",
+      "answer": "Speed",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Tommy Shepherd",
+        "Young Avengers",
+        "Wiccan",
+        "twin",
+        "Scarlet Witch",
+        "Marvel",
+        "Quicksilver-like",
+        "reality manipulation",
+        "teen hero"
+      ]
+    },
+    {
+      "id": "hulkling",
+      "category": "Superheroes",
+      "answer": "Hulkling",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Teddy Altman",
+        "Kree-Skrull",
+        "Young Avengers",
+        "Wiccan",
+        "shapeshifting",
+        "emperor",
+        "Marvel",
+        "green"
+      ]
+    },
+    {
+      "id": "the-sentry",
+      "category": "Superheroes",
+      "answer": "The Sentry",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Robert Reynolds",
+        "golden",
+        "Void",
+        "super strength",
+        "Marvel",
+        "sun",
+        "memory",
+        "hero"
+      ]
+    },
+    {
+      "id": "moon-girl",
+      "category": "Superheroes",
+      "answer": "Moon Girl",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Lunella Lafayette",
+        "Devil Dinosaur",
+        "genius",
+        "New York",
+        "Inhuman",
+        "red hair",
+        "Marvel",
+        "young inventor"
+      ]
+    },
+    {
+      "id": "devil-dinosaur",
+      "category": "Superheroes",
+      "answer": "Devil Dinosaur",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Moon Girl",
+        "prehistoric",
+        "telepathy",
+        "Marvel",
+        "friend",
+        "giant",
+        "red scales",
+        "loud roar",
+        "time-displaced creature"
+      ]
+    },
+    {
+      "id": "elsa-bloodstone",
+      "category": "Superheroes",
+      "answer": "Elsa Bloodstone",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "monster hunter",
+        "monsters",
+        "shotgun",
+        "Marvel",
+        "red hair",
+        "supernatural",
+        "British",
+        "Nextwave team",
+        "cursed gem legacy"
+      ]
+    },
+    {
+      "id": "howard-the-duck",
+      "category": "Superheroes",
+      "answer": "Howard the Duck",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Earth-791021",
+        "detective",
+        "Quack-Fu",
+        "Marvel",
+        "Glenna",
+        "Cleveland",
+        "satire",
+        "cigar-smoking",
+        "trapped on Earth"
+      ]
+    },
+    {
+      "id": "the-prowler",
+      "category": "Superheroes",
+      "answer": "The Prowler",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Aaron Davis",
+        "purple suit",
+        "Miles Morales",
+        "burglar",
+        "claws",
+        "Brooklyn",
+        "Marvel",
+        "uncle"
+      ]
+    },
+    {
+      "id": "misty-knight",
+      "category": "Superheroes",
+      "answer": "Misty Knight",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "bionic arm",
+        "detective",
+        "Heroes for Hire",
+        "Colleen Wing",
+        "Luke Cage",
+        "New York",
+        "Marvel",
+        "police"
+      ]
+    },
+    {
+      "id": "colleen-wing",
+      "category": "Superheroes",
+      "answer": "Colleen Wing",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "samurai",
+        "Iron Fist",
+        "Daughters of the Dragon",
+        "sword",
+        "New York",
+        "martial arts",
+        "Misty Knight",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "the-blue-marvel",
+      "category": "Superheroes",
+      "answer": "The Blue Marvel",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Adam Brashear",
+        "anti-matter",
+        "scientist",
+        "Avengers",
+        "super strength",
+        "masked",
+        "hero",
+        "physicist",
+        "flight"
+      ]
+    },
+    {
+      "id": "spectrum",
+      "category": "Superheroes",
+      "answer": "Spectrum",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Monica Rambeau",
+        "energy",
+        "photon",
+        "Captain Marvel",
+        "Avengers",
+        "light",
+        "Marvel",
+        "WandaVision"
+      ]
+    },
+    {
+      "id": "quicksilver",
+      "category": "Superheroes",
+      "answer": "Quicksilver",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Pietro Maximoff",
+        "super speed",
+        "Scarlet Witch",
+        "twin",
+        "X-Men",
+        "Avengers",
+        "silver hair",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "polaris",
+      "category": "Superheroes",
+      "answer": "Polaris",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Lorna Dane",
+        "magnetism",
+        "green hair",
+        "Magneto",
+        "X-Men",
+        "mutant",
+        "Marvel",
+        "metal"
+      ]
+    },
+    {
+      "id": "bishop",
+      "category": "Superheroes",
+      "answer": "Bishop",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "time-travelling",
+        "X-Men",
+        "energy absorption",
+        "future",
+        "M",
+        "mutant",
+        "Marvel",
+        "tattooed face",
+        "law enforcement past"
+      ]
+    },
+    {
+      "id": "forge",
+      "category": "Superheroes",
+      "answer": "Forge",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "inventor",
+        "X-Men",
+        "mutant",
+        "technology",
+        "mechanical genius",
+        "prosthetic",
+        "Marvel",
+        "invention"
+      ]
+    },
+    {
+      "id": "jubilee",
+      "category": "Superheroes",
+      "answer": "Jubilee",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jubilation Lee",
+        "fireworks",
+        "X-Men",
+        "yellow coat",
+        "mall",
+        "mutant",
+        "Marvel",
+        "pyrotechnics"
+      ]
+    },
+    {
+      "id": "dazzler",
+      "category": "Superheroes",
+      "answer": "Dazzler",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Alison Blaire",
+        "music",
+        "light",
+        "disco",
+        "X-Men",
+        "singer",
+        "roller skates",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "sunspot",
+      "category": "Superheroes",
+      "answer": "Sunspot",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Roberto da Costa",
+        "solar energy",
+        "New Mutants",
+        "Brazil",
+        "black sun",
+        "Marvel",
+        "mutant",
+        "strength"
+      ]
+    },
+    {
+      "id": "cannonball",
+      "category": "Superheroes",
+      "answer": "Cannonball",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Sam Guthrie",
+        "blast field",
+        "New Mutants",
+        "flight",
+        "Kentucky",
+        "Marvel",
+        "mutant",
+        "invulnerable"
+      ]
+    },
+    {
+      "id": "magik",
+      "category": "Superheroes",
+      "answer": "Magik",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Illyana Rasputin",
+        "Soul Sword",
+        "Limbo",
+        "New Mutants",
+        "teleportation",
+        "Colossus",
+        "sorcery",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "legion",
+      "category": "Superheroes",
+      "answer": "Legion",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "David Haller",
+        "multiple personalities",
+        "Professor X",
+        "reality warping",
+        "X-Men",
+        "telepathy",
+        "Marvel",
+        "mutant"
+      ]
+    },
+    {
+      "id": "x-23",
+      "category": "Superheroes",
+      "answer": "X-23",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Laura Kinney",
+        "Wolverine",
+        "claws",
+        "clone",
+        "healing factor",
+        "X-Men",
+        "All-New",
+        "Marvel",
+        "X-23"
+      ]
+    },
+    {
+      "id": "old-man-logan",
+      "category": "Superheroes",
+      "answer": "Old Man Logan",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "alternate future",
+        "Wolverine",
+        "Hulk Gang",
+        "western",
+        "dystopia",
+        "Marvel",
+        "healing",
+        "claws",
+        "eye injury",
+        "road trip"
+      ]
+    },
+    {
+      "id": "the-beyonder",
+      "category": "Superheroes",
+      "answer": "The Beyonder",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Secret Wars",
+        "cosmic",
+        "Battleworld",
+        "omnipotent",
+        "Marvel",
+        "white",
+        "reality",
+        "entity"
+      ]
+    },
+    {
+      "id": "thanos",
+      "category": "Superheroes",
+      "answer": "Thanos",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Titan",
+        "Infinity Gauntlet",
+        "Mad Titan",
+        "Infinity Stones",
+        "Avengers",
+        "purple",
+        "cosmic",
+        "villain",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "loki",
+      "category": "Superheroes",
+      "answer": "Loki",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Asgard",
+        "trickster",
+        "God of Mischief",
+        "Thor",
+        "magic",
+        "green",
+        "shape-shifting",
+        "Jotun",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "venom",
+      "category": "Superheroes",
+      "answer": "Venom",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Eddie Brock",
+        "symbiote",
+        "Spider-Man",
+        "black suit",
+        "lethal protector",
+        "tooth",
+        "Klyntar",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "carnage",
+      "category": "Superheroes",
+      "answer": "Carnage",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Cletus Kasady",
+        "red symbiote",
+        "Venom",
+        "serial killer",
+        "spider-like",
+        "Marvel",
+        "chaos",
+        "symbiote"
+      ]
+    },
+    {
+      "id": "doctor-doom",
+      "category": "Superheroes",
+      "answer": "Doctor Doom",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Latveria",
+        "metal mask",
+        "Fantastic Four",
+        "science and magic",
+        "green cloak",
+        "villain",
+        "Marvel",
+        "ruler",
+        "genius inventor"
+      ]
+    },
+    {
+      "id": "green-goblin",
+      "category": "Superheroes",
+      "answer": "Green Goblin",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Norman Osborn",
+        "glider",
+        "pumpkin bombs",
+        "Spider-Man",
+        "Oscorp",
+        "purple",
+        "villain",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "kingpin",
+      "category": "Superheroes",
+      "answer": "Kingpin",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Wilson Fisk",
+        "New York crime boss",
+        "white suit",
+        "Daredevil",
+        "Spider-Man",
+        "cane",
+        "massive",
+        "villain",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "red-skull",
+      "category": "Superheroes",
+      "answer": "Red Skull",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Johann Schmidt",
+        "Hydra",
+        "Captain America",
+        "Tesseract",
+        "villain",
+        "Nazi",
+        "Marvel",
+        "fascist ideology",
+        "Cosmic Cube",
+        "burn scars"
+      ]
+    },
+    {
+      "id": "ultron",
+      "category": "Superheroes",
+      "answer": "Ultron",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "robot",
+        "Hank Pym",
+        "Avengers",
+        "artificial intelligence",
+        "metal",
+        "Vision",
+        "villain",
+        "sentient",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "mysterio",
+      "category": "Superheroes",
+      "answer": "Mysterio",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Quentin Beck",
+        "illusion",
+        "fishbowl helmet",
+        "Spider-Man",
+        "special effects",
+        "green cape",
+        "villain",
+        "holograms",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "vulture",
+      "category": "Superheroes",
+      "answer": "Vulture",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Adrian Toomes",
+        "wingsuit",
+        "Spider-Man",
+        "flight",
+        "mechanical wings",
+        "villain",
+        "New York",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "doctor-octopus",
+      "category": "Superheroes",
+      "answer": "Doctor Octopus",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Otto Octavius",
+        "four metal arms",
+        "Spider-Man",
+        "scientist",
+        "tentacles",
+        "villain",
+        "mechanical",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "lizard",
+      "category": "Superheroes",
+      "answer": "Lizard",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Curt Connors",
+        "reptile",
+        "Spider-Man",
+        "scientist",
+        "tail",
+        "regeneration",
+        "villain",
+        "Florida",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "sandman",
+      "category": "Superheroes",
+      "answer": "Sandman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Flint Marko",
+        "sand",
+        "Spider-Man",
+        "shape-shifting",
+        "beach",
+        "villain",
+        "grain",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "electro",
+      "category": "Superheroes",
+      "answer": "Electro",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Max Dillon",
+        "electricity",
+        "Spider-Man",
+        "lightning",
+        "villain",
+        "power lines",
+        "Marvel",
+        "energy"
+      ]
+    },
+    {
+      "id": "kraven-the-hunter",
+      "category": "Superheroes",
+      "answer": "Kraven the Hunter",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Sergei Kravinoff",
+        "Spider-Man",
+        "lion vest",
+        "jungle",
+        "villain",
+        "hunt",
+        "Marvel",
+        "trophies",
+        "safari gear"
+      ]
+    },
+    {
+      "id": "hela",
+      "category": "Superheroes",
+      "answer": "Hela",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Asgard",
+        "Goddess of Death",
+        "Thor",
+        "green and black",
+        "Necroswords",
+        "Odin",
+        "villain",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "killmonger",
+      "category": "Superheroes",
+      "answer": "Killmonger",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Erik Stevens",
+        "Wakanda",
+        "Black Panther",
+        "gold necklace",
+        "N'Jadaka",
+        "villain",
+        "Michael B Jordan",
+        "Marvel"
+      ]
+    },
+    {
+      "id": "m-o-d-o-k",
+      "category": "Superheroes",
+      "answer": "M.O.D.O.K.",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "giant head",
+        "A.I.M.",
+        "floating chair",
+        "villain",
+        "Marvel",
+        "George Tarleton",
+        "acronym",
+        "science",
+        "M.O.D.O.K."
+      ]
+    },
+    {
+      "id": "dormammu",
+      "category": "Superheroes",
+      "answer": "Dormammu",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Dark Dimension",
+        "Doctor Strange",
+        "flaming head",
+        "mystic",
+        "villain",
+        "Clea",
+        "Marvel",
+        "entity"
+      ]
+    },
+    {
+      "id": "kang-the-conqueror",
+      "category": "Superheroes",
+      "answer": "Kang the Conqueror",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Nathaniel Richards",
+        "time traveller",
+        "variant",
+        "Avengers",
+        "blue face",
+        "future",
+        "Marvel",
+        "multiverse villain",
+        "armored warlord"
+      ]
+    },
+    {
+      "id": "galactus",
+      "category": "Superheroes",
+      "answer": "Galactus",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Devourer of Worlds",
+        "Silver Surfer",
+        "cosmic",
+        "purple helmet",
+        "planet",
+        "Marvel",
+        "world eater",
+        "entity"
+      ]
+    },
+    {
+      "id": "apocalypse",
+      "category": "Superheroes",
+      "answer": "Apocalypse",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "En Sabah Nur",
+        "X-Men",
+        "ancient mutant",
+        "Four Horsemen",
+        "blue grey",
+        "survival of the fittest",
+        "Marvel",
+        "villain"
+      ]
+    },
+    {
+      "id": "sentinel",
+      "category": "Superheroes",
+      "answer": "Sentinel",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "mutant hunter",
+        "robot",
+        "X-Men",
+        "purple",
+        "Trask",
+        "programmed",
+        "Marvel",
+        "machine"
+      ]
+    },
+    {
+      "id": "darkseid",
+      "category": "Superheroes",
+      "answer": "Darkseid",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Apokolips",
+        "Omega Beams",
+        "Anti-Life Equation",
+        "New Gods",
+        "Superman",
+        "Justice League",
+        "stone face",
+        "villain",
+        "DC"
+      ]
+    },
+    {
+      "id": "joker",
+      "category": "Superheroes",
+      "answer": "Joker",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Gotham",
+        "clown prince",
+        "Batman",
+        "purple suit",
+        "laugh",
+        "Harley Quinn",
+        "chaos",
+        "villain",
+        "DC"
+      ]
+    },
+    {
+      "id": "harley-quinn",
+      "category": "Superheroes",
+      "answer": "Harley Quinn",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Harleen Quinzel",
+        "jester",
+        "Joker",
+        "Gotham",
+        "mallet",
+        "Birds of Prey",
+        "red and black",
+        "antihero",
+        "DC"
+      ]
+    },
+    {
+      "id": "lex-luthor",
+      "category": "Superheroes",
+      "answer": "Lex Luthor",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Metropolis",
+        "bald",
+        "Superman",
+        "genius",
+        "kryptonite",
+        "villain",
+        "green armour",
+        "DC"
+      ]
+    },
+    {
+      "id": "the-riddler",
+      "category": "Superheroes",
+      "answer": "The Riddler",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Edward Nygma",
+        "question marks",
+        "puzzles",
+        "Batman",
+        "green suit",
+        "Gotham",
+        "riddles",
+        "villain",
+        "DC"
+      ]
+    },
+    {
+      "id": "catwoman",
+      "category": "Superheroes",
+      "answer": "Catwoman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Selina Kyle",
+        "whip",
+        "Gotham",
+        "cat burglar",
+        "Batman",
+        "black catsuit",
+        "antihero",
+        "jewels",
+        "DC"
+      ]
+    },
+    {
+      "id": "two-face",
+      "category": "Superheroes",
+      "answer": "Two-Face",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Harvey Dent",
+        "coin",
+        "Batman",
+        "Gotham",
+        "district attorney",
+        "split personality",
+        "villain",
+        "DC"
+      ]
+    },
+    {
+      "id": "penguin",
+      "category": "Superheroes",
+      "answer": "Penguin",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Oswald Cobblepot",
+        "umbrella",
+        "Gotham",
+        "Iceberg Lounge",
+        "Batman",
+        "top hat",
+        "crime boss",
+        "villain",
+        "DC"
+      ]
+    },
+    {
+      "id": "poison-ivy",
+      "category": "Superheroes",
+      "answer": "Poison Ivy",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Pamela Isley",
+        "plants",
+        "Gotham",
+        "botany",
+        "green skin",
+        "Harley Quinn",
+        "eco-terrorist",
+        "villain",
+        "DC"
+      ]
+    },
+    {
+      "id": "scarecrow",
+      "category": "Superheroes",
+      "answer": "Scarecrow",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jonathan Crane",
+        "fear toxin",
+        "Batman",
+        "Gotham",
+        "psychology",
+        "nightmare",
+        "villain",
+        "DC"
+      ]
+    },
+    {
+      "id": "bane",
+      "category": "Superheroes",
+      "answer": "Bane",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Venom",
+        "mask",
+        "Batman",
+        "Gotham",
+        "broken back",
+        "muscle",
+        "Santa Prisca",
+        "villain",
+        "DC"
+      ]
+    },
+    {
+      "id": "ra-s-al-ghul",
+      "category": "Superheroes",
+      "answer": "Ra's al Ghul",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "League of Assassins",
+        "Lazarus Pit",
+        "immortal",
+        "Batman",
+        "Talia",
+        "Demon's Head",
+        "villain",
+        "DC"
+      ]
+    },
+    {
+      "id": "deathstroke",
+      "category": "Superheroes",
+      "answer": "Deathstroke",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Slade Wilson",
+        "mercenary",
+        "Teen Titans",
+        "orange and black",
+        "sword",
+        "enhanced",
+        "Terminator",
+        "DC"
+      ]
+    },
+    {
+      "id": "sinestro",
+      "category": "Superheroes",
+      "answer": "Sinestro",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "yellow ring",
+        "fear",
+        "Green Lantern",
+        "Korugar",
+        "Yellow Lantern Corps",
+        "power ring",
+        "villain",
+        "DC"
+      ]
+    },
+    {
+      "id": "black-adam",
+      "category": "Superheroes",
+      "answer": "Black Adam",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kahndaq",
+        "Shazam",
+        "lightning",
+        "antihero",
+        "magic",
+        "villain",
+        "DC",
+        "ancient champion",
+        "Dwayne Johnson"
+      ]
+    },
+    {
+      "id": "reverse-flash",
+      "category": "Superheroes",
+      "answer": "Reverse-Flash",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Eobard Thawne",
+        "yellow suit",
+        "Barry Allen",
+        "speed force",
+        "time travel",
+        "negative speed force",
+        "villain",
+        "DC"
+      ]
+    },
+    {
+      "id": "captain-cold",
+      "category": "Superheroes",
+      "answer": "Captain Cold",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Leonard Snart",
+        "Rogues",
+        "Flash",
+        "Central City",
+        "parka",
+        "villain",
+        "DC",
+        "freeze gun",
+        "criminal leader"
+      ]
+    },
+    {
+      "id": "gorilla-grodd",
+      "category": "Superheroes",
+      "answer": "Gorilla Grodd",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Flash",
+        "mind control",
+        "villain",
+        "DC",
+        "super intelligence",
+        "ape",
+        "telepathy",
+        "red eyes",
+        "exposed brain"
+      ]
+    },
+    {
+      "id": "brainiac",
+      "category": "Superheroes",
+      "answer": "Brainiac",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kandor",
+        "bottle cities",
+        "Superman",
+        "alien android",
+        "green",
+        "12th-level intellect",
+        "villain",
+        "DC"
+      ]
+    },
+    {
+      "id": "general-zod",
+      "category": "Superheroes",
+      "answer": "General Zod",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Krypton",
+        "kneel",
+        "Superman",
+        "military",
+        "black suit",
+        "Kryptonian",
+        "villain",
+        "Faora",
+        "DC"
+      ]
+    },
+    {
+      "id": "doomsday",
+      "category": "Superheroes",
+      "answer": "Doomsday",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "killed Superman",
+        "spikes",
+        "Krypton",
+        "monster",
+        "strength",
+        "villain",
+        "DC",
+        "destruction"
+      ]
+    },
+    {
+      "id": "darkseid-s-steppenwolf",
+      "category": "Superheroes",
+      "answer": "Darkseid's Steppenwolf",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Apokolips",
+        "axe",
+        "Parademons",
+        "Justice League",
+        "New Gods",
+        "villain",
+        "conqueror",
+        "DC"
+      ]
+    },
+    {
+      "id": "cheetah",
+      "category": "Superheroes",
+      "answer": "Cheetah",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Barbara Minerva",
+        "Wonder Woman",
+        "speed",
+        "claws",
+        "villain",
+        "DC",
+        "artifact",
+        "archaeologist",
+        "cursed transformation"
+      ]
+    },
+    {
+      "id": "circe",
+      "category": "Superheroes",
+      "answer": "Circe",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "sorceress",
+        "Wonder Woman",
+        "Greek mythology",
+        "magic",
+        "villain",
+        "Themyscira",
+        "DC",
+        "witch"
+      ]
+    },
+    {
+      "id": "ares",
+      "category": "Superheroes",
+      "answer": "Ares",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Greek god of war",
+        "Wonder Woman",
+        "armour",
+        "war",
+        "Olympus",
+        "villain",
+        "DC",
+        "deity"
+      ]
+    },
+    {
+      "id": "black-manta",
+      "category": "Superheroes",
+      "answer": "Black Manta",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "David Hyde",
+        "Aquaman",
+        "Atlantis",
+        "submarine",
+        "villain",
+        "DC",
+        "laser",
+        "red helmet",
+        "revenge-driven"
+      ]
+    },
+    {
+      "id": "ocean-master",
+      "category": "Superheroes",
+      "answer": "Ocean Master",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Orm",
+        "Aquaman",
+        "Atlantis",
+        "trident",
+        "Mera",
+        "villain",
+        "DC",
+        "half-brother"
+      ]
+    },
+    {
+      "id": "the-court-of-owls",
+      "category": "Superheroes",
+      "answer": "The Court of Owls",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Gotham secret society",
+        "Talons",
+        "Batman",
+        "owl masks",
+        "elite",
+        "underground",
+        "villains",
+        "DC"
+      ]
+    },
+    {
+      "id": "hush",
+      "category": "Superheroes",
+      "answer": "Hush",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Thomas Elliot",
+        "bandages",
+        "Batman",
+        "Gotham",
+        "surgeon",
+        "childhood friend",
+        "villain",
+        "DC"
+      ]
+    },
+    {
+      "id": "clayface",
+      "category": "Superheroes",
+      "answer": "Clayface",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Basil Karlo",
+        "shape-shifting",
+        "mud",
+        "Batman",
+        "actor",
+        "Gotham",
+        "villain",
+        "DC"
+      ]
+    },
+    {
+      "id": "killer-croc",
+      "category": "Superheroes",
+      "answer": "Killer Croc",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Waylon Jones",
+        "reptile",
+        "Gotham",
+        "scales",
+        "Batman",
+        "sewers",
+        "villain",
+        "DC"
+      ]
+    },
+    {
+      "id": "mr-freeze",
+      "category": "Superheroes",
+      "answer": "Mr Freeze",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Victor Fries",
+        "ice gun",
+        "Nora",
+        "Gotham",
+        "cryogenics",
+        "Batman",
+        "villain",
+        "DC"
+      ]
+    },
+    {
+      "id": "livewire",
+      "category": "Superheroes",
+      "answer": "Livewire",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Leslie Willis",
+        "electricity",
+        "Superman",
+        "radio DJ",
+        "DC",
+        "villain",
+        "energy",
+        "Metropolis"
+      ]
+    },
+    {
+      "id": "parasite",
+      "category": "Superheroes",
+      "answer": "Parasite",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Rudy Jones",
+        "absorbs powers",
+        "Superman",
+        "purple",
+        "energy",
+        "villain",
+        "DC",
+        "Metropolis"
+      ]
+    },
+    {
+      "id": "toyman",
+      "category": "Superheroes",
+      "answer": "Toyman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "toys",
+        "Superman",
+        "Winslow Schott",
+        "robot",
+        "villain",
+        "DC",
+        "Metropolis",
+        "inventor"
+      ]
+    },
+    {
+      "id": "mongul",
+      "category": "Superheroes",
+      "answer": "Mongul",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Warworld",
+        "Superman",
+        "gladiator",
+        "alien",
+        "villain",
+        "DC",
+        "yellow",
+        "conqueror"
+      ]
+    },
+    {
+      "id": "starro",
+      "category": "Superheroes",
+      "answer": "Starro",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "giant starfish",
+        "Justice League",
+        "mind control",
+        "alien",
+        "DC",
+        "parasite",
+        "villain",
+        "cosmic"
+      ]
+    },
+    {
+      "id": "lobo",
+      "category": "Superheroes",
+      "answer": "Lobo",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Czarnia",
+        "bounty hunter",
+        "space",
+        "dolphins",
+        "motorcycle",
+        "DC",
+        "antihero",
+        "Main Man"
+      ]
+    },
+    {
+      "id": "the-anti-monitor",
+      "category": "Superheroes",
+      "answer": "The Anti-Monitor",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Crisis on Infinite Earths",
+        "multiverse",
+        "cosmic",
+        "villain",
+        "DC",
+        "destroyer",
+        "shadow being",
+        "universe eraser",
+        "god-like power"
+      ]
+    },
+    {
+      "id": "the-monitor",
+      "category": "Superheroes",
+      "answer": "The Monitor",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "multiverse",
+        "Crisis",
+        "cosmic",
+        "DC",
+        "Marv Wolfman",
+        "observer",
+        "entity",
+        "white design",
+        "data archivist"
+      ]
+    },
+    {
+      "id": "trigon",
+      "category": "Superheroes",
+      "answer": "Trigon",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "demon",
+        "Raven",
+        "Teen Titans",
+        "Azarath",
+        "red",
+        "evil",
+        "DC",
+        "father"
+      ]
+    },
+    {
+      "id": "brother-blood",
+      "category": "Superheroes",
+      "answer": "Brother Blood",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "H.I.V.E.",
+        "Teen Titans",
+        "cult leader",
+        "red",
+        "DC",
+        "villain",
+        "religious cult",
+        "Sebastian"
+      ]
+    },
+    {
+      "id": "terra",
+      "category": "Superheroes",
+      "answer": "Terra",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Tara Markov",
+        "Teen Titans",
+        "earth powers",
+        "Deathstroke",
+        "stone",
+        "betrayal",
+        "DC",
+        "geokinesis"
+      ]
+    },
+    {
+      "id": "mammoth",
+      "category": "Superheroes",
+      "answer": "Mammoth",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Teen Titans",
+        "H.I.V.E.",
+        "super strength",
+        "villain",
+        "DC",
+        "large",
+        "Simmons",
+        "brother"
+      ]
+    },
+    {
+      "id": "killer-frost",
+      "category": "Superheroes",
+      "answer": "Killer Frost",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Caitlin Snow",
+        "ice powers",
+        "Flash",
+        "cold",
+        "villain",
+        "DC",
+        "cryo",
+        "blue"
+      ]
+    },
+    {
+      "id": "the-thinker",
+      "category": "Superheroes",
+      "answer": "The Thinker",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Clifford DeVoe",
+        "intellect",
+        "Flash",
+        "technology",
+        "villain",
+        "DC",
+        "thinking cap",
+        "Central City"
+      ]
+    },
+    {
+      "id": "solomon-grundy",
+      "category": "Superheroes",
+      "answer": "Solomon Grundy",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "born on a Monday",
+        "Cyrus Gold",
+        "zombie",
+        "Gotham",
+        "Swamp",
+        "villain",
+        "DC",
+        "immortal"
+      ]
+    },
+    {
+      "id": "eclipso",
+      "category": "Superheroes",
+      "answer": "Eclipso",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "black diamond",
+        "spirit of vengeance",
+        "DC",
+        "darkness",
+        "villain",
+        "Bruce Gordon",
+        "possesses",
+        "entity"
+      ]
+    },
+    {
+      "id": "the-enchantress",
+      "category": "Superheroes",
+      "answer": "The Enchantress",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "June Moone",
+        "magic",
+        "Suicide Squad",
+        "witch",
+        "DC",
+        "villain",
+        "possessed",
+        "sorceress"
+      ]
+    },
+    {
+      "id": "amanda-waller",
+      "category": "Superheroes",
+      "answer": "Amanda Waller",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Task Force X",
+        "Suicide Squad",
+        "Belle Reve",
+        "government",
+        "DC",
+        "no powers",
+        "The Wall",
+        "director"
+      ]
+    },
+    {
+      "id": "peacemaker",
+      "category": "Superheroes",
+      "answer": "Peacemaker",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Christopher Smith",
+        "helmet",
+        "peace at any cost",
+        "Suicide Squad",
+        "DC",
+        "vigilante",
+        "eagle",
+        "John Cena"
+      ]
+    },
+    {
+      "id": "king-shark",
+      "category": "Superheroes",
+      "answer": "King Shark",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Nanaue",
+        "Suicide Squad",
+        "underwater",
+        "DC",
+        "metahuman",
+        "comic",
+        "villain",
+        "razor teeth",
+        "Hawaiian deity son"
+      ]
+    },
+    {
+      "id": "polka-dot-man",
+      "category": "Superheroes",
+      "answer": "Polka-Dot Man",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Abner Krill",
+        "Suicide Squad",
+        "DC",
+        "powers",
+        "comic",
+        "villain",
+        "projectiles",
+        "tragic backstory",
+        "circles"
+      ]
+    },
+    {
+      "id": "the-question-renee-montoya",
+      "category": "Superheroes",
+      "answer": "The Question Renee Montoya",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Gotham",
+        "detective",
+        "faceless mask",
+        "police",
+        "DC",
+        "investigator",
+        "former cop",
+        "ally of Batman",
+        "blank face"
+      ]
+    },
+    {
+      "id": "the-spectre",
+      "category": "Superheroes",
+      "answer": "The Spectre",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jim Corrigan",
+        "Spirit of Vengeance",
+        "cosmic",
+        "green cloak",
+        "DC",
+        "divine",
+        "justice",
+        "supernatural"
+      ]
+    },
+    {
+      "id": "animal-man",
+      "category": "Superheroes",
+      "answer": "Animal Man",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Buddy Baker",
+        "The Red",
+        "Justice League",
+        "family",
+        "DC",
+        "morph",
+        "hero",
+        "shape-shifting powers",
+        "wildlife connection"
+      ]
+    },
+    {
+      "id": "swamp-thing",
+      "category": "Superheroes",
+      "answer": "Swamp Thing",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Alec Holland",
+        "Green",
+        "plant elemental",
+        "Louisiana",
+        "rot",
+        "DC",
+        "vegetation",
+        "avatar"
+      ]
+    },
+    {
+      "id": "the-doom-patrol",
+      "category": "Superheroes",
+      "answer": "The Doom Patrol",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Robotman",
+        "Elasti-Girl",
+        "Negative Man",
+        "Crazy Jane",
+        "Chief",
+        "misfit team",
+        "DC",
+        "superhero"
+      ]
+    },
+    {
+      "id": "robotman",
+      "category": "Superheroes",
+      "answer": "Robotman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Cliff Steele",
+        "Doom Patrol",
+        "robot body",
+        "brain",
+        "DC",
+        "race car driver",
+        "metal",
+        "hero"
+      ]
+    },
+    {
+      "id": "elasti-woman",
+      "category": "Superheroes",
+      "answer": "Elasti-Woman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Rita Farr",
+        "Doom Patrol",
+        "stretching",
+        "size change",
+        "DC",
+        "actress",
+        "hero",
+        "former film star",
+        "giant growth"
+      ]
+    },
+    {
+      "id": "negative-man",
+      "category": "Superheroes",
+      "answer": "Negative Man",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Larry Trainor",
+        "Doom Patrol",
+        "bandages",
+        "DC",
+        "pilot",
+        "radiation",
+        "hero",
+        "energy being",
+        "test pilot crash"
+      ]
+    },
+    {
+      "id": "the-metal-men",
+      "category": "Superheroes",
+      "answer": "The Metal Men",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Gold",
+        "Platinum",
+        "Mercury",
+        "Tin",
+        "Lead",
+        "Iron",
+        "Will Magnus",
+        "DC"
+      ]
+    },
+    {
+      "id": "the-legion-of-super-heroes",
+      "category": "Superheroes",
+      "answer": "The Legion of Super-Heroes",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "31st century",
+        "Cosmic Boy",
+        "Saturn Girl",
+        "Lightning Lad",
+        "future",
+        "DC",
+        "team of teens",
+        "flight ring",
+        "large roster of characters"
+      ]
+    },
+    {
+      "id": "superboy",
+      "category": "Superheroes",
+      "answer": "Superboy",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Conner Kent",
+        "clone",
+        "Superman",
+        "Young Justice",
+        "Metropolis",
+        "Kryptonian",
+        "black shirt",
+        "DC"
+      ]
+    },
+    {
+      "id": "miss-martian",
+      "category": "Superheroes",
+      "answer": "Miss Martian",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "M'gann M'orzz",
+        "Young Justice",
+        "Mars",
+        "shapeshifting",
+        "telepathy",
+        "green",
+        "DC",
+        "camouflage ability",
+        "uncle J'onn J'onzz"
+      ]
+    },
+    {
+      "id": "aqualad",
+      "category": "Superheroes",
+      "answer": "Aqualad",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kaldur'ahm",
+        "Young Justice",
+        "Atlantis",
+        "water-bearers",
+        "Aquaman",
+        "DC",
+        "underwater",
+        "hero"
+      ]
+    },
+    {
+      "id": "artemis",
+      "category": "Superheroes",
+      "answer": "Artemis",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Young Justice",
+        "archer",
+        "Green Arrow",
+        "Tigress",
+        "team",
+        "DC",
+        "hero",
+        "league of shadows past",
+        "half-sister rivalry"
+      ]
+    },
+    {
+      "id": "impulse",
+      "category": "Superheroes",
+      "answer": "Impulse",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Bart Allen",
+        "super speed",
+        "future",
+        "Flash",
+        "Young Justice",
+        "red hair",
+        "DC",
+        "speedster"
+      ]
+    },
+    {
+      "id": "static-shock",
+      "category": "Superheroes",
+      "answer": "Static Shock",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Virgil Hawkins",
+        "electricity",
+        "Dakota",
+        "Milestone",
+        "animated series",
+        "magnetic disc",
+        "DC",
+        "hero"
+      ]
+    },
+    {
+      "id": "the-phantom-stranger",
+      "category": "Superheroes",
+      "answer": "The Phantom Stranger",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "mysterious",
+        "DC",
+        "supernatural",
+        "cloak",
+        "cursed",
+        "magic",
+        "occult",
+        "wanderer"
+      ]
+    },
+    {
+      "id": "the-creeper",
+      "category": "Superheroes",
+      "answer": "The Creeper",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jack Ryder",
+        "green hair",
+        "yellow and green",
+        "Gotham",
+        "laugh",
+        "DC",
+        "hero",
+        "chaos"
+      ]
+    },
+    {
+      "id": "the-atom-smasher",
+      "category": "Superheroes",
+      "answer": "The Atom Smasher",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Albert Rothstein",
+        "size",
+        "JSA",
+        "strength",
+        "DC",
+        "hero",
+        "giant",
+        "metahuman"
+      ]
+    },
+    {
+      "id": "doctor-fate",
+      "category": "Superheroes",
+      "answer": "Doctor Fate",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kent Nelson",
+        "Nabu",
+        "helmet",
+        "magic",
+        "JSA",
+        "Order",
+        "DC",
+        "sorcerer"
+      ]
+    },
+    {
+      "id": "stargirl",
+      "category": "Superheroes",
+      "answer": "Stargirl",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Courtney Whitmore",
+        "Cosmic Staff",
+        "JSA",
+        "blue and white",
+        "Pat Dugan",
+        "DC",
+        "teen hero",
+        "star"
+      ]
+    },
+    {
+      "id": "wildcat",
+      "category": "Superheroes",
+      "answer": "Wildcat",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Ted Grant",
+        "boxing",
+        "JSA",
+        "nine lives",
+        "DC",
+        "black cat",
+        "hero",
+        "fighter"
+      ]
+    },
+    {
+      "id": "huntress",
+      "category": "Superheroes",
+      "answer": "Huntress",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Helena Bertinelli",
+        "crossbow",
+        "Gotham",
+        "Birds of Prey",
+        "Bat-family",
+        "DC",
+        "vigilante",
+        "purple"
+      ]
+    },
+    {
+      "id": "rorschach",
+      "category": "Superheroes",
+      "answer": "Rorschach",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Walter Kovacs",
+        "Watchmen",
+        "inkblot mask",
+        "black and white",
+        "Alan Moore",
+        "vigilante",
+        "New York",
+        "DC"
+      ]
+    },
+    {
+      "id": "doctor-manhattan",
+      "category": "Superheroes",
+      "answer": "Doctor Manhattan",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jon Osterman",
+        "Watchmen",
+        "blue",
+        "Mars",
+        "quantum",
+        "atomic",
+        "Laurie",
+        "DC"
+      ]
+    },
+    {
+      "id": "nite-owl",
+      "category": "Superheroes",
+      "answer": "Nite Owl",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Dan Dreiberg",
+        "Watchmen",
+        "goggles",
+        "Archie",
+        "airship",
+        "vigilante",
+        "DC",
+        "gadget belt",
+        "retired hero"
+      ]
+    },
+    {
+      "id": "silk-spectre",
+      "category": "Superheroes",
+      "answer": "Silk Spectre",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Laurie Juspeczyk",
+        "Watchmen",
+        "costume",
+        "Sally Jupiter",
+        "vigilante",
+        "DC",
+        "hero",
+        "mother-daughter legacy",
+        "yellow and black suit"
+      ]
+    },
+    {
+      "id": "ozymandias",
+      "category": "Superheroes",
+      "answer": "Ozymandias",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Adrian Veidt",
+        "Watchmen",
+        "genius",
+        "Alexander the Great",
+        "world peace",
+        "DC",
+        "villain",
+        "plan"
+      ]
+    },
+    {
+      "id": "the-comedian",
+      "category": "Superheroes",
+      "answer": "The Comedian",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Edward Blake",
+        "Watchmen",
+        "smile badge",
+        "vigilante",
+        "DC",
+        "war",
+        "cynical",
+        "hero"
+      ]
+    },
+    {
+      "id": "the-incredibles-frozone",
+      "category": "Superheroes",
+      "answer": "The Incredibles' Frozone",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Lucius Best",
+        "ice",
+        "Mr Incredible",
+        "Elastigirl",
+        "super suit",
+        "ski",
+        "Pixar",
+        "hero"
+      ]
+    },
+    {
+      "id": "megamind",
+      "category": "Superheroes",
+      "answer": "Megamind",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "blue",
+        "supervillain turned hero",
+        "Metro City",
+        "Minion",
+        "Titan",
+        "brain",
+        "DreamWorks",
+        "cape"
+      ]
+    },
+    {
+      "id": "metro-man",
+      "category": "Superheroes",
+      "answer": "Metro Man",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "white suit",
+        "Megamind",
+        "super strength",
+        "hero",
+        "cape",
+        "DreamWorks",
+        "music",
+        "invulnerable skin",
+        "faked his own death"
+      ]
+    },
+    {
+      "id": "puss-in-boots",
+      "category": "Superheroes",
+      "answer": "Puss in Boots",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "sword",
+        "Zorro-like",
+        "Shrek",
+        "hero",
+        "cat",
+        "DreamWorks",
+        "rapier",
+        "orange tabby",
+        "suave accent"
+      ]
+    },
+    {
+      "id": "hiccup",
+      "category": "Superheroes",
+      "answer": "Hiccup",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "How to Train Your Dragon",
+        "Toothless",
+        "Viking",
+        "dragon rider",
+        "Berk",
+        "prosthetic",
+        "hero",
+        "DreamWorks"
+      ]
+    },
+    {
+      "id": "toothless",
+      "category": "Superheroes",
+      "answer": "Toothless",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Night Fury",
+        "Hiccup",
+        "dragon",
+        "black",
+        "flight",
+        "Berk",
+        "plasma blast",
+        "How to Train Your Dragon",
+        "DreamWorks"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4966 @@
+{
+  "schemaVersion": 1,
+  "id": "films",
+  "title": "Films",
+  "puzzles": [
+    {
+      "id": "avengers-endgame",
+      "category": "Films",
+      "answer": "Avengers: Endgame",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Thanos",
+        "Infinity Stones",
+        "Tony Stark",
+        "time heist",
+        "Wakanda",
+        "portals",
+        "I am Iron Man",
+        "2019",
+        "final battle"
+      ]
+    },
+    {
+      "id": "avengers-infinity-war",
+      "category": "Films",
+      "answer": "Avengers: Infinity War",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Thanos",
+        "golden gauntlet",
+        "snap",
+        "Wakanda",
+        "Titan",
+        "Doctor Strange",
+        "six cosmic stones",
+        "2018",
+        "Earth's mightiest heroes"
+      ]
+    },
+    {
+      "id": "the-avengers",
+      "category": "Films",
+      "answer": "The Avengers",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "New York",
+        "Loki",
+        "Tesseract",
+        "shawarma",
+        "Hulk",
+        "Iron Man",
+        "Thor",
+        "Captain America",
+        "2012"
+      ]
+    },
+    {
+      "id": "avengers-age-of-ultron",
+      "category": "Films",
+      "answer": "Avengers: Age of Ultron",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "evil AI villain",
+        "Sokovia",
+        "Vision",
+        "Wanda",
+        "Quicksilver",
+        "Tony Stark",
+        "Hulkbuster",
+        "2015",
+        "Earth's mightiest heroes"
+      ]
+    },
+    {
+      "id": "captain-america-the-first-avenger",
+      "category": "Films",
+      "answer": "Captain America: The First Avenger",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Steve Rogers",
+        "World War Two",
+        "Red Skull",
+        "super soldier serum",
+        "Bucky",
+        "Tesseract",
+        "Peggy Carter",
+        "2011",
+        "shield"
+      ]
+    },
+    {
+      "id": "captain-america-the-winter-soldier",
+      "category": "Films",
+      "answer": "Captain America: The Winter Soldier",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Hydra",
+        "Bucky Barnes",
+        "S.H.I.E.L.D.",
+        "elevator fight",
+        "Steve Rogers",
+        "Black Widow",
+        "Falcon",
+        "2014",
+        "Washington"
+      ]
+    },
+    {
+      "id": "captain-america-civil-war",
+      "category": "Films",
+      "answer": "Captain America: Civil War",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Team Cap",
+        "Team Iron Man",
+        "Sokovia Accords",
+        "airport battle",
+        "Black Panther",
+        "Spider-Man",
+        "Bucky",
+        "Zemo",
+        "2016"
+      ]
+    },
+    {
+      "id": "iron-man",
+      "category": "Films",
+      "answer": "Iron Man",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Tony Stark",
+        "Afghanistan",
+        "arc reactor",
+        "Pepper Potts",
+        "Obadiah Stane",
+        "cave",
+        "armour",
+        "2008",
+        "Jericho missile demo"
+      ]
+    },
+    {
+      "id": "iron-man-2",
+      "category": "Films",
+      "answer": "Iron Man 2",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Whiplash",
+        "Ivan Vanko",
+        "Black Widow",
+        "Monaco",
+        "War Machine",
+        "Tony Stark",
+        "Stark Expo",
+        "2010",
+        "arc reactor"
+      ]
+    },
+    {
+      "id": "iron-man-3",
+      "category": "Films",
+      "answer": "Iron Man 3",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Ben Kingsley twist",
+        "Aldrich Killian",
+        "Pepper Potts",
+        "house attack",
+        "Tony Stark",
+        "Extremis",
+        "Christmas",
+        "2013",
+        "armour"
+      ]
+    },
+    {
+      "id": "thor",
+      "category": "Films",
+      "answer": "Thor",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Asgard",
+        "Mjolnir",
+        "Odin",
+        "Loki",
+        "Jane Foster",
+        "New Mexico",
+        "Bifrost",
+        "2011",
+        "God of Thunder"
+      ]
+    },
+    {
+      "id": "thor-the-dark-world",
+      "category": "Films",
+      "answer": "Thor: The Dark World",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Aether",
+        "Svartalfheim army",
+        "Malekith",
+        "Asgard",
+        "Loki",
+        "Jane Foster",
+        "Infinity Stone",
+        "2013",
+        "Odin's son"
+      ]
+    },
+    {
+      "id": "thor-ragnarok",
+      "category": "Films",
+      "answer": "Thor: Ragnarok",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Hela",
+        "Sakaar",
+        "Grandmaster",
+        "Hulk",
+        "Valkyrie",
+        "Loki",
+        "Revengers",
+        "Immigrant Song",
+        "2017"
+      ]
+    },
+    {
+      "id": "thor-love-and-thunder",
+      "category": "Films",
+      "answer": "Thor: Love and Thunder",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Gorr",
+        "Jane Foster",
+        "Jane's transformation",
+        "Zeus",
+        "Guardians",
+        "Stormbreaker",
+        "New Asgard",
+        "2022",
+        "Asgardian prince"
+      ]
+    },
+    {
+      "id": "guardians-of-the-galaxy",
+      "category": "Films",
+      "answer": "Guardians of the Galaxy",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Star-Lord",
+        "Gamora",
+        "Rocket",
+        "Groot",
+        "Drax",
+        "Orb",
+        "Awesome Mix",
+        "Ronan",
+        "2014"
+      ]
+    },
+    {
+      "id": "guardians-of-the-galaxy-vol-2",
+      "category": "Films",
+      "answer": "Guardians of the Galaxy Vol. 2",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Ego",
+        "Mantis",
+        "Yondu",
+        "Baby Groot",
+        "Peter Quill",
+        "Sovereign",
+        "family",
+        "2017",
+        "Yondu's funeral"
+      ]
+    },
+    {
+      "id": "guardians-of-the-galaxy-vol-3",
+      "category": "Films",
+      "answer": "Guardians of the Galaxy Vol. 3",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "mad scientist villain",
+        "Rocket",
+        "Lylla",
+        "Adam Warlock",
+        "Counter-Earth",
+        "Groot",
+        "Rocket's backstory arc",
+        "2023",
+        "animal experiments"
+      ]
+    },
+    {
+      "id": "doctor-strange",
+      "category": "Films",
+      "answer": "Doctor Strange",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Benedict Cumberbatch",
+        "Kamar-Taj",
+        "Time Stone",
+        "Cloak of Levitation",
+        "Wong",
+        "Dormammu",
+        "multiverse",
+        "2016",
+        "sorcerer"
+      ]
+    },
+    {
+      "id": "doctor-strange-in-the-multiverse-of-madness",
+      "category": "Films",
+      "answer": "Doctor Strange in the Multiverse of Madness",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Wanda",
+        "America Chavez",
+        "alternate universes",
+        "Illuminati",
+        "Darkhold",
+        "Wong",
+        "Dreamwalking",
+        "2022",
+        "Benedict Cumberbatch"
+      ]
+    },
+    {
+      "id": "black-panther",
+      "category": "Films",
+      "answer": "Black Panther",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Wakanda",
+        "T'Challa",
+        "Killmonger",
+        "vibranium",
+        "Shuri",
+        "Klaue",
+        "Bast",
+        "2018",
+        "Wakandan"
+      ]
+    },
+    {
+      "id": "black-panther-wakanda-forever",
+      "category": "Films",
+      "answer": "Black Panther: Wakanda Forever",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Shuri",
+        "Namor",
+        "Talokan",
+        "Riri Williams",
+        "Queen Ramonda",
+        "Ironheart",
+        "vibranium nation",
+        "2022",
+        "legacy passed down"
+      ]
+    },
+    {
+      "id": "captain-marvel",
+      "category": "Films",
+      "answer": "Captain Marvel",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "superhero studio",
+        "Carol Danvers",
+        "Skrulls",
+        "Kree",
+        "Goose",
+        "Nick Fury",
+        "Tesseract",
+        "1990s",
+        "2019",
+        "Vers"
+      ]
+    },
+    {
+      "id": "the-marvels",
+      "category": "Films",
+      "answer": "The Marvels",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Carol Danvers",
+        "Monica Rambeau",
+        "Kamala Khan",
+        "switching places",
+        "Kree",
+        "Dar-Benn",
+        "Flerken",
+        "2023",
+        "film"
+      ]
+    },
+    {
+      "id": "ant-man",
+      "category": "Films",
+      "answer": "Ant-Man",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Scott Lang",
+        "Hank Pym",
+        "Hope van Dyne",
+        "Yellowjacket",
+        "Pym Particles",
+        "shrinking",
+        "subatomic world",
+        "2015",
+        "heist"
+      ]
+    },
+    {
+      "id": "ant-man-and-the-wasp",
+      "category": "Films",
+      "answer": "Ant-Man and the Wasp",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Janet van Dyne",
+        "Ghost",
+        "subatomic world",
+        "Scott Lang",
+        "Hope",
+        "Pym Particles",
+        "Luis",
+        "2018",
+        "Evangeline Lilly's role"
+      ]
+    },
+    {
+      "id": "ant-man-and-the-wasp-quantumania",
+      "category": "Films",
+      "answer": "Ant-Man and the Wasp: Quantumania",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Kang",
+        "subatomic world",
+        "Cassie Lang",
+        "MODOK",
+        "Janet",
+        "Hope",
+        "Scott Lang",
+        "2023",
+        "Paul Rudd's hero"
+      ]
+    },
+    {
+      "id": "the-incredible-hulk",
+      "category": "Films",
+      "answer": "The Incredible Hulk",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Bruce Banner",
+        "gamma radiation",
+        "Abomination",
+        "Betty Ross",
+        "Harlem",
+        "General Ross",
+        "green giant",
+        "2008",
+        "Edward Norton's role"
+      ]
+    },
+    {
+      "id": "black-widow",
+      "category": "Films",
+      "answer": "Black Widow",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Natasha Romanoff",
+        "Yelena Belova",
+        "Red Room",
+        "Taskmaster",
+        "Alexei",
+        "Melina",
+        "Budapest",
+        "2021",
+        "family"
+      ]
+    },
+    {
+      "id": "shang-chi-and-the-legend-of-the-ten-rings",
+      "category": "Films",
+      "answer": "Shang-Chi and the Legend of the Ten Rings",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Simu Liu's role",
+        "power bracelets",
+        "Xu Wenwu",
+        "Katy",
+        "Ta Lo",
+        "dragon",
+        "bus fight",
+        "2021",
+        "martial arts"
+      ]
+    },
+    {
+      "id": "eternals",
+      "category": "Films",
+      "answer": "Eternals",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Celestials",
+        "Ikaris",
+        "Sersi",
+        "Thena",
+        "Kingo",
+        "Deviants",
+        "Arishem",
+        "2021",
+        "immortals"
+      ]
+    },
+    {
+      "id": "spider-man-homecoming",
+      "category": "Films",
+      "answer": "Spider-Man: Homecoming",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Peter Parker",
+        "Vulture",
+        "Tony Stark",
+        "Aunt May",
+        "Liz",
+        "Washington trip",
+        "Stark internship",
+        "2017",
+        "Queens"
+      ]
+    },
+    {
+      "id": "spider-man-far-from-home",
+      "category": "Films",
+      "answer": "Spider-Man: Far From Home",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Mysterio",
+        "Peter Parker",
+        "Europe trip",
+        "Nick Fury",
+        "EDITH",
+        "MJ",
+        "illusion",
+        "2019",
+        "London"
+      ]
+    },
+    {
+      "id": "spider-man-no-way-home",
+      "category": "Films",
+      "answer": "Spider-Man: No Way Home",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "multiverse",
+        "Doctor Strange",
+        "Green Goblin",
+        "Doc Ock",
+        "Electro",
+        "Tobey Maguire",
+        "Andrew Garfield",
+        "2021",
+        "Peter Parker"
+      ]
+    },
+    {
+      "id": "spider-man-into-the-spider-verse",
+      "category": "Films",
+      "answer": "Spider-Man: Into the Spider-Verse",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Sony",
+        "Miles Morales",
+        "Gwen Stacy",
+        "Kingpin",
+        "cartoon pig hero",
+        "black-and-white hero",
+        "Prowler",
+        "Brooklyn",
+        "2018",
+        "animation"
+      ]
+    },
+    {
+      "id": "spider-man-across-the-spider-verse",
+      "category": "Films",
+      "answer": "Spider-Man: Across the Spider-Verse",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Sony",
+        "Miles Morales",
+        "multiversal police force",
+        "Miguel O'Hara",
+        "Gwen Stacy",
+        "Spot",
+        "Earth-42",
+        "alternate dimensions",
+        "2023",
+        "animation"
+      ]
+    },
+    {
+      "id": "venom",
+      "category": "Films",
+      "answer": "Venom",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Sony",
+        "Eddie Brock",
+        "symbiote",
+        "Riot",
+        "San Francisco",
+        "Lethal Protector",
+        "Tom Hardy",
+        "lobster tank",
+        "2018",
+        "alien parasite"
+      ]
+    },
+    {
+      "id": "venom-let-there-be-carnage",
+      "category": "Films",
+      "answer": "Venom: Let There Be Carnage",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Sony",
+        "serial killer symbiote",
+        "Woody Harrelson's role",
+        "Eddie Brock",
+        "Shriek",
+        "symbiote",
+        "red",
+        "San Francisco",
+        "2021",
+        "black symbiote hero"
+      ]
+    },
+    {
+      "id": "venom-the-last-dance",
+      "category": "Films",
+      "answer": "Venom: The Last Dance",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Sony",
+        "Knull",
+        "Eddie Brock",
+        "alien symbiote",
+        "symbiotes",
+        "Toxin",
+        "horse",
+        "San Francisco",
+        "2024",
+        "film"
+      ]
+    },
+    {
+      "id": "deadpool",
+      "category": "Films",
+      "answer": "Deadpool",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Wade Wilson",
+        "Ryan Reynolds",
+        "Colossus",
+        "Negasonic Teenage Warhead",
+        "Ajax",
+        "fourth wall",
+        "chimichangas",
+        "2016",
+        "X-Men"
+      ]
+    },
+    {
+      "id": "deadpool-2",
+      "category": "Films",
+      "answer": "Deadpool 2",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Cable",
+        "Domino",
+        "X-Force",
+        "Russell",
+        "Juggernaut",
+        "Peter",
+        "time travel",
+        "2018",
+        "Ryan Reynolds' hero"
+      ]
+    },
+    {
+      "id": "deadpool-wolverine",
+      "category": "Films",
+      "answer": "Deadpool & Wolverine",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "adamantium claws",
+        "Ryan Reynolds' hero",
+        "TVA",
+        "Hugh Jackman",
+        "multiverse",
+        "Cassandra Nova",
+        "Nicepool",
+        "2024",
+        "Logan"
+      ]
+    },
+    {
+      "id": "x-men",
+      "category": "Films",
+      "answer": "X-Men",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Wolverine",
+        "Professor X",
+        "Magneto",
+        "Rogue",
+        "Cyclops",
+        "Jean Grey",
+        "Senator Kelly",
+        "2000",
+        "mutants"
+      ]
+    },
+    {
+      "id": "x2-x-men-united",
+      "category": "Films",
+      "answer": "X2: X-Men United",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "William Stryker",
+        "Nightcrawler",
+        "Alkali Lake",
+        "Jean Grey",
+        "Wolverine",
+        "Magneto",
+        "mutants",
+        "2003",
+        "Professor X's school"
+      ]
+    },
+    {
+      "id": "x-men-the-last-stand",
+      "category": "Films",
+      "answer": "X-Men: The Last Stand",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Phoenix",
+        "Jean Grey",
+        "cure",
+        "Magneto",
+        "Golden Gate Bridge",
+        "Beast",
+        "mutants",
+        "2006",
+        "Professor X's school"
+      ]
+    },
+    {
+      "id": "x-men-first-class",
+      "category": "Films",
+      "answer": "X-Men: First Class",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Charles Xavier",
+        "Erik Lehnsherr",
+        "Mystique",
+        "Sebastian Shaw",
+        "1960s",
+        "Cuban Missile Crisis",
+        "Havok",
+        "2011",
+        "mutants"
+      ]
+    },
+    {
+      "id": "x-men-days-of-future-past",
+      "category": "Films",
+      "answer": "X-Men: Days of Future Past",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "time travel",
+        "Sentinels",
+        "Wolverine",
+        "Mystique",
+        "Quicksilver",
+        "1973",
+        "dystopian setting",
+        "2014",
+        "Professor X's school"
+      ]
+    },
+    {
+      "id": "x-men-apocalypse",
+      "category": "Films",
+      "answer": "X-Men: Apocalypse",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "ancient mutant villain",
+        "Egypt",
+        "Magneto",
+        "Psylocke",
+        "Storm",
+        "young Jean Grey",
+        "2016",
+        "mutants",
+        "Oscar Isaac"
+      ]
+    },
+    {
+      "id": "dark-phoenix",
+      "category": "Films",
+      "answer": "Dark Phoenix",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Jean Grey",
+        "cosmic power surge",
+        "space mission",
+        "Mystique",
+        "Magneto",
+        "X-Men",
+        "2019",
+        "mutants",
+        "Jessica Chastain"
+      ]
+    },
+    {
+      "id": "the-wolverine",
+      "category": "Films",
+      "answer": "The Wolverine",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Japan",
+        "Logan",
+        "Yukio",
+        "Silver Samurai",
+        "Jean Grey",
+        "healing factor",
+        "Tokyo",
+        "2013",
+        "X-Men"
+      ]
+    },
+    {
+      "id": "logan",
+      "category": "Films",
+      "answer": "Logan",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "ageing Wolverine",
+        "Laura",
+        "Professor X",
+        "X-23",
+        "Eden",
+        "Wolverine",
+        "western",
+        "2017",
+        "mutants"
+      ]
+    },
+    {
+      "id": "fantastic-four-2005",
+      "category": "Films",
+      "answer": "Fantastic Four (2005)",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Reed Richards",
+        "Sue Storm",
+        "Johnny Storm",
+        "Ben Grimm",
+        "Doctor Doom",
+        "Baxter Building",
+        "cosmic rays",
+        "Jessica Alba",
+        "team"
+      ]
+    },
+    {
+      "id": "fantastic-four-rise-of-the-silver-surfer",
+      "category": "Films",
+      "answer": "Fantastic Four: Rise of the Silver Surfer",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Galactus's herald",
+        "Galactus",
+        "superhero family team",
+        "Doom",
+        "wedding",
+        "cosmic",
+        "2007",
+        "Reed Richards",
+        "Sue Storm"
+      ]
+    },
+    {
+      "id": "the-fantastic-four-first-steps",
+      "category": "Films",
+      "answer": "The Fantastic Four: First Steps",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marvel",
+        "Pedro Pascal",
+        "Vanessa Kirby",
+        "Joseph Quinn",
+        "Ebon Moss-Bachrach",
+        "retro-futurism",
+        "Galactus",
+        "Shalla-Bal",
+        "2025",
+        "superhero household"
+      ]
+    },
+    {
+      "id": "joker",
+      "category": "Films",
+      "answer": "Joker",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Arthur Fleck",
+        "Joaquin Phoenix",
+        "Gotham",
+        "stand-up comedian",
+        "Thomas Wayne",
+        "stairs",
+        "clown",
+        "2019",
+        "origin"
+      ]
+    },
+    {
+      "id": "joker-folie-deux",
+      "category": "Films",
+      "answer": "Joker: Folie à Deux",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Arthur Fleck",
+        "Harley Quinn",
+        "Lady Gaga",
+        "Arkham",
+        "courtroom",
+        "musical",
+        "Joaquin Phoenix",
+        "2024",
+        "sequel"
+      ]
+    },
+    {
+      "id": "the-batman",
+      "category": "Films",
+      "answer": "The Batman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Robert Pattinson",
+        "Bruce Wayne",
+        "Riddler",
+        "Catwoman",
+        "Gotham",
+        "Batmobile",
+        "Penguin",
+        "2022",
+        "detective"
+      ]
+    },
+    {
+      "id": "the-dark-knight",
+      "category": "Films",
+      "answer": "The Dark Knight",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Heath Ledger",
+        "Joker",
+        "Harvey Dent",
+        "Two-Face",
+        "Batman",
+        "Gotham",
+        "Why so serious",
+        "2008",
+        "Christopher Nolan"
+      ]
+    },
+    {
+      "id": "batman-begins",
+      "category": "Films",
+      "answer": "Batman Begins",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Bruce Wayne",
+        "Ra's al Ghul",
+        "Scarecrow",
+        "League of Shadows",
+        "Gotham",
+        "Batcave",
+        "Christian Bale",
+        "2005",
+        "origin"
+      ]
+    },
+    {
+      "id": "the-dark-knight-rises",
+      "category": "Films",
+      "answer": "The Dark Knight Rises",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Bane",
+        "Selina Kyle",
+        "Talia al Ghul",
+        "Gotham",
+        "football stadium",
+        "Bruce Wayne",
+        "Christopher Nolan",
+        "2012",
+        "Batman"
+      ]
+    },
+    {
+      "id": "batman-v-superman-dawn-of-justice",
+      "category": "Films",
+      "answer": "Batman v Superman: Dawn of Justice",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Henry Cavill's hero",
+        "Ben Affleck's hero",
+        "Wonder Woman",
+        "Doomsday",
+        "Lex Luthor",
+        "Martha",
+        "Metropolis",
+        "2016",
+        "Snyder"
+      ]
+    },
+    {
+      "id": "man-of-steel",
+      "category": "Films",
+      "answer": "Man of Steel",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Clark Kent",
+        "Krypton",
+        "General Zod",
+        "Lois Lane",
+        "Smallville",
+        "Metropolis",
+        "Henry Cavill",
+        "2013",
+        "red cape hero"
+      ]
+    },
+    {
+      "id": "justice-league",
+      "category": "Films",
+      "answer": "Justice League",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Batman",
+        "Wonder Woman",
+        "Aquaman",
+        "Flash",
+        "Cyborg",
+        "Steppenwolf",
+        "Mother Boxes",
+        "2017",
+        "team"
+      ]
+    },
+    {
+      "id": "zack-snyder-s-justice-league",
+      "category": "Films",
+      "answer": "Zack Snyder's Justice League",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Darkseid",
+        "Steppenwolf",
+        "four hours",
+        "Cyborg",
+        "Flash",
+        "Knightmare",
+        "HBO Max release",
+        "2021",
+        "superhero team-up"
+      ]
+    },
+    {
+      "id": "wonder-woman",
+      "category": "Films",
+      "answer": "Wonder Woman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Diana Prince",
+        "Themyscira",
+        "Steve Trevor",
+        "Ares",
+        "No Man's Land",
+        "World War One",
+        "Gal Gadot",
+        "2017",
+        "Amazon"
+      ]
+    },
+    {
+      "id": "wonder-woman-1984",
+      "category": "Films",
+      "answer": "Wonder Woman 1984",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Dreamstone",
+        "Max Lord",
+        "Cheetah",
+        "Diana",
+        "1980s",
+        "Steve Trevor",
+        "gold armour",
+        "2020",
+        "Gal Gadot's hero"
+      ]
+    },
+    {
+      "id": "aquaman",
+      "category": "Films",
+      "answer": "Aquaman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Arthur Curry",
+        "Atlantis",
+        "Mera",
+        "Orm",
+        "Black Manta",
+        "trident",
+        "James Wan",
+        "2018",
+        "underwater"
+      ]
+    },
+    {
+      "id": "aquaman-and-the-lost-kingdom",
+      "category": "Films",
+      "answer": "Aquaman and the Lost Kingdom",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Black Manta",
+        "Orm",
+        "Necrus",
+        "Arthur Curry",
+        "Atlanna",
+        "underwater",
+        "2023",
+        "Jason Momoa's hero",
+        "sequel"
+      ]
+    },
+    {
+      "id": "shazam",
+      "category": "Films",
+      "answer": "Shazam!",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Billy Batson",
+        "magic word",
+        "foster family",
+        "Dr Sivana",
+        "Wizard",
+        "lightning",
+        "Freddy",
+        "2019",
+        "Captain Marvel"
+      ]
+    },
+    {
+      "id": "shazam-fury-of-the-gods",
+      "category": "Films",
+      "answer": "Shazam! Fury of the Gods",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Daughters of Atlas",
+        "Hespera",
+        "Kalypso",
+        "Billy Batson",
+        "dragon",
+        "foster family",
+        "2023",
+        "Zachary Levi's hero",
+        "sequel"
+      ]
+    },
+    {
+      "id": "suicide-squad",
+      "category": "Films",
+      "answer": "Suicide Squad",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Harley Quinn",
+        "Deadshot",
+        "Joker",
+        "Enchantress",
+        "Task Force X",
+        "Belle Reve",
+        "Will Smith",
+        "2016",
+        "Gotham"
+      ]
+    },
+    {
+      "id": "the-suicide-squad",
+      "category": "Films",
+      "answer": "The Suicide Squad",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Task Force X",
+        "Bloodsport",
+        "Peacemaker",
+        "King Shark",
+        "Polka-Dot Man",
+        "Starro",
+        "Harley Quinn",
+        "2021",
+        "James Gunn"
+      ]
+    },
+    {
+      "id": "birds-of-prey",
+      "category": "Films",
+      "answer": "Birds of Prey",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Harley Quinn",
+        "Black Canary",
+        "Huntress",
+        "Cassandra Cain",
+        "Renee Montoya",
+        "Gotham",
+        "roller derby",
+        "2020",
+        "emancipation"
+      ]
+    },
+    {
+      "id": "blue-beetle",
+      "category": "Films",
+      "answer": "Blue Beetle",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Jaime Reyes",
+        "scarab",
+        "Xolo Maridueña",
+        "Kord Industries",
+        "family",
+        "alien armour",
+        "2023",
+        "Khaji-Da",
+        "Latino superhero debut"
+      ]
+    },
+    {
+      "id": "black-adam",
+      "category": "Films",
+      "answer": "Black Adam",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Dwayne Johnson",
+        "Kahndaq",
+        "Hawkman",
+        "Doctor Fate",
+        "Cyclone",
+        "Atom Smasher",
+        "JSA",
+        "2022",
+        "ancient champion"
+      ]
+    },
+    {
+      "id": "the-flash",
+      "category": "Films",
+      "answer": "The Flash",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "Barry Allen",
+        "multiverse",
+        "Michael Keaton",
+        "Supergirl",
+        "Zod",
+        "time travel",
+        "Ezra Miller",
+        "2023",
+        "Batman"
+      ]
+    },
+    {
+      "id": "superman-2025",
+      "category": "Films",
+      "answer": "Superman (2025)",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "James Gunn",
+        "David Corenswet",
+        "Lois Lane",
+        "Krypto",
+        "Lex Luthor",
+        "Metropolis",
+        "brand new DCU",
+        "Daily Planet",
+        "Man of Steel"
+      ]
+    },
+    {
+      "id": "the-lego-batman-movie",
+      "category": "Films",
+      "answer": "The Lego Batman Movie",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "DC",
+        "plastic brick world",
+        "Will Arnett",
+        "Joker",
+        "Gotham",
+        "Robin",
+        "Barbara Gordon",
+        "Batcave",
+        "2017",
+        "animation"
+      ]
+    },
+    {
+      "id": "the-lego-movie",
+      "category": "Films",
+      "answer": "The Lego Movie",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Warner Bros",
+        "Emmet",
+        "Wyldstyle",
+        "Lord Business",
+        "Everything Is Awesome",
+        "plastic brick world",
+        "Batman",
+        "2014",
+        "animation",
+        "Bricksburg"
+      ]
+    },
+    {
+      "id": "harry-potter-and-the-philosopher-s-stone",
+      "category": "Films",
+      "answer": "Harry Potter and the Philosopher's Stone",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Wizarding World",
+        "The Boy Who Lived",
+        "Hogwarts",
+        "Hermione",
+        "Ron",
+        "Voldemort",
+        "Quidditch",
+        "Hagrid",
+        "2001",
+        "magical artifact"
+      ]
+    },
+    {
+      "id": "harry-potter-and-the-chamber-of-secrets",
+      "category": "Films",
+      "answer": "Harry Potter and the Chamber of Secrets",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Wizarding World",
+        "Dobby",
+        "Basilisk",
+        "Tom Riddle",
+        "Ginny Weasley",
+        "Hogwarts",
+        "flying car",
+        "2002",
+        "The Boy Who Lived",
+        "underground lair"
+      ]
+    },
+    {
+      "id": "harry-potter-and-the-prisoner-of-azkaban",
+      "category": "Films",
+      "answer": "Harry Potter and the Prisoner of Azkaban",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Wizarding World",
+        "Sirius Black",
+        "Dementors",
+        "Buckbeak",
+        "Remus Lupin",
+        "Time-Turner",
+        "Hogwarts",
+        "2004",
+        "The Boy Who Lived",
+        "wizard prison"
+      ]
+    },
+    {
+      "id": "harry-potter-and-the-goblet-of-fire",
+      "category": "Films",
+      "answer": "Harry Potter and the Goblet of Fire",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Wizarding World",
+        "Triwizard Tournament",
+        "Cedric Diggory",
+        "Viktor Krum",
+        "Fleur Delacour",
+        "Mad-Eye Moody",
+        "Voldemort",
+        "2005",
+        "The Boy Who Lived",
+        "four magical tasks"
+      ]
+    },
+    {
+      "id": "harry-potter-and-the-order-of-the-phoenix",
+      "category": "Films",
+      "answer": "Harry Potter and the Order of the Phoenix",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Wizarding World",
+        "Dolores Umbridge",
+        "Dumbledore's Army",
+        "Luna Lovegood",
+        "Department of Mysteries",
+        "Sirius Black",
+        "Thestrals",
+        "2007",
+        "The Boy Who Lived",
+        "secret resistance group"
+      ]
+    },
+    {
+      "id": "harry-potter-and-the-half-blood-prince",
+      "category": "Films",
+      "answer": "Harry Potter and the Half-Blood Prince",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Wizarding World",
+        "Horcruxes",
+        "Draco Malfoy",
+        "Slughorn",
+        "Felix Felicis",
+        "Cave",
+        "Dumbledore",
+        "2009",
+        "The Boy Who Lived",
+        "mysterious textbook owner"
+      ]
+    },
+    {
+      "id": "harry-potter-and-the-deathly-hallows-part-1",
+      "category": "Films",
+      "answer": "Harry Potter and the Deathly Hallows – Part 1",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Wizarding World",
+        "Horcrux hunt",
+        "Death Eaters",
+        "Wedding",
+        "Dobby",
+        "Godric's Hollow",
+        "The Boy Who Lived",
+        "2010",
+        "three magical objects",
+        "first half of finale"
+      ]
+    },
+    {
+      "id": "harry-potter-and-the-deathly-hallows-part-2",
+      "category": "Films",
+      "answer": "Harry Potter and the Deathly Hallows – Part 2",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Wizarding World",
+        "Battle of Hogwarts",
+        "Neville Longbottom",
+        "Elder Wand",
+        "Nagini",
+        "Voldemort",
+        "The Boy Who Lived",
+        "2011",
+        "three magical objects",
+        "finale"
+      ]
+    },
+    {
+      "id": "the-hunger-games",
+      "category": "Films",
+      "answer": "The Hunger Games",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Katniss Everdeen",
+        "Peeta Mellark",
+        "Panem",
+        "District 12",
+        "Mockingjay",
+        "Cinna",
+        "Rue",
+        "2012",
+        "arena",
+        "tributes"
+      ]
+    },
+    {
+      "id": "catching-fire",
+      "category": "Films",
+      "answer": "Catching Fire",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Katniss",
+        "Peeta",
+        "Quarter Quell",
+        "Finnick Odair",
+        "Johanna Mason",
+        "President Snow",
+        "arena",
+        "2013",
+        "Mockingjay",
+        "Panem"
+      ]
+    },
+    {
+      "id": "mockingjay-part-1",
+      "category": "Films",
+      "answer": "Mockingjay – Part 1",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Katniss",
+        "District 13",
+        "President Coin",
+        "Peeta",
+        "rebel symbol pin",
+        "rebellion",
+        "propaganda",
+        "2014",
+        "Panem",
+        "war"
+      ]
+    },
+    {
+      "id": "mockingjay-part-2",
+      "category": "Films",
+      "answer": "Mockingjay – Part 2",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Katniss",
+        "Capitol",
+        "President Snow",
+        "Prim",
+        "mutts",
+        "Peeta",
+        "war",
+        "2015",
+        "Panem",
+        "finale"
+      ]
+    },
+    {
+      "id": "the-ballad-of-songbirds-snakes",
+      "category": "Films",
+      "answer": "The Ballad of Songbirds & Snakes",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Young Snow",
+        "Lucy Gray Baird",
+        "10th Hunger Games",
+        "Sejanus",
+        "Covey",
+        "Panem",
+        "mentor",
+        "2023",
+        "Coriolanus",
+        "prequel"
+      ]
+    },
+    {
+      "id": "divergent",
+      "category": "Films",
+      "answer": "Divergent",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Tris Prior",
+        "Four",
+        "Dauntless",
+        "Abnegation",
+        "Erudite",
+        "Chicago",
+        "Jeanine Matthews",
+        "2014",
+        "factions",
+        "dystopia"
+      ]
+    },
+    {
+      "id": "the-maze-runner",
+      "category": "Films",
+      "answer": "The Maze Runner",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Thomas",
+        "Teresa",
+        "Newt",
+        "Minho",
+        "the Glade",
+        "Grievers",
+        "WCKD",
+        "2014",
+        "stone walls",
+        "dystopia"
+      ]
+    },
+    {
+      "id": "the-scorch-trials",
+      "category": "Films",
+      "answer": "The Scorch Trials",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Thomas",
+        "Brenda",
+        "Jorge",
+        "WCKD",
+        "burned wasteland",
+        "Cranks",
+        "2015",
+        "maze",
+        "sequel",
+        "dystopia"
+      ]
+    },
+    {
+      "id": "the-death-cure",
+      "category": "Films",
+      "answer": "The Death Cure",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Thomas",
+        "Newt",
+        "Minho",
+        "WCKD",
+        "Ava Paige",
+        "Flare",
+        "2018",
+        "maze",
+        "finale",
+        "dystopia"
+      ]
+    },
+    {
+      "id": "twilight",
+      "category": "Films",
+      "answer": "Twilight",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Bella Swan",
+        "Edward Cullen",
+        "Jacob Black",
+        "Forks",
+        "vampires",
+        "sparkling",
+        "Stephenie Meyer",
+        "2008",
+        "romance",
+        "Cullen"
+      ]
+    },
+    {
+      "id": "new-moon",
+      "category": "Films",
+      "answer": "New Moon",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Bella",
+        "Edward",
+        "Jacob",
+        "Volterra",
+        "Volturi",
+        "werewolves",
+        "Italy",
+        "2009",
+        "Twilight",
+        "sequel"
+      ]
+    },
+    {
+      "id": "eclipse",
+      "category": "Films",
+      "answer": "Eclipse",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Bella",
+        "Edward",
+        "Jacob",
+        "Victoria",
+        "newborn vampires",
+        "graduation",
+        "2010",
+        "Twilight",
+        "love triangle",
+        "Seattle"
+      ]
+    },
+    {
+      "id": "breaking-dawn-part-1",
+      "category": "Films",
+      "answer": "Breaking Dawn – Part 1",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Bella",
+        "Edward",
+        "wedding",
+        "Renesmee",
+        "pregnancy",
+        "Jacob",
+        "2011",
+        "Twilight",
+        "Brazil",
+        "vampire"
+      ]
+    },
+    {
+      "id": "breaking-dawn-part-2",
+      "category": "Films",
+      "answer": "Breaking Dawn – Part 2",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Renesmee",
+        "Volturi",
+        "Alice",
+        "vision",
+        "battle",
+        "Bella",
+        "2012",
+        "Twilight",
+        "vampires",
+        "finale"
+      ]
+    },
+    {
+      "id": "five-nights-at-freddy-s",
+      "category": "Films",
+      "answer": "Five Nights at Freddy's",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "animatronic bear mascot",
+        "Mike Schmidt",
+        "Abby",
+        "animatronics",
+        "pizzeria",
+        "William Afton",
+        "video game",
+        "2023",
+        "horror",
+        "security guard"
+      ]
+    },
+    {
+      "id": "sonic-the-hedgehog",
+      "category": "Films",
+      "answer": "Sonic the Hedgehog",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "SEGA mascot",
+        "Dr Robotnik",
+        "Tom Wachowski",
+        "fastest thing alive",
+        "rings",
+        "Green Hills",
+        "Jim Carrey",
+        "2020",
+        "video game",
+        "speed"
+      ]
+    },
+    {
+      "id": "sonic-the-hedgehog-2",
+      "category": "Films",
+      "answer": "Sonic the Hedgehog 2",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "SEGA mascot",
+        "Tails",
+        "Knuckles",
+        "Master Emerald",
+        "Dr Robotnik",
+        "Longclaw",
+        "2022",
+        "video game",
+        "sequel",
+        "blue blur"
+      ]
+    },
+    {
+      "id": "sonic-the-hedgehog-3",
+      "category": "Films",
+      "answer": "Sonic the Hedgehog 3",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "SEGA mascot",
+        "Shadow",
+        "Gerald Robotnik",
+        "Maria",
+        "Knuckles",
+        "Tails",
+        "Jim Carrey",
+        "2024",
+        "video game",
+        "trio of heroes"
+      ]
+    },
+    {
+      "id": "the-super-mario-bros-movie",
+      "category": "Films",
+      "answer": "The Super Mario Bros. Movie",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "video game plumber",
+        "Luigi",
+        "Peach",
+        "Bowser",
+        "Toad",
+        "Mushroom Kingdom",
+        "Donkey Kong",
+        "2023",
+        "Nintendo",
+        "animation"
+      ]
+    },
+    {
+      "id": "pok-mon-detective-pikachu",
+      "category": "Films",
+      "answer": "Pokémon: Detective Pikachu",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "yellow electric mouse",
+        "Tim Goodman",
+        "Ry​​me City",
+        "Mewtwo",
+        "Lucy Stevens",
+        "Mr Mime",
+        "video game creatures",
+        "2019",
+        "Ryan Reynolds",
+        "mystery-solving"
+      ]
+    },
+    {
+      "id": "jumanji-welcome-to-the-jungle",
+      "category": "Films",
+      "answer": "Jumanji: Welcome to the Jungle",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Dwayne Johnson",
+        "Kevin Hart",
+        "Jack Black",
+        "Karen Gillan",
+        "video game",
+        "magical board game",
+        "avatars",
+        "2017",
+        "deadly rainforest",
+        "reboot"
+      ]
+    },
+    {
+      "id": "jumanji-the-next-level",
+      "category": "Films",
+      "answer": "Jumanji: The Next Level",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "magical board game",
+        "Spencer",
+        "Martha",
+        "Fridge",
+        "Bethany",
+        "horse",
+        "desert",
+        "2019",
+        "avatars",
+        "sequel"
+      ]
+    },
+    {
+      "id": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+      "category": "Films",
+      "answer": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jack Sparrow",
+        "Will Turner",
+        "Elizabeth Swann",
+        "Barbossa's ship",
+        "Barbossa",
+        "ancient medallion treasure",
+        "Aztec",
+        "2003",
+        "high seas crew",
+        "rum"
+      ]
+    },
+    {
+      "id": "pirates-of-the-caribbean-dead-man-s-chest",
+      "category": "Films",
+      "answer": "Pirates of the Caribbean: Dead Man's Chest",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Davy Jones",
+        "ghost ship",
+        "Kraken",
+        "Jack Sparrow",
+        "Will Turner",
+        "Elizabeth Swann",
+        "heart",
+        "2006",
+        "high seas crew",
+        "locked wooden box"
+      ]
+    },
+    {
+      "id": "pirates-of-the-caribbean-at-world-s-end",
+      "category": "Films",
+      "answer": "Pirates of the Caribbean: At World's End",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Davy Jones",
+        "Calypso",
+        "Pirate Lords",
+        "Singapore",
+        "Jack Sparrow",
+        "Beckett",
+        "2007",
+        "high seas crew",
+        "maelstrom",
+        "sequel"
+      ]
+    },
+    {
+      "id": "pirates-of-the-caribbean-on-stranger-tides",
+      "category": "Films",
+      "answer": "Pirates of the Caribbean: On Stranger Tides",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Blackbeard",
+        "Angelica",
+        "Fountain of Youth",
+        "Jack Sparrow",
+        "mermaids",
+        "Penelope Cruz",
+        "2011",
+        "high seas crew",
+        "Barbossa",
+        "sequel"
+      ]
+    },
+    {
+      "id": "pirates-of-the-caribbean-dead-men-tell-no-tales",
+      "category": "Films",
+      "answer": "Pirates of the Caribbean: Dead Men Tell No Tales",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Salazar",
+        "Ghost Sharks",
+        "Henry Turner",
+        "Carina Smyth",
+        "Poseidon's Trident",
+        "Jack Sparrow",
+        "2017",
+        "high seas crew",
+        "Barbossa",
+        "sequel"
+      ]
+    },
+    {
+      "id": "the-lord-of-the-rings-the-fellowship-of-the-ring",
+      "category": "Films",
+      "answer": "The Lord of the Rings: The Fellowship of the Ring",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Frodo",
+        "Gandalf",
+        "Aragorn",
+        "Legolas",
+        "Gimli",
+        "Mordor",
+        "cursed golden band",
+        "Shire",
+        "2001",
+        "Middle-earth"
+      ]
+    },
+    {
+      "id": "the-lord-of-the-rings-the-two-towers",
+      "category": "Films",
+      "answer": "The Lord of the Rings: The Two Towers",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Helm's Deep",
+        "Gollum",
+        "Ents",
+        "Rohan",
+        "Frodo",
+        "Sam",
+        "Gandalf the White",
+        "2002",
+        "Middle-earth",
+        "Saruman"
+      ]
+    },
+    {
+      "id": "the-lord-of-the-rings-the-return-of-the-king",
+      "category": "Films",
+      "answer": "The Lord of the Rings: The Return of the King",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Mount Doom",
+        "Aragorn",
+        "Frodo",
+        "Sam",
+        "Gondor",
+        "Minas Tirith",
+        "Eowyn",
+        "2003",
+        "Middle-earth",
+        "One Ring"
+      ]
+    },
+    {
+      "id": "the-hobbit-an-unexpected-journey",
+      "category": "Films",
+      "answer": "The Hobbit: An Unexpected Journey",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Bilbo Baggins",
+        "Thorin",
+        "Gandalf",
+        "Smaug",
+        "Riddles in the Dark",
+        "Dwarves",
+        "Shire",
+        "2012",
+        "Middle-earth",
+        "Gollum"
+      ]
+    },
+    {
+      "id": "the-hobbit-the-desolation-of-smaug",
+      "category": "Films",
+      "answer": "The Hobbit: The Desolation of Smaug",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Benedict Cumberbatch's voice role",
+        "Lake-town",
+        "Mirkwood",
+        "Bilbo",
+        "Thorin",
+        "Barrel escape",
+        "Bard",
+        "2013",
+        "Middle-earth",
+        "dragon"
+      ]
+    },
+    {
+      "id": "the-hobbit-the-battle-of-the-five-armies",
+      "category": "Films",
+      "answer": "The Hobbit: The Battle of the Five Armies",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Erebor",
+        "Thorin",
+        "Azog",
+        "Dale",
+        "Bilbo",
+        "multiple warring forces",
+        "Smaug",
+        "2014",
+        "Middle-earth",
+        "final confrontation"
+      ]
+    },
+    {
+      "id": "star-wars-the-force-awakens",
+      "category": "Films",
+      "answer": "Star Wars: The Force Awakens",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Rey",
+        "Finn",
+        "Poe Dameron",
+        "Kylo Ren",
+        "BB-8",
+        "First Order",
+        "Jakku",
+        "2015",
+        "lightsaber",
+        "galaxy far, far away"
+      ]
+    },
+    {
+      "id": "star-wars-the-last-jedi",
+      "category": "Films",
+      "answer": "Star Wars: The Last Jedi",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Luke Skywalker",
+        "Rey",
+        "Kylo Ren",
+        "Snoke",
+        "Crait",
+        "Porgs",
+        "Resistance",
+        "2017",
+        "ancient order of knights",
+        "galaxy far, far away"
+      ]
+    },
+    {
+      "id": "star-wars-the-rise-of-skywalker",
+      "category": "Films",
+      "answer": "Star Wars: The Rise of Skywalker",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Palpatine",
+        "Rey",
+        "Kylo Ren",
+        "Exegol",
+        "Final Order",
+        "Resistance",
+        "Sith",
+        "2019",
+        "galaxy far, far away",
+        "sequel trilogy"
+      ]
+    },
+    {
+      "id": "rogue-one-a-star-wars-story",
+      "category": "Films",
+      "answer": "Rogue One: A Star Wars Story",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jyn Erso",
+        "Cassian Andor",
+        "secret weapon blueprints",
+        "Scarif",
+        "K-2SO",
+        "Darth Vader",
+        "Rebellion",
+        "2016",
+        "galaxy far, far away",
+        "prequel"
+      ]
+    },
+    {
+      "id": "solo-a-star-wars-story",
+      "category": "Films",
+      "answer": "Solo: A Star Wars Story",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Alden Ehrenreich's role",
+        "Chewbacca",
+        "Lando Calrissian",
+        "Millennium Falcon",
+        "Kessel Run",
+        "Qi'ra",
+        "2018",
+        "galaxy far, far away",
+        "origin",
+        "smuggler"
+      ]
+    },
+    {
+      "id": "star-wars-the-phantom-menace",
+      "category": "Films",
+      "answer": "Star Wars: The Phantom Menace",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Anakin Skywalker",
+        "Qui-Gon Jinn",
+        "Obi-Wan Kenobi",
+        "Darth Maul",
+        "Naboo",
+        "Podracing",
+        "Jar Jar Binks",
+        "1999",
+        "galaxy far, far away",
+        "prequel"
+      ]
+    },
+    {
+      "id": "star-wars-attack-of-the-clones",
+      "category": "Films",
+      "answer": "Star Wars: Attack of the Clones",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Anakin",
+        "Padmé",
+        "Geonosis",
+        "Jango Fett",
+        "Count Dooku",
+        "clone army",
+        "Obi-Wan",
+        "2002",
+        "galaxy far, far away",
+        "prequel"
+      ]
+    },
+    {
+      "id": "star-wars-revenge-of-the-sith",
+      "category": "Films",
+      "answer": "Star Wars: Revenge of the Sith",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Order 66",
+        "Anakin",
+        "Darth Vader",
+        "Mustafar",
+        "Palpatine",
+        "Padmé",
+        "Obi-Wan",
+        "2005",
+        "galaxy far, far away",
+        "prequel"
+      ]
+    },
+    {
+      "id": "transformers",
+      "category": "Films",
+      "answer": "Transformers",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Optimus Prime",
+        "Bumblebee",
+        "Megatron",
+        "Sam Witwicky",
+        "AllSpark",
+        "Autobots",
+        "Decepticons",
+        "Michael Bay",
+        "2007",
+        "robots"
+      ]
+    },
+    {
+      "id": "transformers-revenge-of-the-fallen",
+      "category": "Films",
+      "answer": "Transformers: Revenge of the Fallen",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Optimus Prime",
+        "Sam Witwicky",
+        "ancient evil mastermind",
+        "Devastator",
+        "Egypt",
+        "Decepticons",
+        "2009",
+        "robots in disguise",
+        "robots",
+        "sequel"
+      ]
+    },
+    {
+      "id": "bumblebee",
+      "category": "Films",
+      "answer": "Bumblebee",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "yellow Autobot scout",
+        "Charlie Watson",
+        "Cybertron",
+        "Sector 7",
+        "Shatter",
+        "Dropkick",
+        "1987",
+        "Transformers",
+        "2018",
+        "Volkswagen Beetle"
+      ]
+    },
+    {
+      "id": "transformers-rise-of-the-beasts",
+      "category": "Films",
+      "answer": "Transformers: Rise of the Beasts",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Optimus Primal",
+        "Maximals",
+        "Terrorcons",
+        "Unicron",
+        "Noah Diaz",
+        "Mirage",
+        "2023",
+        "robots in disguise",
+        "beast mode",
+        "Optimus Prime"
+      ]
+    },
+    {
+      "id": "jurassic-park",
+      "category": "Films",
+      "answer": "Jurassic Park",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "dinosaurs",
+        "T-Rex",
+        "Velociraptors",
+        "Isla Nublar",
+        "John Hammond",
+        "amber",
+        "Jeff Goldblum",
+        "1993",
+        "Steven Spielberg",
+        "island attraction"
+      ]
+    },
+    {
+      "id": "jurassic-world",
+      "category": "Films",
+      "answer": "Jurassic World",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Owen Grady",
+        "Claire Dearing",
+        "Indominus Rex",
+        "Blue",
+        "Isla Nublar",
+        "mosasaurus",
+        "2015",
+        "dinosaurs",
+        "hybrid",
+        "park"
+      ]
+    },
+    {
+      "id": "jurassic-world-fallen-kingdom",
+      "category": "Films",
+      "answer": "Jurassic World: Fallen Kingdom",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Owen",
+        "Claire",
+        "Lockwood Estate",
+        "Indoraptor",
+        "Blue",
+        "volcano",
+        "Maisie",
+        "2018",
+        "dinosaurs",
+        "sequel"
+      ]
+    },
+    {
+      "id": "jurassic-world-dominion",
+      "category": "Films",
+      "answer": "Jurassic World Dominion",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Owen",
+        "Claire",
+        "Maisie",
+        "locusts",
+        "Biosyn",
+        "Giganotosaurus",
+        "Blue",
+        "2022",
+        "dinosaurs",
+        "Alan Grant"
+      ]
+    },
+    {
+      "id": "avatar",
+      "category": "Films",
+      "answer": "Avatar",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Pandora",
+        "Na'vi",
+        "Jake Sully",
+        "Neytiri",
+        "Unobtanium",
+        "Tree of Souls",
+        "James Cameron",
+        "2009",
+        "blue aliens",
+        "Hometree"
+      ]
+    },
+    {
+      "id": "avatar-the-way-of-water",
+      "category": "Films",
+      "answer": "Avatar: The Way of Water",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Pandora",
+        "Metkayina",
+        "Jake Sully",
+        "Neytiri",
+        "Lo'ak",
+        "Kiri",
+        "Payakan",
+        "2022",
+        "tulkun",
+        "ocean clan life"
+      ]
+    },
+    {
+      "id": "titanic",
+      "category": "Films",
+      "answer": "Titanic",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jack Dawson",
+        "Rose",
+        "iceberg",
+        "ship",
+        "Celine Dion",
+        "Heart of the Ocean",
+        "James Cameron",
+        "1997",
+        "1912",
+        "romance"
+      ]
+    },
+    {
+      "id": "inception",
+      "category": "Films",
+      "answer": "Inception",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Leonardo DiCaprio",
+        "dreams",
+        "totem",
+        "spinning top",
+        "limbo",
+        "Cobb",
+        "Ariadne",
+        "2010",
+        "Christopher Nolan",
+        "heist"
+      ]
+    },
+    {
+      "id": "interstellar",
+      "category": "Films",
+      "answer": "Interstellar",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Matthew McConaughey",
+        "Murph",
+        "Cooper",
+        "wormhole",
+        "Miller's planet",
+        "TARS",
+        "Gargantua",
+        "2014",
+        "space",
+        "Hans Zimmer"
+      ]
+    },
+    {
+      "id": "oppenheimer",
+      "category": "Films",
+      "answer": "Oppenheimer",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "1954 security hearing",
+        "Christopher Nolan",
+        "Manhattan Project",
+        "Cillian Murphy",
+        "Los Alamos",
+        "Trinity test",
+        "atomic bomb",
+        "2023",
+        "physicist",
+        "Barbieheimer"
+      ]
+    },
+    {
+      "id": "barbie",
+      "category": "Films",
+      "answer": "Barbie",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "pink plastic utopia",
+        "Ken",
+        "Margot Robbie",
+        "Ryan Gosling",
+        "Kate McKinnon's role",
+        "Gloria",
+        "Mattel",
+        "2023",
+        "pink",
+        "I'm Just Ken"
+      ]
+    },
+    {
+      "id": "frozen",
+      "category": "Films",
+      "answer": "Frozen",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Elsa",
+        "Anna",
+        "Olaf",
+        "Kristoff",
+        "Arendelle",
+        "Let It Go",
+        "Hans",
+        "2013",
+        "Disney",
+        "snow"
+      ]
+    },
+    {
+      "id": "frozen-ii",
+      "category": "Films",
+      "answer": "Frozen II",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Elsa",
+        "Anna",
+        "Olaf",
+        "Ahtohallan",
+        "Northuldra",
+        "Bruni",
+        "Into the Unknown",
+        "2019",
+        "Disney",
+        "sequel"
+      ]
+    },
+    {
+      "id": "moana",
+      "category": "Films",
+      "answer": "Moana",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "ocean voyager princess",
+        "Maui",
+        "Te Fiti",
+        "Pua",
+        "Hei Hei",
+        "Ocean",
+        "Wayfinder",
+        "2016",
+        "Disney",
+        "Polynesia"
+      ]
+    },
+    {
+      "id": "encanto",
+      "category": "Films",
+      "answer": "Encanto",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Mirabel",
+        "Madrigal family",
+        "Casita",
+        "Bruno",
+        "Luisa",
+        "Isabela",
+        "Colombia",
+        "We Don't Talk About Bruno",
+        "2021",
+        "Disney"
+      ]
+    },
+    {
+      "id": "coco",
+      "category": "Films",
+      "answer": "Coco",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Miguel",
+        "Día de los Muertos",
+        "Héctor",
+        "Dante",
+        "Land of the Dead",
+        "Remember Me",
+        "2017",
+        "Pixar",
+        "music",
+        "family"
+      ]
+    },
+    {
+      "id": "inside-out",
+      "category": "Films",
+      "answer": "Inside Out",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Joy",
+        "Sadness",
+        "Anger",
+        "Fear",
+        "Disgust",
+        "Riley",
+        "headquarters",
+        "2015",
+        "Pixar",
+        "emotions"
+      ]
+    },
+    {
+      "id": "inside-out-2",
+      "category": "Films",
+      "answer": "Inside Out 2",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Anxiety",
+        "Envy",
+        "Embarrassment",
+        "Ennui",
+        "Joy",
+        "Riley",
+        "Belief System",
+        "2024",
+        "Pixar",
+        "emotions"
+      ]
+    },
+    {
+      "id": "toy-story",
+      "category": "Films",
+      "answer": "Toy Story",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Woody",
+        "Buzz Lightyear",
+        "Andy",
+        "Sid",
+        "Pizza Planet",
+        "To infinity and beyond",
+        "1995",
+        "Pixar",
+        "plastic playthings",
+        "animation"
+      ]
+    },
+    {
+      "id": "toy-story-2",
+      "category": "Films",
+      "answer": "Toy Story 2",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Woody",
+        "Buzz",
+        "Jessie",
+        "Stinky Pete",
+        "collector's shop heist",
+        "Andy",
+        "1999",
+        "Pixar",
+        "plastic playthings",
+        "sequel"
+      ]
+    },
+    {
+      "id": "toy-story-3",
+      "category": "Films",
+      "answer": "Toy Story 3",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Lotso",
+        "Bonnie",
+        "Sunnyside",
+        "Andy",
+        "Woody",
+        "Buzz",
+        "incinerator",
+        "2010",
+        "Pixar",
+        "plastic playthings"
+      ]
+    },
+    {
+      "id": "toy-story-4",
+      "category": "Films",
+      "answer": "Toy Story 4",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Forky",
+        "Bo Peep",
+        "Ducky",
+        "Bunny",
+        "Gabby Gabby",
+        "Woody",
+        "antique shop",
+        "2019",
+        "Pixar",
+        "plastic playthings"
+      ]
+    },
+    {
+      "id": "finding-nemo",
+      "category": "Films",
+      "answer": "Finding Nemo",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marlin",
+        "Marlin's missing son",
+        "Dory",
+        "Bruce",
+        "Sydney",
+        "P Sherman 42 Wallaby Way",
+        "Pixar",
+        "2003",
+        "clownfish",
+        "ocean"
+      ]
+    },
+    {
+      "id": "finding-dory",
+      "category": "Films",
+      "answer": "Finding Dory",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "forgetful blue tang",
+        "Marlin",
+        "Nemo",
+        "Hank",
+        "Destiny",
+        "Bailey",
+        "Marine Life Institute",
+        "2016",
+        "Pixar",
+        "sequel"
+      ]
+    },
+    {
+      "id": "monsters-inc",
+      "category": "Films",
+      "answer": "Monsters, Inc.",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Sulley",
+        "Mike Wazowski",
+        "Boo",
+        "Randall",
+        "Monstropolis",
+        "doors",
+        "scream",
+        "2001",
+        "Pixar",
+        "energy"
+      ]
+    },
+    {
+      "id": "the-incredibles",
+      "category": "Films",
+      "answer": "The Incredibles",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Mr Incredible",
+        "Elastigirl",
+        "Violet",
+        "Dash",
+        "Jack-Jack",
+        "Syndrome",
+        "Edna Mode",
+        "2004",
+        "Pixar",
+        "superhero family"
+      ]
+    },
+    {
+      "id": "incredibles-2",
+      "category": "Films",
+      "answer": "Incredibles 2",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Elastigirl",
+        "Screenslaver",
+        "Winston Deavor",
+        "Jack-Jack",
+        "Violet",
+        "Dash",
+        "Underminer",
+        "2018",
+        "Pixar",
+        "sequel"
+      ]
+    },
+    {
+      "id": "shrek",
+      "category": "Films",
+      "answer": "Shrek",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "swamp-dwelling hero",
+        "Donkey",
+        "Fiona",
+        "Lord Farquaad",
+        "Puss in Boots",
+        "Duloc",
+        "Fairy Tale",
+        "2001",
+        "DreamWorks",
+        "ogre"
+      ]
+    },
+    {
+      "id": "shrek-2",
+      "category": "Films",
+      "answer": "Shrek 2",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "swamp-dwelling hero",
+        "Donkey",
+        "Fiona",
+        "Fairy Godmother",
+        "Prince Charming",
+        "Puss in Boots",
+        "Far Far Away",
+        "2004",
+        "DreamWorks",
+        "sequel"
+      ]
+    },
+    {
+      "id": "kung-fu-panda",
+      "category": "Films",
+      "answer": "Kung Fu Panda",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Po",
+        "Master Shifu",
+        "Tigress",
+        "Tai Lung",
+        "Dragon Warrior",
+        "Valley of Peace",
+        "2008",
+        "DreamWorks",
+        "dumplings",
+        "martial arts"
+      ]
+    },
+    {
+      "id": "kung-fu-panda-2",
+      "category": "Films",
+      "answer": "Kung Fu Panda 2",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Po",
+        "Lord Shen",
+        "Soothsayer",
+        "Gongmen City",
+        "peacock",
+        "inner peace",
+        "2011",
+        "DreamWorks",
+        "sequel",
+        "martial arts fighting style"
+      ]
+    },
+    {
+      "id": "kung-fu-panda-3",
+      "category": "Films",
+      "answer": "Kung Fu Panda 3",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Po",
+        "Kai",
+        "Li Shan",
+        "hidden valley home",
+        "chi",
+        "Oogway",
+        "2016",
+        "DreamWorks",
+        "sequel",
+        "martial arts fighting style"
+      ]
+    },
+    {
+      "id": "kung-fu-panda-4",
+      "category": "Films",
+      "answer": "Kung Fu Panda 4",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Po",
+        "Zhen",
+        "Chameleon",
+        "Juniper City",
+        "Staff of Wisdom",
+        "2024",
+        "DreamWorks",
+        "sequel",
+        "martial arts fighting style",
+        "Dragon Warrior"
+      ]
+    },
+    {
+      "id": "how-to-train-your-dragon",
+      "category": "Films",
+      "answer": "How to Train Your Dragon",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Hiccup",
+        "Toothless",
+        "Night Fury",
+        "Astrid",
+        "Berk",
+        "Vikings",
+        "Stoick",
+        "2010",
+        "DreamWorks",
+        "winged fire-breathers"
+      ]
+    },
+    {
+      "id": "how-to-train-your-dragon-2",
+      "category": "Films",
+      "answer": "How to Train Your Dragon 2",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Hiccup",
+        "Toothless",
+        "Valka",
+        "Drago",
+        "Berk",
+        "Bewilderbeast",
+        "2014",
+        "DreamWorks",
+        "sequel",
+        "winged fire-breathers"
+      ]
+    },
+    {
+      "id": "how-to-train-your-dragon-the-hidden-world",
+      "category": "Films",
+      "answer": "How to Train Your Dragon: The Hidden World",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Hiccup",
+        "Toothless",
+        "Light Fury",
+        "Grimmel",
+        "secret utopia below the clouds",
+        "Berk",
+        "2019",
+        "DreamWorks",
+        "sequel",
+        "winged fire-breathers"
+      ]
+    },
+    {
+      "id": "despicable-me",
+      "category": "Films",
+      "answer": "Despicable Me",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Gru",
+        "Minions",
+        "Vector",
+        "Margo",
+        "Edith",
+        "Agnes",
+        "moon",
+        "2010",
+        "Illumination",
+        "villain"
+      ]
+    },
+    {
+      "id": "despicable-me-2",
+      "category": "Films",
+      "answer": "Despicable Me 2",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Gru",
+        "Lucy Wilde",
+        "Minions",
+        "El Macho",
+        "Agnes",
+        "AVL",
+        "2013",
+        "Illumination",
+        "sequel",
+        "super serum"
+      ]
+    },
+    {
+      "id": "despicable-me-3",
+      "category": "Films",
+      "answer": "Despicable Me 3",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Gru",
+        "Dru",
+        "Balthazar Bratt",
+        "Lucy",
+        "Minions",
+        "80s",
+        "2017",
+        "Illumination",
+        "sequel",
+        "brothers"
+      ]
+    },
+    {
+      "id": "minions",
+      "category": "Films",
+      "answer": "Minions",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kevin",
+        "Stuart",
+        "Bob",
+        "Scarlet Overkill",
+        "1960s",
+        "Gru",
+        "banana",
+        "2015",
+        "Illumination",
+        "yellow"
+      ]
+    },
+    {
+      "id": "minions-the-rise-of-gru",
+      "category": "Films",
+      "answer": "Minions: The Rise of Gru",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "future supervillain boss",
+        "Wild Knuckles",
+        "Vicious 6",
+        "yellow henchmen",
+        "kung fu",
+        "San Francisco",
+        "2022",
+        "Illumination",
+        "sequel",
+        "banana"
+      ]
+    },
+    {
+      "id": "the-bad-guys",
+      "category": "Films",
+      "answer": "The Bad Guys",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Mr Wolf",
+        "Mr Snake",
+        "Mr Shark",
+        "Mr Piranha",
+        "Ms Tarantula",
+        "Professor Marmalade",
+        "2022",
+        "DreamWorks",
+        "heist",
+        "animation"
+      ]
+    },
+    {
+      "id": "the-wild-robot",
+      "category": "Films",
+      "answer": "The Wild Robot",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Roz",
+        "Brightbill",
+        "Fink",
+        "island",
+        "stranded android",
+        "geese",
+        "2024",
+        "DreamWorks",
+        "adaptation",
+        "animation"
+      ]
+    },
+    {
+      "id": "the-lion-king",
+      "category": "Films",
+      "answer": "The Lion King",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Simba",
+        "Mufasa",
+        "Scar",
+        "Timon",
+        "Pumbaa",
+        "Hakuna Matata",
+        "Pride Rock",
+        "1994",
+        "Disney",
+        "Circle of Life"
+      ]
+    },
+    {
+      "id": "aladdin",
+      "category": "Films",
+      "answer": "Aladdin",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "street urchin hero",
+        "Jasmine",
+        "Genie",
+        "Jafar",
+        "Abu",
+        "magic carpet",
+        "A Whole New World",
+        "1992",
+        "Disney",
+        "Agrabah"
+      ]
+    },
+    {
+      "id": "beauty-and-the-beast",
+      "category": "Films",
+      "answer": "Beauty and the Beast",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Belle",
+        "cursed prince",
+        "Gaston",
+        "Lumiere",
+        "Cogsworth",
+        "Mrs Potts",
+        "enchanted rose",
+        "1991",
+        "Disney",
+        "castle"
+      ]
+    },
+    {
+      "id": "mulan",
+      "category": "Films",
+      "answer": "Mulan",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "disguised warrior daughter",
+        "Mushu",
+        "Shan Yu",
+        "Li Shang",
+        "Fa Zhou",
+        "Huns",
+        "Reflection",
+        "1998",
+        "Disney",
+        "China"
+      ]
+    },
+    {
+      "id": "tangled",
+      "category": "Films",
+      "answer": "Tangled",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Rapunzel",
+        "Flynn Rider",
+        "Pascal",
+        "Mother Gothel",
+        "Maximus",
+        "lanterns",
+        "2010",
+        "Disney",
+        "long hair",
+        "tower"
+      ]
+    },
+    {
+      "id": "zootopia",
+      "category": "Films",
+      "answer": "Zootopia",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Judy Hopps",
+        "Nick Wilde",
+        "Flash",
+        "Gazelle",
+        "Chief Bogo",
+        "Predator",
+        "2016",
+        "Disney",
+        "animals",
+        "mammal metropolis"
+      ]
+    },
+    {
+      "id": "wreck-it-ralph",
+      "category": "Films",
+      "answer": "Wreck-It Ralph",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "big-fisted arcade character",
+        "Vanellope",
+        "Fix-It Felix",
+        "Sugar Rush",
+        "King Candy",
+        "arcade",
+        "2012",
+        "Disney",
+        "video games",
+        "animation"
+      ]
+    },
+    {
+      "id": "big-hero-6",
+      "category": "Films",
+      "answer": "Big Hero 6",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Hiro",
+        "Baymax",
+        "Go Go",
+        "Wasabi",
+        "Honey Lemon",
+        "Fred",
+        "San Fransokyo",
+        "2014",
+        "Disney",
+        "robot"
+      ]
+    },
+    {
+      "id": "lilo-stitch",
+      "category": "Films",
+      "answer": "Lilo & Stitch",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "lonely Hawaiian girl",
+        "blue alien experiment",
+        "Experiment 626",
+        "Nani",
+        "Jumba",
+        "Pleakley",
+        "Hawaii",
+        "2002",
+        "Disney",
+        "ohana"
+      ]
+    },
+    {
+      "id": "the-nightmare-before-christmas",
+      "category": "Films",
+      "answer": "The Nightmare Before Christmas",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jack Skellington",
+        "Sally",
+        "Oogie Boogie",
+        "Halloween Town",
+        "rival holiday world",
+        "Tim Burton",
+        "1993",
+        "stop motion",
+        "Pumpkin King",
+        "Disney"
+      ]
+    },
+    {
+      "id": "coraline",
+      "category": "Films",
+      "answer": "Coraline",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "curious young heroine",
+        "Other Mother",
+        "button eyes",
+        "Wybie",
+        "Beldam",
+        "parallel world",
+        "2009",
+        "stop motion",
+        "Neil Gaiman",
+        "door"
+      ]
+    },
+    {
+      "id": "the-polar-express",
+      "category": "Films",
+      "answer": "The Polar Express",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "train",
+        "North Pole",
+        "Santa",
+        "bell",
+        "Hero Boy",
+        "hot chocolate",
+        "2004",
+        "Christmas",
+        "motion capture",
+        "Tom Hanks"
+      ]
+    },
+    {
+      "id": "elf",
+      "category": "Films",
+      "answer": "Elf",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Buddy",
+        "Will Ferrell",
+        "North Pole",
+        "Jovie",
+        "Walter Hobbs",
+        "New York",
+        "syrup",
+        "2003",
+        "Christmas",
+        "Santa"
+      ]
+    },
+    {
+      "id": "home-alone",
+      "category": "Films",
+      "answer": "Home Alone",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kevin McCallister",
+        "Wet Bandits",
+        "Harry",
+        "Marv",
+        "Chicago",
+        "booby traps",
+        "1990",
+        "Christmas",
+        "Macaulay Culkin",
+        "house"
+      ]
+    },
+    {
+      "id": "the-grinch",
+      "category": "Films",
+      "answer": "The Grinch",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "cave-dwelling grump",
+        "Whoville",
+        "Cindy Lou Who",
+        "Max",
+        "Mount Crumpit",
+        "Christmas",
+        "Jim Carrey",
+        "2000",
+        "green",
+        "Dr Seuss"
+      ]
+    },
+    {
+      "id": "the-greatest-showman",
+      "category": "Films",
+      "answer": "The Greatest Showman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "P.T. Barnum",
+        "Hugh Jackman",
+        "Zac Efron",
+        "Zendaya",
+        "This Is Me",
+        "circus",
+        "Never Enough",
+        "2017",
+        "musical",
+        "show business"
+      ]
+    },
+    {
+      "id": "mamma-mia",
+      "category": "Films",
+      "answer": "Mamma Mia!",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "ABBA",
+        "Sophie",
+        "Donna",
+        "Sam",
+        "Harry",
+        "Bill",
+        "Greek island",
+        "2008",
+        "musical",
+        "Dancing Queen"
+      ]
+    },
+    {
+      "id": "la-la-land",
+      "category": "Films",
+      "answer": "La La Land",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Mia",
+        "Sebastian",
+        "Ryan Gosling",
+        "Emma Stone",
+        "jazz",
+        "City of Stars",
+        "Los Angeles",
+        "2016",
+        "musical",
+        "audition"
+      ]
+    },
+    {
+      "id": "pitch-perfect",
+      "category": "Films",
+      "answer": "Pitch Perfect",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Barden Bellas",
+        "Anna Kendrick",
+        "Beca",
+        "Fat Amy",
+        "a cappella",
+        "Treblemakers",
+        "Cups",
+        "2012",
+        "college",
+        "singing"
+      ]
+    },
+    {
+      "id": "mean-girls",
+      "category": "Films",
+      "answer": "Mean Girls",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Cady Heron",
+        "Regina George",
+        "The Plastics",
+        "Gretchen",
+        "Karen",
+        "Aaron Samuels",
+        "fetch",
+        "2004",
+        "high school",
+        "Wednesday"
+      ]
+    },
+    {
+      "id": "clueless",
+      "category": "Films",
+      "answer": "Clueless",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Cher Horowitz",
+        "Dionne",
+        "Tai",
+        "Beverly Hills",
+        "Alicia Silverstone",
+        "makeover",
+        "1995",
+        "high school",
+        "As if",
+        "comedy"
+      ]
+    },
+    {
+      "id": "10-things-i-hate-about-you",
+      "category": "Films",
+      "answer": "10 Things I Hate About You",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kat Stratford",
+        "Patrick Verona",
+        "Bianca",
+        "Heath Ledger",
+        "school",
+        "paintball",
+        "1999",
+        "romance",
+        "Shakespeare",
+        "taming of the shrew"
+      ]
+    },
+    {
+      "id": "easy-a",
+      "category": "Films",
+      "answer": "Easy A",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Olive Penderghast",
+        "Emma Stone",
+        "high school",
+        "rumour",
+        "The Scarlet Letter",
+        "Penn Badgley",
+        "2010",
+        "comedy",
+        "fake reputation",
+        "California"
+      ]
+    },
+    {
+      "id": "the-princess-diaries",
+      "category": "Films",
+      "answer": "The Princess Diaries",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Mia Thermopolis",
+        "Queen Clarisse",
+        "Genovia",
+        "Anne Hathaway",
+        "Julie Andrews",
+        "makeover",
+        "2001",
+        "Disney",
+        "secret royal heir",
+        "royalty"
+      ]
+    },
+    {
+      "id": "the-devil-wears-prada",
+      "category": "Films",
+      "answer": "The Devil Wears Prada",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Andy Sachs",
+        "Miranda Priestly",
+        "Runway",
+        "Emily Blunt",
+        "Meryl Streep",
+        "cerulean",
+        "New York",
+        "2006",
+        "fashion",
+        "magazine"
+      ]
+    },
+    {
+      "id": "the-social-network",
+      "category": "Films",
+      "answer": "The Social Network",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Mark Zuckerberg",
+        "Facebook",
+        "Eduardo Saverin",
+        "Harvard",
+        "Sean Parker",
+        "Aaron Sorkin",
+        "2010",
+        "startup",
+        "lawsuit",
+        "Fincher"
+      ]
+    },
+    {
+      "id": "the-imitation-game",
+      "category": "Films",
+      "answer": "The Imitation Game",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Alan Turing",
+        "Bletchley Park",
+        "Enigma",
+        "Joan Clarke",
+        "World War Two",
+        "Benedict Cumberbatch",
+        "2014",
+        "codebreaking",
+        "machine",
+        "biography"
+      ]
+    },
+    {
+      "id": "bohemian-rhapsody",
+      "category": "Films",
+      "answer": "Bohemian Rhapsody",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Freddie Mercury",
+        "Queen",
+        "Rami Malek",
+        "Live Aid",
+        "Brian May",
+        "We Will Rock You",
+        "2018",
+        "music",
+        "biopic",
+        "Wembley"
+      ]
+    },
+    {
+      "id": "elvis",
+      "category": "Films",
+      "answer": "Elvis",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "the King himself",
+        "Austin Butler",
+        "Colonel Tom Parker",
+        "Baz Luhrmann",
+        "Graceland",
+        "rock and roll",
+        "2022",
+        "biopic",
+        "music",
+        "Las Vegas"
+      ]
+    },
+    {
+      "id": "rocketman",
+      "category": "Films",
+      "answer": "Rocketman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Elton John",
+        "Taron Egerton",
+        "Bernie Taupin",
+        "Tiny Dancer",
+        "Goodbye Yellow Brick Road",
+        "2019",
+        "musical",
+        "biopic",
+        "piano",
+        "music"
+      ]
+    },
+    {
+      "id": "knives-out",
+      "category": "Films",
+      "answer": "Knives Out",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Benoit Blanc",
+        "Marta Cabrera",
+        "Harlan Thrombey",
+        "Daniel Craig",
+        "murder mystery",
+        "Chris Evans",
+        "2019",
+        "whodunnit",
+        "mansion",
+        "detective"
+      ]
+    },
+    {
+      "id": "glass-onion-a-knives-out-mystery",
+      "category": "Films",
+      "answer": "Glass Onion: A Knives Out Mystery",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Benoit Blanc",
+        "Miles Bron",
+        "private island",
+        "detective puzzle",
+        "Daniel Craig",
+        "Janelle Monáe",
+        "2022",
+        "whodunnit",
+        "tech billionaire",
+        "sequel"
+      ]
+    },
+    {
+      "id": "now-you-see-me",
+      "category": "Films",
+      "answer": "Now You See Me",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Four Horsemen",
+        "illusionists",
+        "FBI",
+        "magic",
+        "Jesse Eisenberg",
+        "Mark Ruffalo",
+        "2013",
+        "heist",
+        "Las Vegas",
+        "Morgan Freeman"
+      ]
+    },
+    {
+      "id": "sherlock-holmes",
+      "category": "Films",
+      "answer": "Sherlock Holmes",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Robert Downey Jr",
+        "Jude Law",
+        "Dr Watson",
+        "Irene Adler",
+        "Lord Blackwood",
+        "Guy Ritchie",
+        "2009",
+        "detective",
+        "London",
+        "Baker Street resident"
+      ]
+    },
+    {
+      "id": "the-bourne-identity",
+      "category": "Films",
+      "answer": "The Bourne Identity",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "man with no past",
+        "Matt Damon",
+        "amnesia",
+        "Treadstone",
+        "Marie",
+        "CIA",
+        "2002",
+        "spy",
+        "Paris",
+        "assassin"
+      ]
+    },
+    {
+      "id": "mission-impossible-fallout",
+      "category": "Films",
+      "answer": "Mission: Impossible – Fallout",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Ethan Hunt",
+        "Tom Cruise",
+        "Luther",
+        "Ilsa Faust",
+        "August Walker",
+        "HALO jump",
+        "2018",
+        "spy",
+        "helicopter",
+        "IMF"
+      ]
+    },
+    {
+      "id": "top-gun-maverick",
+      "category": "Films",
+      "answer": "Top Gun: Maverick",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "legendary Navy aviator",
+        "Rooster",
+        "Hangman",
+        "Iceman",
+        "Darkstar",
+        "F-18",
+        "2022",
+        "fighter pilot",
+        "Tom Cruise",
+        "Navy"
+      ]
+    },
+    {
+      "id": "fast-furious",
+      "category": "Films",
+      "answer": "Fast & Furious",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Dominic Toretto",
+        "Brian O'Conner",
+        "Letty",
+        "Vin Diesel",
+        "Paul Walker",
+        "street racing",
+        "NOS",
+        "2001",
+        "family",
+        "cars"
+      ]
+    },
+    {
+      "id": "fast-furious-7",
+      "category": "Films",
+      "answer": "Fast & Furious 7",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Paul Walker",
+        "Brian O'Conner",
+        "Deckard Shaw",
+        "Dom",
+        "Dubai",
+        "Lykan HyperSport",
+        "2015",
+        "cars",
+        "See You Again",
+        "family"
+      ]
+    },
+    {
+      "id": "fast-x",
+      "category": "Films",
+      "answer": "Fast X",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Dom",
+        "Dante Reyes",
+        "Jason Momoa",
+        "Letty",
+        "Cipher",
+        "Rome",
+        "2023",
+        "cars",
+        "family",
+        "street racing franchise"
+      ]
+    },
+    {
+      "id": "baby-driver",
+      "category": "Films",
+      "answer": "Baby Driver",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "tinnitus-suffering lead",
+        "Ansel Elgort",
+        "Debora",
+        "Doc",
+        "Edgar Wright",
+        "music-synced wheelman",
+        "music",
+        "2017",
+        "heist",
+        "Atlanta"
+      ]
+    },
+    {
+      "id": "john-wick",
+      "category": "Films",
+      "answer": "John Wick",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Keanu Reeves",
+        "Baba Yaga",
+        "puppy",
+        "Continental Hotel",
+        "Winston",
+        "assassin",
+        "2014",
+        "revenge",
+        "pencil",
+        "New York"
+      ]
+    },
+    {
+      "id": "john-wick-chapter-4",
+      "category": "Films",
+      "answer": "John Wick: Chapter 4",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Keanu Reeves' hero",
+        "Donnie Yen",
+        "Caine",
+        "Osaka",
+        "Paris",
+        "Arc de Triomphe",
+        "2023",
+        "assassin",
+        "High Table",
+        "duel"
+      ]
+    },
+    {
+      "id": "the-matrix",
+      "category": "Films",
+      "answer": "The Matrix",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Neo",
+        "Morpheus",
+        "Trinity",
+        "red pill",
+        "blue pill",
+        "Agent Smith",
+        "bullet time",
+        "1999",
+        "simulation",
+        "Wachowskis"
+      ]
+    },
+    {
+      "id": "ready-player-one",
+      "category": "Films",
+      "answer": "Ready Player One",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Wade Watts",
+        "OASIS",
+        "James Halliday",
+        "IOI",
+        "Art3mis",
+        "VR",
+        "2018",
+        "Steven Spielberg",
+        "Easter egg",
+        "2045"
+      ]
+    },
+    {
+      "id": "edge-of-tomorrow",
+      "category": "Films",
+      "answer": "Edge of Tomorrow",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "William Cage",
+        "Rita Vrataski",
+        "time loop",
+        "aliens",
+        "exosuit",
+        "Tom Cruise",
+        "2014",
+        "Emily Blunt",
+        "battle",
+        "Live Die Repeat"
+      ]
+    },
+    {
+      "id": "pacific-rim",
+      "category": "Films",
+      "answer": "Pacific Rim",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jaegers",
+        "Kaiju",
+        "Raleigh Becket",
+        "Mako Mori",
+        "Gipsy Danger",
+        "Guillermo del Toro",
+        "2013",
+        "robots",
+        "monsters",
+        "rift"
+      ]
+    },
+    {
+      "id": "arrival",
+      "category": "Films",
+      "answer": "Arrival",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Louise Banks",
+        "Amy Adams",
+        "heptapods",
+        "language",
+        "Jeremy Renner",
+        "time",
+        "2016",
+        "sci-fi",
+        "Denis Villeneuve",
+        "aliens"
+      ]
+    },
+    {
+      "id": "dune",
+      "category": "Films",
+      "answer": "Dune",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Paul Atreides",
+        "Arrakis",
+        "spice",
+        "Fremen",
+        "Chani",
+        "Duke Leto",
+        "2021",
+        "sandworms",
+        "Denis Villeneuve",
+        "desert"
+      ]
+    },
+    {
+      "id": "dune-part-two",
+      "category": "Films",
+      "answer": "Dune: Part Two",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Paul Atreides",
+        "Feyd-Rautha",
+        "Chani",
+        "Stilgar",
+        "Arrakis",
+        "sandworms",
+        "2024",
+        "spice",
+        "Fremen",
+        "sequel"
+      ]
+    },
+    {
+      "id": "men-in-black",
+      "category": "Films",
+      "answer": "Men in Black",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Agent J",
+        "Agent K",
+        "Will Smith",
+        "Tommy Lee Jones",
+        "Neuralyzer",
+        "Edgar",
+        "alien",
+        "1997",
+        "secret agency",
+        "sunglasses"
+      ]
+    },
+    {
+      "id": "independence-day",
+      "category": "Films",
+      "answer": "Independence Day",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "David Levinson",
+        "President Whitmore",
+        "alien invasion",
+        "Will Smith",
+        "Jeff Goldblum",
+        "White House",
+        "1996",
+        "disaster",
+        "July 4",
+        "spaceship"
+      ]
+    },
+    {
+      "id": "i-am-legend",
+      "category": "Films",
+      "answer": "I Am Legend",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Robert Neville",
+        "Will Smith",
+        "New York",
+        "Darkseekers",
+        "dog Sam",
+        "virus",
+        "2007",
+        "post-apocalyptic",
+        "survival",
+        "vampire-like"
+      ]
+    },
+    {
+      "id": "world-war-z",
+      "category": "Films",
+      "answer": "World War Z",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Gerry Lane",
+        "Brad Pitt",
+        "zombies",
+        "Israel",
+        "Jerusalem",
+        "United Nations",
+        "2013",
+        "pandemic",
+        "survival",
+        "fast zombies"
+      ]
+    },
+    {
+      "id": "shaun-of-the-dead",
+      "category": "Films",
+      "answer": "Shaun of the Dead",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "pub-crawling hero",
+        "Ed",
+        "Liz",
+        "Winchester",
+        "zombies",
+        "Queen",
+        "2004",
+        "Simon Pegg",
+        "Edgar Wright",
+        "comedy"
+      ]
+    },
+    {
+      "id": "hot-fuzz",
+      "category": "Films",
+      "answer": "Hot Fuzz",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Nicholas Angel",
+        "Danny Butterman",
+        "Sandford",
+        "Simon Pegg",
+        "Nick Frost",
+        "village",
+        "2007",
+        "Edgar Wright",
+        "police",
+        "greater good"
+      ]
+    },
+    {
+      "id": "the-hangover",
+      "category": "Films",
+      "answer": "The Hangover",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Phil",
+        "Stu",
+        "Alan",
+        "Doug",
+        "Las Vegas",
+        "Mike Tyson",
+        "tiger",
+        "2009",
+        "comedy",
+        "missing groom"
+      ]
+    },
+    {
+      "id": "21-jump-street",
+      "category": "Films",
+      "answer": "21 Jump Street",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Schmidt",
+        "Jenko",
+        "Channing Tatum",
+        "Jonah Hill",
+        "high school",
+        "undercover",
+        "2012",
+        "comedy",
+        "drug ring",
+        "prom"
+      ]
+    },
+    {
+      "id": "superbad",
+      "category": "Films",
+      "answer": "Superbad",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Seth",
+        "Evan",
+        "McLovin",
+        "Fogell",
+        "high school",
+        "party",
+        "2007",
+        "comedy",
+        "Jonah Hill",
+        "Michael Cera"
+      ]
+    },
+    {
+      "id": "the-truman-show",
+      "category": "Films",
+      "answer": "The Truman Show",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "man who doesn't know he's filmed",
+        "Jim Carrey",
+        "Christof",
+        "Seahaven",
+        "reality TV",
+        "Good afternoon",
+        "1998",
+        "television",
+        "hidden cameras",
+        "comedy"
+      ]
+    },
+    {
+      "id": "the-shawshank-redemption",
+      "category": "Films",
+      "answer": "The Shawshank Redemption",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Andy Dufresne",
+        "Red",
+        "fictional Maine prison",
+        "prison",
+        "Morgan Freeman",
+        "Tim Robbins",
+        "1994",
+        "Stephen King",
+        "escape",
+        "hope"
+      ]
+    },
+    {
+      "id": "forrest-gump",
+      "category": "Films",
+      "answer": "Forrest Gump",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "slow-witted Alabama man",
+        "Jenny",
+        "Bubba",
+        "Stupid is as stupid does",
+        "chocolates",
+        "Vietnam",
+        "Tom Hanks",
+        "1994",
+        "feather",
+        "American history"
+      ]
+    },
+    {
+      "id": "the-martian",
+      "category": "Films",
+      "answer": "The Martian",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Mark Watney",
+        "Matt Damon",
+        "Mars",
+        "potatoes",
+        "NASA",
+        "Ares 3",
+        "Andy Weir",
+        "2015",
+        "space",
+        "science"
+      ]
+    },
+    {
+      "id": "a-quiet-place",
+      "category": "Films",
+      "answer": "A Quiet Place",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Lee Abbott",
+        "Evelyn",
+        "Regan",
+        "noise",
+        "creatures",
+        "sign language",
+        "2018",
+        "Emily Blunt",
+        "post-apocalyptic",
+        "silence"
+      ]
+    },
+    {
+      "id": "get-out",
+      "category": "Films",
+      "answer": "Get Out",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Chris Washington",
+        "Rose Armitage",
+        "Jordan Peele",
+        "sunken place",
+        "hypnosis",
+        "Armitage family",
+        "2017",
+        "horror",
+        "social thriller",
+        "cotton"
+      ]
+    },
+    {
+      "id": "it",
+      "category": "Films",
+      "answer": "It",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Pennywise",
+        "Derry",
+        "Losers Club",
+        "Georgie",
+        "red balloon",
+        "Stephen King",
+        "2017",
+        "horror",
+        "sewer",
+        "clown"
+      ]
+    },
+    {
+      "id": "the-conjuring",
+      "category": "Films",
+      "answer": "The Conjuring",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Ed and Lorraine Warren",
+        "Annabelle",
+        "Perron family",
+        "haunted farmhouse",
+        "James Wan",
+        "2013",
+        "horror",
+        "demon",
+        "Rhode Island",
+        "paranormal"
+      ]
+    },
+    {
+      "id": "m3gan",
+      "category": "Films",
+      "answer": "M3GAN",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "robot doll",
+        "Gemma",
+        "Cady",
+        "AI",
+        "dance",
+        "horror",
+        "2022",
+        "uncanny valley doll",
+        "toy",
+        "android"
+      ]
+    },
+    {
+      "id": "scream",
+      "category": "Films",
+      "answer": "Scream",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Ghostface",
+        "Sidney Prescott",
+        "Woodsboro",
+        "Drew Barrymore",
+        "Randy",
+        "1996",
+        "slasher",
+        "horror",
+        "phone call",
+        "mask"
+      ]
+    },
+    {
+      "id": "the-menu",
+      "category": "Films",
+      "answer": "The Menu",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Margot",
+        "Tyler",
+        "Chef Slowik",
+        "Hawthorn",
+        "Anya Taylor-Joy",
+        "Ralph Fiennes",
+        "fine dining",
+        "2022",
+        "satire",
+        "thriller"
+      ]
+    },
+    {
+      "id": "saltburn",
+      "category": "Films",
+      "answer": "Saltburn",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Oliver Quick",
+        "Felix Catton",
+        "Barry Keoghan",
+        "Jacob Elordi",
+        "Naked",
+        "Oxford",
+        "2023",
+        "thriller",
+        "mansion",
+        "Emerald Fennell"
+      ]
+    },
+    {
+      "id": "wonka",
+      "category": "Films",
+      "answer": "Wonka",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "young chocolatier dreamer",
+        "Timothée Chalamet",
+        "Oompa Loompa",
+        "Noodle",
+        "chocolate",
+        "Slugworth",
+        "2023",
+        "musical",
+        "origin",
+        "Roald Dahl"
+      ]
+    },
+    {
+      "id": "charlie-and-the-chocolate-factory",
+      "category": "Films",
+      "answer": "Charlie and the Chocolate Factory",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Willy Wonka",
+        "poor golden-ticket winner",
+        "Golden Tickets",
+        "Oompa Loompas",
+        "Veruca Salt",
+        "Augustus Gloop",
+        "2005",
+        "Tim Burton",
+        "mysterious candy empire",
+        "Johnny Depp"
+      ]
+    },
+    {
+      "id": "paddington",
+      "category": "Films",
+      "answer": "Paddington",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Michael Bond",
+        "Marmalade",
+        "Brown family",
+        "London",
+        "Nicole Kidman",
+        "Windsor Gardens",
+        "2014",
+        "Peru",
+        "duffle coat",
+        "bear"
+      ]
+    },
+    {
+      "id": "paddington-2",
+      "category": "Films",
+      "answer": "Paddington 2",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Michael Bond",
+        "Phoenix Buchanan",
+        "Hugh Grant",
+        "pop-up book",
+        "prison",
+        "marmalade",
+        "2017",
+        "London",
+        "sequel",
+        "Brown family"
+      ]
+    },
+    {
+      "id": "the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe",
+      "category": "Films",
+      "answer": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Lucy",
+        "Edmund",
+        "Susan",
+        "Peter",
+        "Aslan",
+        "icy queen villain",
+        "magical closet portal",
+        "2005",
+        "snow-covered fantasy realm",
+        "Turkish delight"
+      ]
+    },
+    {
+      "id": "percy-jackson-the-olympians-the-lightning-thief",
+      "category": "Films",
+      "answer": "Percy Jackson & the Olympians: The Lightning Thief",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "demigod son of Poseidon",
+        "Annabeth",
+        "Grover",
+        "Poseidon",
+        "Zeus",
+        "Camp Half-Blood",
+        "Medusa",
+        "2010",
+        "Greek mythology",
+        "Zeus's stolen weapon"
+      ]
+    },
+    {
+      "id": "free-guy",
+      "category": "Films",
+      "answer": "Free Guy",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "bank teller NPC",
+        "Ryan Reynolds",
+        "NPC",
+        "sandbox game city",
+        "Millie",
+        "Keys",
+        "Taika Waititi",
+        "2021",
+        "video game",
+        "open world"
+      ]
+    },
+    {
+      "id": "the-karate-kid-1984",
+      "category": "Films",
+      "answer": "The Karate Kid (1984)",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Daniel LaRusso",
+        "Mr Miyagi",
+        "Cobra Kai",
+        "wax on wax off",
+        "original Cobra Kai film",
+        "martial arts training",
+        "Ralph Macchio",
+        "tournament",
+        "dojo",
+        "California"
+      ]
+    },
+    {
+      "id": "creed",
+      "category": "Films",
+      "answer": "Creed",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Rocky's protégé",
+        "Rocky Balboa",
+        "Michael B Jordan",
+        "the late boxing champion father",
+        "boxing",
+        "Philadelphia",
+        "2015",
+        "training",
+        "Ryan Coogler",
+        "ring"
+      ]
+    },
+    {
+      "id": "the-mummy",
+      "category": "Films",
+      "answer": "The Mummy",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Rick O'Connell",
+        "Evelyn",
+        "Imhotep",
+        "Egypt",
+        "scarabs",
+        "Brendan Fraser",
+        "1999",
+        "adventure",
+        "curse",
+        "Hamunaptra"
+      ]
+    },
+    {
+      "id": "national-treasure",
+      "category": "Films",
+      "answer": "National Treasure",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Benjamin Gates",
+        "Nicolas Cage",
+        "Declaration of Independence",
+        "Riley Poole",
+        "Abigail Chase",
+        "2004",
+        "historical clue hunt",
+        "Knights Templar",
+        "history",
+        "map"
+      ]
+    },
+    {
+      "id": "the-da-vinci-code",
+      "category": "Films",
+      "answer": "The Da Vinci Code",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Robert Langdon",
+        "Sophie Neveu",
+        "Louvre",
+        "Holy Grail",
+        "Tom Hanks",
+        "2006",
+        "Dan Brown",
+        "mystery",
+        "symbols",
+        "Paris"
+      ]
+    },
+    {
+      "id": "uncharted",
+      "category": "Films",
+      "answer": "Uncharted",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Nathan Drake",
+        "Sully",
+        "Chloe Frazer",
+        "Tom Holland",
+        "Mark Wahlberg",
+        "treasure",
+        "2022",
+        "video game",
+        "ships",
+        "adventure"
+      ]
+    },
+    {
+      "id": "the-secret-life-of-walter-mitty",
+      "category": "Films",
+      "answer": "The Secret Life of Walter Mitty",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "daydreaming photo editor",
+        "Ben Stiller",
+        "Greenland",
+        "Iceland",
+        "missing photo negative",
+        "2013",
+        "daydream",
+        "adventure",
+        "Sean O'Connell",
+        "photograph"
+      ]
+    },
+    {
+      "id": "everything-everywhere-all-at-once",
+      "category": "Films",
+      "answer": "Everything Everywhere All at Once",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Evelyn Wang",
+        "Waymond",
+        "Joy",
+        "multiverse",
+        "hot dog fingers",
+        "googly eyes",
+        "2022",
+        "Michelle Yeoh",
+        "A24",
+        "Oscar"
+      ]
+    },
+    {
+      "id": "the-grand-budapest-hotel",
+      "category": "Films",
+      "answer": "The Grand Budapest Hotel",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Gustave H",
+        "Zero",
+        "Mendl's",
+        "Ralph Fiennes",
+        "Wes Anderson",
+        "2014",
+        "fictional mountain resort",
+        "painting",
+        "pink",
+        "comedy"
+      ]
+    }
+  ]
+}

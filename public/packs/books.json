@@ -4,139 +4,3253 @@
   "title": "Books",
   "puzzles": [
     {
-      "id": "harry-potter-philosophers-stone",
-      "category": "Book",
-      "answer": "Harry Potter and the Philosopher's Stone",
-      "aliases": ["Harry Potter and the Sorcerer's Stone", "Philosopher's Stone"],
-      "strict": false,
-      "words": ["Cupboard", "Letter", "Owl", "Platform", "Castle", "Troll",
-                "Mirror", "Three-headed dog", "Wizard", "Scar"]
-    },
-    {
-      "id": "charlie-and-the-chocolate-factory",
-      "category": "Book",
-      "answer": "Charlie and the Chocolate Factory",
+      "id": "the-very-hungry-caterpillar",
+      "category": "Books",
+      "answer": "The Very Hungry Caterpillar",
       "aliases": [],
       "strict": false,
-      "words": ["Poverty", "Golden ticket", "Newspaper", "Iron gates", "River of sweets",
-                "Oompa Loompa", "Television", "Squirrels", "Glass elevator", "Wonka"]
+      "words": [
+        "Eric Carle",
+        "Tiny egg",
+        "Green leaf",
+        "Hatches",
+        "Lots of food",
+        "Apple",
+        "Pear",
+        "Plum",
+        "Butterfly",
+        "Counting"
+      ]
     },
     {
-      "id": "the-hobbit",
-      "category": "Book",
-      "answer": "The Hobbit",
-      "aliases": ["Hobbit"],
+      "id": "the-tiger-who-came-to-tea",
+      "category": "Books",
+      "answer": "The Tiger Who Came to Tea",
+      "aliases": [],
       "strict": false,
-      "words": ["Round door", "Unexpected party", "Dwarves", "Map", "Riddles",
-                "Ring", "Spiders", "Mountain", "Dragon", "Burglar"]
+      "words": [
+        "Judith Kerr",
+        "Sophie",
+        "Unexpected visitor",
+        "Empty cupboards",
+        "Sandwiches",
+        "Cake",
+        "Milk",
+        "Kitchen raid",
+        "Doorbell",
+        "Striped guest"
+      ]
+    },
+    {
+      "id": "we-re-going-on-a-bear-hunt",
+      "category": "Books",
+      "answer": "We're Going on a Bear Hunt",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Michael Rosen",
+        "Helen Oxenbury",
+        "Family adventure",
+        "Long wavy grass",
+        "Deep cold river",
+        "Thick oozy mud",
+        "Swirling snowstorm",
+        "Cave",
+        "Can't go over it",
+        "Can't go under it"
+      ]
     },
     {
       "id": "the-gruffalo",
-      "category": "Book",
+      "category": "Books",
       "answer": "The Gruffalo",
-      "aliases": ["Gruffalo"],
-      "strict": false,
-      "words": ["Deep wood", "Mouse", "Fox", "Owl", "Snake", "Terrible teeth",
-                "Terrible claws", "Logpile house", "Purple prickles", "Walk"]
-    },
-    {
-      "id": "matilda",
-      "category": "Book",
-      "answer": "Matilda",
       "aliases": [],
       "strict": false,
-      "words": ["Neglected", "Library card", "Chokey", "Headmistress", "Newt",
-                "Telekinesis", "Genius", "Miss Honey", "Trunchbull", "Hammer throw"]
+      "words": [
+        "Julia Donaldson",
+        "Axel Scheffler",
+        "Mouse",
+        "Deep dark wood",
+        "Terrible tusks",
+        "Knobbly knees",
+        "Purple prickles",
+        "Fox",
+        "Owl",
+        "Snake"
+      ]
+    },
+    {
+      "id": "room-on-the-broom",
+      "category": "Books",
+      "answer": "Room on the Broom",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Julia Donaldson",
+        "Witch",
+        "Hat blows off",
+        "Windy day",
+        "Cat",
+        "Dog",
+        "Bird",
+        "Frog",
+        "Dragon",
+        "Friendship"
+      ]
+    },
+    {
+      "id": "the-snail-and-the-whale",
+      "category": "Books",
+      "answer": "The Snail and the Whale",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Julia Donaldson",
+        "Tiny traveller",
+        "Huge sea creature",
+        "Seaside rock",
+        "Around the world",
+        "Ocean",
+        "Humpback",
+        "Adventure",
+        "Journey home safely",
+        "Together"
+      ]
+    },
+    {
+      "id": "stick-man",
+      "category": "Books",
+      "answer": "Stick Man",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Julia Donaldson",
+        "Family tree",
+        "Dog",
+        "Swan",
+        "River",
+        "Fire",
+        "Christmas",
+        "Santa",
+        "Lost",
+        "Twig"
+      ]
+    },
+    {
+      "id": "the-smartest-giant-in-town",
+      "category": "Books",
+      "answer": "The Smartest Giant in Town",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Julia Donaldson",
+        "George",
+        "New clothes",
+        "Tie",
+        "Scarf",
+        "Belt",
+        "Socks",
+        "Kindness",
+        "Giraffe",
+        "Goat"
+      ]
+    },
+    {
+      "id": "the-smeds-and-the-smoos",
+      "category": "Books",
+      "answer": "The Smeds and the Smoos",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Julia Donaldson",
+        "Red family",
+        "Blue family",
+        "Alien world",
+        "Janet",
+        "Bill",
+        "Rocket",
+        "Grandparents",
+        "Different colours",
+        "Love"
+      ]
+    },
+    {
+      "id": "zog",
+      "category": "Books",
+      "answer": "Zog",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Julia Donaldson",
+        "Dragon school",
+        "Princess Pearl",
+        "Sir Gadabout",
+        "Flying lessons",
+        "Roaring",
+        "Fire breathing",
+        "Golden star",
+        "Knights",
+        "Medical help"
+      ]
+    },
+    {
+      "id": "the-highway-rat",
+      "category": "Books",
+      "answer": "The Highway Rat",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Julia Donaldson",
+        "Robber",
+        "Horse",
+        "Duck",
+        "Food theft",
+        "Open road",
+        "Cave",
+        "Clever plan",
+        "Justice",
+        "Rhyming story"
+      ]
     },
     {
       "id": "the-bfg",
-      "category": "Book",
+      "category": "Books",
       "answer": "The BFG",
       "aliases": [],
       "strict": false,
-      "words": ["Orphanage window", "Cloak", "Snozzcumber", "Dream jar", "Frobscottle",
-                "Buckingham Palace", "Sophie", "Man-eating", "Trumpet", "Whizzpopping"]
+      "words": [
+        "Roald Dahl",
+        "Sophie",
+        "Giant",
+        "Dreams",
+        "Whizzpopping",
+        "Frobscottle",
+        "Big Friendly Giant",
+        "Queen",
+        "Dream-catching",
+        "Giant country"
+      ]
     },
     {
-      "id": "alices-adventures-in-wonderland",
-      "category": "Book",
-      "answer": "Alice's Adventures in Wonderland",
-      "aliases": ["Alice in Wonderland"],
-      "strict": false,
-      "words": ["Pocket watch", "Rabbit hole", "Shrinking potion", "Tea party",
-                "Playing cards", "Grinning cat", "Croquet", "Mad Hatter", "Queen of Hearts", "White Rabbit"]
-    },
-    {
-      "id": "charlottes-web",
-      "category": "Book",
-      "answer": "Charlotte's Web",
+      "id": "matilda",
+      "category": "Books",
+      "answer": "Matilda",
       "aliases": [],
       "strict": false,
-      "words": ["Farm", "Barn", "Runt", "Spider", "Silk writing", "Fair",
-                "Friendship", "Some Pig", "Templeton", "Wilbur"]
+      "words": [
+        "Roald Dahl",
+        "Miss Trunchbull",
+        "Miss Honey",
+        "Telekinesis",
+        "Books",
+        "School",
+        "Bruce Bogtrotter",
+        "Newt",
+        "Clever child",
+        "Chokey"
+      ]
     },
     {
-      "id": "lion-witch-wardrobe",
-      "category": "Book",
-      "answer": "The Lion, the Witch and the Wardrobe",
-      "aliases": ["Lion, the Witch and the Wardrobe"],
-      "strict": false,
-      "words": ["Professor's house", "Fur coats", "Always winter", "Turkish delight",
-                "Ice queen", "Talking beavers", "Four children", "Stone table", "Aslan", "Narnia"]
-    },
-    {
-      "id": "goodnight-mister-tom",
-      "category": "Book",
-      "answer": "Goodnight Mister Tom",
+      "id": "charlie-and-the-chocolate-factory",
+      "category": "Books",
+      "answer": "Charlie and the Chocolate Factory",
       "aliases": [],
       "strict": false,
-      "words": ["Evacuee", "Village", "Air raid", "Allotment", "Piano",
-                "Grief", "Friendship", "London return", "Sammy the dog", "World War Two"]
+      "words": [
+        "Roald Dahl",
+        "Willy Wonka",
+        "Golden tickets",
+        "River you can drink",
+        "Oompa-Loompas",
+        "Mysterious workshop",
+        "Augustus Gloop",
+        "Veruca Salt",
+        "Violet Beauregarde",
+        "Mike Teavee"
+      ]
     },
     {
-      "id": "war-horse",
-      "category": "Book",
-      "answer": "War Horse",
+      "id": "fantastic-mr-fox",
+      "category": "Books",
+      "answer": "Fantastic Mr Fox",
       "aliases": [],
       "strict": false,
-      "words": ["Farm", "Auction", "Devon", "Trenches", "No man's land",
-                "Barbed wire", "Cavalry charge", "Tank", "Reunion", "Joey"]
+      "words": [
+        "Roald Dahl",
+        "Boggis",
+        "Bunce",
+        "Bean",
+        "Farmers",
+        "Underground tunnels",
+        "Chickens",
+        "Geese",
+        "Badger",
+        "Cunning"
+      ]
     },
     {
-      "id": "holes",
-      "category": "Book",
-      "answer": "Holes",
+      "id": "the-twits",
+      "category": "Books",
+      "answer": "The Twits",
       "aliases": [],
       "strict": false,
-      "words": ["Camp Green Lake", "Desert", "Digging", "Onions", "Yellow-spotted lizard",
-                "Shovel", "Curse", "Treasure", "Juvenile detention", "Dried-up lakebed"]
+      "words": [
+        "Roald Dahl",
+        "Mr Twit",
+        "Mrs Twit",
+        "Upside-down world",
+        "Monkey family",
+        "Bird pie",
+        "Sticky beard",
+        "Wormy spaghetti",
+        "Pranks",
+        "Revolting"
+      ]
+    },
+    {
+      "id": "the-enormous-crocodile",
+      "category": "Books",
+      "answer": "The Enormous Crocodile",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Roald Dahl",
+        "Jungle",
+        "Snapper-snappers",
+        "Children",
+        "Cunning plans",
+        "Huge jaws",
+        "Roly-Poly Bird",
+        "Trunky",
+        "Muggle-Wump",
+        "River"
+      ]
+    },
+    {
+      "id": "the-magic-finger",
+      "category": "Books",
+      "answer": "The Magic Finger",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Roald Dahl",
+        "Angry girl",
+        "Gregg family",
+        "Hunting",
+        "Ducks",
+        "Tingling hand",
+        "Strange power",
+        "Wings",
+        "Transformation",
+        "Animal rights"
+      ]
+    },
+    {
+      "id": "the-witches",
+      "category": "Books",
+      "answer": "The Witches",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Roald Dahl",
+        "Grandmother",
+        "Mouse",
+        "Wig",
+        "Gloves",
+        "Bald heads",
+        "Formula 86",
+        "Hotel",
+        "Grand High Witch",
+        "Story"
+      ]
+    },
+    {
+      "id": "the-giraffe-and-the-pelly-and-me",
+      "category": "Books",
+      "answer": "The Giraffe and the Pelly and Me",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Roald Dahl",
+        "Ladderless window cleaners",
+        "Long neck",
+        "Pelican",
+        "Monkey",
+        "Billy",
+        "Duke",
+        "Jewels",
+        "Singing",
+        "Ladder"
+      ]
+    },
+    {
+      "id": "the-cat-in-the-hat",
+      "category": "Books",
+      "answer": "The Cat in the Hat",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Dr Seuss",
+        "Thing One",
+        "Thing Two",
+        "Sally",
+        "Conrad",
+        "Tall striped topper",
+        "Fish",
+        "Rainy day",
+        "Mess",
+        "Balancing act"
+      ]
+    },
+    {
+      "id": "green-eggs-and-ham",
+      "category": "Books",
+      "answer": "Green Eggs and Ham",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Dr Seuss",
+        "Sam-I-am",
+        "Would you eat them",
+        "Train",
+        "Boat",
+        "Fox",
+        "Goat",
+        "Box",
+        "Rhyming",
+        "Tasting"
+      ]
+    },
+    {
+      "id": "the-lorax",
+      "category": "Books",
+      "answer": "The Lorax",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Dr Seuss",
+        "Truffula trees",
+        "Once-ler",
+        "Thneed",
+        "Brown Bar-ba-loots",
+        "Swomee-Swans",
+        "Humming-Fish",
+        "Pollution",
+        "Unless",
+        "Environment"
+      ]
+    },
+    {
+      "id": "the-sneetches",
+      "category": "Books",
+      "answer": "The Sneetches",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Dr Seuss",
+        "Stars on bellies",
+        "Plain-belly",
+        "Sylvester McMonkey McBean",
+        "Beach",
+        "Difference",
+        "Belonging",
+        "Status",
+        "Equality",
+        "Story"
+      ]
+    },
+    {
+      "id": "where-the-wild-things-are",
+      "category": "Books",
+      "answer": "Where the Wild Things Are",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Maurice Sendak",
+        "Max",
+        "Wolf suit",
+        "Mischief",
+        "Bedroom forest",
+        "Boat",
+        "Rumpus",
+        "King",
+        "Supper",
+        "Imagination"
+      ]
+    },
+    {
+      "id": "guess-how-much-i-love-you",
+      "category": "Books",
+      "answer": "Guess How Much I Love You",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Sam McBratney",
+        "Anita Jeram",
+        "Little Nutbrown Hare",
+        "Big Nutbrown Hare",
+        "Bedtime",
+        "Arms wide",
+        "Toes",
+        "Moon",
+        "Reaching to the moon",
+        "Bigger"
+      ]
+    },
+    {
+      "id": "the-rainbow-fish",
+      "category": "Books",
+      "answer": "The Rainbow Fish",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Marcus Pfister",
+        "Shiny scales",
+        "Ocean",
+        "Little blue swimmer",
+        "Octopus",
+        "Sharing",
+        "Pride",
+        "Friendship",
+        "Silver scales",
+        "Beautiful fins"
+      ]
+    },
+    {
+      "id": "the-snowman",
+      "category": "Books",
+      "answer": "The Snowman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Raymond Briggs",
+        "Wordless picture book",
+        "Snowfall",
+        "Boy",
+        "Made of snow",
+        "Scarf",
+        "Night flight",
+        "Moon",
+        "Christmas",
+        "Melting"
+      ]
+    },
+    {
+      "id": "the-jolly-postman",
+      "category": "Books",
+      "answer": "The Jolly Postman",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Janet and Allan Ahlberg",
+        "Letters",
+        "Fairy-tale characters",
+        "Postbag",
+        "Goldilocks",
+        "Three Bears",
+        "Cinderella",
+        "Envelopes",
+        "Interactive pages",
+        "Delivery"
+      ]
+    },
+    {
+      "id": "each-peach-pear-plum",
+      "category": "Books",
+      "answer": "Each Peach Pear Plum",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Janet and Allan Ahlberg",
+        "I spy",
+        "Nursery rhyme characters",
+        "Tom Thumb",
+        "Mother Hubbard",
+        "Baby Bunting",
+        "Orchard scene",
+        "Fruit basket",
+        "Ripe fruit",
+        "Picture clues"
+      ]
+    },
+    {
+      "id": "peepo",
+      "category": "Books",
+      "answer": "Peepo!",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Janet and Allan Ahlberg",
+        "Baby",
+        "1940s",
+        "Peek through holes",
+        "Family life",
+        "Pram",
+        "Breakfast",
+        "Garden",
+        "Illustrations",
+        "I spy"
+      ]
+    },
+    {
+      "id": "mog-the-forgetful-cat",
+      "category": "Books",
+      "answer": "Mog the Forgetful Cat",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Judith Kerr",
+        "Family pet",
+        "Mrs Thomas",
+        "Mr Thomas",
+        "Debbie",
+        "Nicky",
+        "Absent-minded",
+        "Kitchen",
+        "Eggs",
+        "Family"
+      ]
+    },
+    {
+      "id": "the-rainbow-magic-fairies",
+      "category": "Books",
+      "answer": "The Rainbow Magic Fairies",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Daisy Meadows",
+        "Fairyland",
+        "Rachel",
+        "Kirsty",
+        "Seven sisters",
+        "Jack Frost",
+        "Enchanted objects",
+        "Short chapters",
+        "Collectible series",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "the-worst-witch",
+      "category": "Books",
+      "answer": "The Worst Witch",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jill Murphy",
+        "Mildred Hubble",
+        "Miss Cackle",
+        "Boarding school",
+        "Broomstick",
+        "Tabby",
+        "Maud",
+        "Ethel",
+        "Spells",
+        "Academy"
+      ]
+    },
+    {
+      "id": "the-magic-faraway-tree",
+      "category": "Books",
+      "answer": "The Magic Faraway Tree",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Enid Blyton",
+        "Moon-Face",
+        "Silky",
+        "Saucepan Man",
+        "Enchanted wood",
+        "Lands at the top",
+        "Towering trunk",
+        "Slippery-slip",
+        "Adventure",
+        "Different land every visit"
+      ]
+    },
+    {
+      "id": "the-famous-five",
+      "category": "Books",
+      "answer": "The Famous Five",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Enid Blyton",
+        "Julian",
+        "Dick",
+        "Anne",
+        "George",
+        "Timmy the dog",
+        "Kirrin Island",
+        "Mystery",
+        "Camping",
+        "Secret passages"
+      ]
+    },
+    {
+      "id": "the-secret-seven",
+      "category": "Books",
+      "answer": "The Secret Seven",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Enid Blyton",
+        "Peter",
+        "Janet",
+        "Jack",
+        "Barbara",
+        "Colin",
+        "George",
+        "Pam",
+        "Badge",
+        "Club gatherings"
+      ]
+    },
+    {
+      "id": "the-worst-witch-saves-the-day",
+      "category": "Books",
+      "answer": "The Worst Witch Saves the Day",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jill Murphy",
+        "Mildred Hubble",
+        "Miss Cackle",
+        "Broomstick",
+        "Boarding school",
+        "Spells",
+        "Classmates",
+        "Magic",
+        "School adventure",
+        "Cat"
+      ]
+    },
+    {
+      "id": "the-tale-of-peter-rabbit",
+      "category": "Books",
+      "answer": "The Tale of Peter Rabbit",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Beatrix Potter",
+        "Mr McGregor",
+        "Flopsy",
+        "Mopsy",
+        "Cottontail",
+        "Blue jacket",
+        "Garden",
+        "Radishes",
+        "Blackcurrant jam",
+        "Bunny"
+      ]
+    },
+    {
+      "id": "the-tale-of-jemima-puddle-duck",
+      "category": "Books",
+      "answer": "The Tale of Jemima Puddle-Duck",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Beatrix Potter",
+        "Farmyard",
+        "Fox",
+        "Feather hat",
+        "Eggs",
+        "Nest",
+        "Wood",
+        "Webbed feet",
+        "Kep",
+        "Potter"
+      ]
+    },
+    {
+      "id": "the-tale-of-squirrel-nutkin",
+      "category": "Books",
+      "answer": "The Tale of Squirrel Nutkin",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Beatrix Potter",
+        "Bushy tail",
+        "Owl",
+        "Old Brown",
+        "Hazelnuts",
+        "Island",
+        "Riddles",
+        "Tail",
+        "Autumn",
+        "Cheeky character"
+      ]
+    },
+    {
+      "id": "the-tale-of-mrs-tiggy-winkle",
+      "category": "Books",
+      "answer": "The Tale of Mrs Tiggy-Winkle",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Beatrix Potter",
+        "Hedgehog",
+        "Laundry",
+        "Pocket",
+        "Lucie",
+        "Hill",
+        "Iron",
+        "Clothes",
+        "Washerwoman",
+        "Garden"
+      ]
+    },
+    {
+      "id": "the-tale-of-tom-kitten",
+      "category": "Books",
+      "answer": "The Tale of Tom Kitten",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Beatrix Potter",
+        "Mittens",
+        "Moppet",
+        "Tabitha Twitchit",
+        "Clothes",
+        "Puddle-Ducks",
+        "Buttons",
+        "Garden",
+        "Mischievous trio",
+        "Party"
+      ]
+    },
+    {
+      "id": "winnie-the-pooh",
+      "category": "Books",
+      "answer": "Winnie-the-Pooh",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "A A Milne",
+        "Christopher Robin",
+        "Piglet",
+        "Eeyore",
+        "Tigger",
+        "Hundred Acre Wood",
+        "Honey",
+        "Bridge game with sticks",
+        "Rabbit",
+        "Owl"
+      ]
+    },
+    {
+      "id": "the-house-at-pooh-corner",
+      "category": "Books",
+      "answer": "The House at Pooh Corner",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "A A Milne",
+        "Tigger",
+        "Eeyore",
+        "Roo",
+        "Kanga",
+        "Bear of very little brain",
+        "Piglet",
+        "Hundred Acre Wood",
+        "Birthday",
+        "Stick-dropping bridge game"
+      ]
+    },
+    {
+      "id": "the-secret-garden",
+      "category": "Books",
+      "answer": "The Secret Garden",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Frances Hodgson Burnett",
+        "Mary Lennox",
+        "Colin Craven",
+        "Dickon",
+        "Hidden walled space",
+        "Key",
+        "Yorkshire",
+        "Robin",
+        "Healing",
+        "Manor"
+      ]
+    },
+    {
+      "id": "the-lion-the-witch-and-the-wardrobe",
+      "category": "Books",
+      "answer": "The Lion the Witch and the Wardrobe",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "C S Lewis",
+        "Narnia",
+        "Lucy",
+        "Edmund",
+        "Peter",
+        "Susan",
+        "Aslan",
+        "Evil queen of Narnia",
+        "Old fur coats",
+        "Turkish delight"
+      ]
+    },
+    {
+      "id": "harry-potter-and-the-philosopher-s-stone",
+      "category": "Books",
+      "answer": "Harry Potter and the Philosopher's Stone",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "J K Rowling",
+        "Hogwarts",
+        "The Boy Who Lived",
+        "Hermione",
+        "Ron",
+        "Hagrid",
+        "Sorting Hat",
+        "Quidditch",
+        "Voldemort",
+        "Platform nine and three-quarters"
+      ]
+    },
+    {
+      "id": "harry-potter-and-the-chamber-of-secrets",
+      "category": "Books",
+      "answer": "Harry Potter and the Chamber of Secrets",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "J K Rowling",
+        "Dobby",
+        "Ginny Weasley",
+        "Tom Riddle",
+        "Basilisk",
+        "Parseltongue",
+        "Flying car",
+        "Hogwarts",
+        "Diary",
+        "Hidden room beneath school"
+      ]
+    },
+    {
+      "id": "percy-jackson-and-the-lightning-thief",
+      "category": "Books",
+      "answer": "Percy Jackson and the Lightning Thief",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Rick Riordan",
+        "Greek mythology",
+        "Demigod",
+        "Camp Half-Blood",
+        "Annabeth",
+        "Grover",
+        "Poseidon",
+        "Zeus",
+        "Stolen master weapon",
+        "Quest"
+      ]
     },
     {
       "id": "the-hunger-games",
-      "category": "Book",
+      "category": "Books",
       "answer": "The Hunger Games",
       "aliases": [],
       "strict": false,
-      "words": ["District Twelve", "Reaping", "Arena", "Tribute", "Mockingjay pin",
-                "Bow and arrow", "Capitol", "Televised", "Survival", "Katniss"]
+      "words": [
+        "Suzanne Collins",
+        "Katniss Everdeen",
+        "Peeta",
+        "Panem",
+        "Districts",
+        "Mockingjay",
+        "Arena",
+        "Tributes",
+        "Archery",
+        "Survival"
+      ]
+    },
+    {
+      "id": "the-fault-in-our-stars",
+      "category": "Books",
+      "answer": "The Fault in Our Stars",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "John Green",
+        "Hazel Grace",
+        "Augustus Waters",
+        "Amsterdam",
+        "Cancer support group",
+        "Novel",
+        "Love story",
+        "Gus",
+        "Cigarette metaphor",
+        "Isaac"
+      ]
+    },
+    {
+      "id": "wonder",
+      "category": "Books",
+      "answer": "Wonder",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "R J Palacio",
+        "Auggie Pullman",
+        "Facial difference",
+        "Beecher Prep",
+        "Via",
+        "Jack Will",
+        "Summer",
+        "Choose kind",
+        "School",
+        "Friendship"
+      ]
+    },
+    {
+      "id": "the-boy-in-the-striped-pyjamas",
+      "category": "Books",
+      "answer": "The Boy in the Striped Pyjamas",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Irish novelist",
+        "Bruno",
+        "Shmuel",
+        "Fence",
+        "Two friends, opposite sides",
+        "Historical fiction",
+        "Berlin",
+        "Out-With",
+        "Friendship",
+        "Uniform"
+      ]
     },
     {
       "id": "diary-of-a-wimpy-kid",
-      "category": "Book",
+      "category": "Books",
       "answer": "Diary of a Wimpy Kid",
       "aliases": [],
       "strict": false,
-      "words": ["Middle school", "Journal", "Greg", "Cheese touch", "Best friend",
-                "Comic strip", "Embarrassment", "Family trouble", "Drawings", "Rowley"]
+      "words": [
+        "Jeff Kinney",
+        "Greg Heffley",
+        "Rowley",
+        "Middle school",
+        "Cheese touch",
+        "Manny",
+        "Rodrick",
+        "Cartoons",
+        "Journal entries",
+        "Family"
+      ]
+    },
+    {
+      "id": "dog-man",
+      "category": "Books",
+      "answer": "Dog Man",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Dav Pilkey",
+        "Half hero, half hound",
+        "Chief",
+        "Petey",
+        "Li'l Petey",
+        "Comic panels",
+        "Police",
+        "Superhero",
+        "Flippy",
+        "Funny"
+      ]
+    },
+    {
+      "id": "captain-underpants",
+      "category": "Books",
+      "answer": "Captain Underpants",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Dav Pilkey",
+        "George",
+        "Harold",
+        "Principal Krupp",
+        "Hypno-ring",
+        "Superhero in his pants",
+        "Comic book",
+        "Tra-La-Laaa",
+        "Flip-o-Rama",
+        "School"
+      ]
+    },
+    {
+      "id": "the-world-of-david-walliams",
+      "category": "Books",
+      "answer": "The World of David Walliams",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Bestselling British author",
+        "Children's fiction",
+        "Humour",
+        "Illustrations",
+        "School",
+        "Adventure",
+        "Grandparents",
+        "Unusual characters",
+        "Family",
+        "Comedy"
+      ]
+    },
+    {
+      "id": "gangsta-granny",
+      "category": "Books",
+      "answer": "Gangsta Granny",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "David Walliams",
+        "Ben",
+        "Grandma",
+        "Cabbage soup",
+        "Jewels",
+        "Queen",
+        "Heist",
+        "Boring visits",
+        "Secret life",
+        "Comedy"
+      ]
+    },
+    {
+      "id": "mr-stink",
+      "category": "Books",
+      "answer": "Mr Stink",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "David Walliams",
+        "Chloe",
+        "Homeless man",
+        "Duchess",
+        "Garden shed",
+        "Smelly",
+        "Dog",
+        "Friendship",
+        "Secret",
+        "Kindness"
+      ]
+    },
+    {
+      "id": "the-boy-in-the-dress",
+      "category": "Books",
+      "answer": "The Boy in the Dress",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "David Walliams",
+        "Dennis",
+        "Football",
+        "Fashion",
+        "Lisa",
+        "School",
+        "Fashion secret",
+        "Friendship",
+        "Family",
+        "Football team"
+      ]
+    },
+    {
+      "id": "the-midnight-gang",
+      "category": "Books",
+      "answer": "The Midnight Gang",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "David Walliams",
+        "Tom",
+        "Hospital",
+        "Children's ward",
+        "Porter",
+        "After lights out",
+        "Dreams",
+        "Doctor",
+        "Friendship",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "the-ice-monster",
+      "category": "Books",
+      "answer": "The Ice Monster",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "David Walliams",
+        "Elsie",
+        "Woolly mammoth",
+        "Victorian London",
+        "Museum",
+        "Arctic",
+        "Adventure",
+        "Professor",
+        "Friendship",
+        "Frozen for centuries"
+      ]
+    },
+    {
+      "id": "the-13-storey-treehouse",
+      "category": "Books",
+      "answer": "The 13-Storey Treehouse",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Andy Griffiths",
+        "Terry",
+        "Andy",
+        "Towering wooden home",
+        "13 floors",
+        "Swimming pool",
+        "Shark tank",
+        "Marshmallow machine",
+        "Banana launcher",
+        "Illustrations"
+      ]
+    },
+    {
+      "id": "the-26-storey-treehouse",
+      "category": "Books",
+      "answer": "The 26-Storey Treehouse",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Andy Griffiths",
+        "Terry",
+        "Andy",
+        "Sky-high wooden home",
+        "More floors",
+        "Skateboard ramp",
+        "Secret laboratory",
+        "Game room",
+        "Adventure",
+        "Illustrations"
+      ]
+    },
+    {
+      "id": "the-bad-guys",
+      "category": "Books",
+      "answer": "The Bad Guys",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Aaron Blabey",
+        "Mr Wolf",
+        "Mr Shark",
+        "Mr Snake",
+        "Mr Piranha",
+        "Heist",
+        "Good deeds",
+        "Comic",
+        "Rescue",
+        "Funny animals"
+      ]
+    },
+    {
+      "id": "the-book-with-no-pictures",
+      "category": "Books",
+      "answer": "The Book with No Pictures",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "B J Novak",
+        "Silly words",
+        "Read aloud",
+        "Grown-up voice",
+        "Boo Boo Butt",
+        "No illustrations",
+        "Funny sounds",
+        "Audience",
+        "Surprise",
+        "Wordplay"
+      ]
+    },
+    {
+      "id": "the-day-the-crayons-quit",
+      "category": "Books",
+      "answer": "The Day the Crayons Quit",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "American author",
+        "Oliver Jeffers",
+        "Duncan",
+        "Red crayon",
+        "Blue crayon",
+        "Letters",
+        "Colouring",
+        "Peach crayon",
+        "Tan crayon",
+        "Classroom"
+      ]
+    },
+    {
+      "id": "the-day-the-crayons-came-home",
+      "category": "Books",
+      "answer": "The Day the Crayons Came Home",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "American author",
+        "Oliver Jeffers",
+        "Duncan",
+        "Runaway colours",
+        "Postcards",
+        "Glow in the dark",
+        "Broken crayon",
+        "Letters",
+        "Colouring",
+        "Lost"
+      ]
+    },
+    {
+      "id": "the-pigeon-finds-a-hot-dog",
+      "category": "Books",
+      "answer": "The Pigeon Finds a Hot Dog!",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Mo Willems",
+        "City bird",
+        "Duckling",
+        "Sausage in a bun",
+        "Sharing",
+        "Persuasion",
+        "Funny dialogue",
+        "Picture book",
+        "Hungry",
+        "Surprise"
+      ]
+    },
+    {
+      "id": "don-t-let-the-pigeon-drive-the-bus",
+      "category": "Books",
+      "answer": "Don't Let the Pigeon Drive the Bus!",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Mo Willems",
+        "City bird",
+        "Behind the wheel",
+        "Please",
+        "Temptation",
+        "No",
+        "Audience interaction",
+        "Negotiation",
+        "Picture book",
+        "Funny"
+      ]
+    },
+    {
+      "id": "oi-frog",
+      "category": "Books",
+      "answer": "Oi Frog!",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kes Gray",
+        "Jim Field",
+        "Green amphibian",
+        "Cat",
+        "Dog",
+        "Rhyming",
+        "Animals sit",
+        "Log",
+        "Rules",
+        "Funny words"
+      ]
+    },
+    {
+      "id": "oi-dog",
+      "category": "Books",
+      "answer": "Oi Dog!",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kes Gray",
+        "Jim Field",
+        "Loyal pet",
+        "Frog",
+        "Cat",
+        "Rhyming",
+        "Animals",
+        "Sit on",
+        "Wordplay",
+        "Picture book"
+      ]
+    },
+    {
+      "id": "the-koala-who-could",
+      "category": "Books",
+      "answer": "The Koala Who Could",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Rachel Bright",
+        "Jim Field",
+        "Kevin",
+        "Shy marsupial",
+        "Comfort zone",
+        "Eucalyptus tree",
+        "Change",
+        "Friends",
+        "Adventure",
+        "Confidence"
+      ]
+    },
+    {
+      "id": "the-lion-inside",
+      "category": "Books",
+      "answer": "The Lion Inside",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Rachel Bright",
+        "Jim Field",
+        "Mouse",
+        "King of the jungle",
+        "Roar",
+        "Confidence",
+        "Bravery",
+        "Savannah",
+        "Friendship",
+        "Small creature"
+      ]
+    },
+    {
+      "id": "the-squirrels-who-squabbled",
+      "category": "Books",
+      "answer": "The Squirrels Who Squabbled",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Rachel Bright",
+        "Jim Field",
+        "Cyril",
+        "Bruce",
+        "Pine cone",
+        "Winter",
+        "Competition",
+        "Sharing",
+        "Forest",
+        "Friendship"
+      ]
+    },
+    {
+      "id": "the-gruffalo-s-child",
+      "category": "Books",
+      "answer": "The Gruffalo's Child",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Julia Donaldson",
+        "Mini monster",
+        "Mouse",
+        "Snow",
+        "Deep dark wood",
+        "Big bad mouse",
+        "Fox",
+        "Owl",
+        "Snake",
+        "Footprints"
+      ]
+    },
+    {
+      "id": "the-paper-dolls",
+      "category": "Books",
+      "answer": "The Paper Dolls",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Julia Donaldson",
+        "Rebecca Cobb",
+        "Ticky",
+        "Tacky",
+        "Linked cut-out figures",
+        "Scissors",
+        "Tiger",
+        "Dinosaur",
+        "Memory",
+        "Imagination"
+      ]
+    },
+    {
+      "id": "the-detective-dog",
+      "category": "Books",
+      "answer": "The Detective Dog",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Julia Donaldson",
+        "Nell",
+        "Four-legged friend",
+        "Library",
+        "Books",
+        "Missing books",
+        "Reading",
+        "Mystery",
+        "Children",
+        "Sniffing"
+      ]
+    },
+    {
+      "id": "the-proudest-blue",
+      "category": "Books",
+      "answer": "The Proudest Blue",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Ibtihaj Muhammad",
+        "Hatem Aly",
+        "Faizah",
+        "Asiya",
+        "First day of school",
+        "Hijab",
+        "Sisters",
+        "Pride",
+        "Kindness",
+        "Identity"
+      ]
+    },
+    {
+      "id": "the-piranhas-don-t-eat-bananas",
+      "category": "Books",
+      "answer": "The Piranhas Don't Eat Bananas",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Aaron Blabey",
+        "Brian",
+        "Piranha",
+        "Fruit",
+        "Yellow fruit",
+        "Protein snack",
+        "Friends",
+        "Funny",
+        "Underwater",
+        "Mealtime fuss"
+      ]
+    },
+    {
+      "id": "the-wonky-donkey",
+      "category": "Books",
+      "answer": "The Wonky Donkey",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Craig Smith",
+        "Farm animal",
+        "Hee haw",
+        "Three legs",
+        "One eye",
+        "Ears",
+        "Rhyming",
+        "Cumulative story",
+        "Funny",
+        "Song"
+      ]
+    },
+    {
+      "id": "the-little-prince",
+      "category": "Books",
+      "answer": "The Little Prince",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Antoine de Saint-Exupéry",
+        "Pilot",
+        "Asteroid",
+        "Rose",
+        "Fox",
+        "Baobabs",
+        "Planets",
+        "Friendship",
+        "Tame",
+        "Stars"
+      ]
+    },
+    {
+      "id": "alice-s-adventures-in-wonderland",
+      "category": "Books",
+      "answer": "Alice's Adventures in Wonderland",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Lewis Carroll",
+        "White Rabbit",
+        "Mad Hatter",
+        "Queen of Hearts",
+        "Cheshire Cat",
+        "Tea party",
+        "Rabbit hole",
+        "Caterpillar",
+        "Playing cards",
+        "Topsy-turvy world"
+      ]
+    },
+    {
+      "id": "the-wizard-of-oz",
+      "category": "Books",
+      "answer": "The Wizard of Oz",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "L Frank Baum",
+        "Dorothy",
+        "Toto",
+        "Yellow Brick Road",
+        "Scarecrow",
+        "Tin Woodman",
+        "Cowardly Lion",
+        "Emerald City",
+        "Wicked Witch",
+        "Kansas"
+      ]
+    },
+    {
+      "id": "the-hobbit",
+      "category": "Books",
+      "answer": "The Hobbit",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "J R R Tolkien",
+        "Bilbo Baggins",
+        "Gandalf",
+        "Thorin",
+        "Dwarves",
+        "Smaug",
+        "Middle-earth",
+        "Ring",
+        "Unexpected journey",
+        "Shire"
+      ]
+    },
+    {
+      "id": "how-to-train-your-dragon",
+      "category": "Books",
+      "answer": "How to Train Your Dragon",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Cressida Cowell",
+        "Hiccup",
+        "Toothless",
+        "Vikings",
+        "Fire-breathers",
+        "Berk",
+        "Astrid",
+        "Taming lessons",
+        "Flight",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "the-midnight-library",
+      "category": "Books",
+      "answer": "The Midnight Library",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Matt Haig",
+        "Nora Seed",
+        "Endless bookshelves",
+        "Infinite lives",
+        "Books",
+        "Choices",
+        "Regret",
+        "Possibility",
+        "Life paths",
+        "Fiction"
+      ]
+    },
+    {
+      "id": "the-girl-who-stole-an-elephant",
+      "category": "Books",
+      "answer": "The Girl Who Stole an Elephant",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Nizrana Farook",
+        "Chaya",
+        "Sri Lanka",
+        "Huge grey animal",
+        "Jungle",
+        "Adventure",
+        "Friendship",
+        "Palace",
+        "Escape",
+        "Courage"
+      ]
+    },
+    {
+      "id": "the-explorer",
+      "category": "Books",
+      "answer": "The Explorer",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Katherine Rundell",
+        "Fred",
+        "Amazon rainforest",
+        "Plane crash",
+        "Children",
+        "Jungle",
+        "Lost city",
+        "Exploration",
+        "Survival",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "the-last-bear",
+      "category": "Books",
+      "answer": "The Last Bear",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Hannah Gold",
+        "April",
+        "Polar animal",
+        "Arctic",
+        "Climate change",
+        "Island",
+        "Wildlife",
+        "Friendship",
+        "Conservation",
+        "Snow"
+      ]
+    },
+    {
+      "id": "the-boy-at-the-back-of-the-class",
+      "category": "Books",
+      "answer": "The Boy at the Back of the Class",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Onjali Q Rauf",
+        "Ahmet",
+        "Refugee",
+        "School",
+        "Friendship",
+        "School days",
+        "Syria",
+        "Kindness",
+        "Missing family",
+        "Children"
+      ]
+    },
+    {
+      "id": "the-christmasaurus",
+      "category": "Books",
+      "answer": "The Christmasaurus",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Tom Fletcher",
+        "William Trundle",
+        "Dinosaur",
+        "Christmas",
+        "Santa",
+        "Snow",
+        "Magic",
+        "Adventure",
+        "North Pole",
+        "Songs"
+      ]
+    },
+    {
+      "id": "the-creakers",
+      "category": "Books",
+      "answer": "The Creakers",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Tom Fletcher",
+        "Lucy",
+        "Under the bed",
+        "Monsters",
+        "Noisy monsters",
+        "Missing adults",
+        "Friendship",
+        "Adventure",
+        "Imagination",
+        "Night"
+      ]
+    },
+    {
+      "id": "the-nothing-to-see-here-hotel",
+      "category": "Books",
+      "answer": "The Nothing to See Here Hotel",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Steven Butler",
+        "Frankie",
+        "Strange guesthouse",
+        "Monsters",
+        "Goblin",
+        "Werewolf",
+        "Magic",
+        "Guests",
+        "Adventure",
+        "Funny"
+      ]
+    },
+    {
+      "id": "the-1000-year-old-boy",
+      "category": "Books",
+      "answer": "The 1000-year-old Boy",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Ross Welford",
+        "Alfie Monk",
+        "Immortality",
+        "Time",
+        "History",
+        "Adventure",
+        "Family",
+        "Secrets",
+        "Modern world",
+        "Age"
+      ]
+    },
+    {
+      "id": "the-kid-who-came-from-space",
+      "category": "Books",
+      "answer": "The Kid Who Came from Space",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Ross Welford",
+        "Twelve-year-old",
+        "Tam",
+        "Ethan",
+        "Alien",
+        "Disappearance",
+        "Among the stars",
+        "Mystery",
+        "Adventure",
+        "Family"
+      ]
+    },
+    {
+      "id": "the-wild-robot",
+      "category": "Books",
+      "answer": "The Wild Robot",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Peter Brown",
+        "Roz",
+        "Metal castaway",
+        "Island",
+        "Animals",
+        "Brightbill",
+        "Goose",
+        "Survival",
+        "Nature",
+        "Friendship"
+      ]
+    },
+    {
+      "id": "the-one-and-only-ivan",
+      "category": "Books",
+      "answer": "The One and Only Ivan",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Katherine Applegate",
+        "Captive gorilla",
+        "Gorilla",
+        "Shopping mall",
+        "Stella",
+        "Ruby",
+        "Art",
+        "Friendship",
+        "Freedom",
+        "Animals"
+      ]
+    },
+    {
+      "id": "the-tale-of-despereaux",
+      "category": "Books",
+      "answer": "The Tale of Despereaux",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kate DiCamillo",
+        "Mouse",
+        "Princess Pea",
+        "Roscuro",
+        "Dungeon",
+        "Soup",
+        "Bravery",
+        "Light",
+        "Adventure",
+        "Classic fable"
+      ]
+    },
+    {
+      "id": "the-miraculous-journey-of-edward-tulane",
+      "category": "Books",
+      "answer": "The Miraculous Journey of Edward Tulane",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kate DiCamillo",
+        "China rabbit",
+        "Abilene",
+        "Sailor",
+        "Lost toy",
+        "Long travels",
+        "Love",
+        "Loss",
+        "Hope",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "the-spiderwick-chronicles",
+      "category": "Books",
+      "answer": "The Spiderwick Chronicles",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Tony DiTerlizzi",
+        "Holly Black",
+        "Grace children",
+        "Vanished naturalist",
+        "Field guide",
+        "Fairies",
+        "Goblin",
+        "Secret world",
+        "House",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "the-secret-diary-of-a-wimpy-kid",
+      "category": "Books",
+      "answer": "The Secret Diary of a Wimpy Kid",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jeff Kinney",
+        "Greg Heffley",
+        "Rowley",
+        "Journal entries",
+        "Cartoons",
+        "School",
+        "Manny",
+        "Rodrick",
+        "Friendship",
+        "Comedy"
+      ]
+    },
+    {
+      "id": "the-adventures-of-captain-underpants",
+      "category": "Books",
+      "answer": "The Adventures of Captain Underpants",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Dav Pilkey",
+        "George",
+        "Harold",
+        "Principal Krupp",
+        "Hypno-ring",
+        "Superhero in his pants",
+        "School",
+        "Comic",
+        "Superhero",
+        "Pranks"
+      ]
+    },
+    {
+      "id": "the-witches-of-vardo",
+      "category": "Books",
+      "answer": "The Witches of Vardo",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Anya Bergman",
+        "Historical fiction",
+        "Accused women",
+        "Island",
+        "Community",
+        "Fear",
+        "Courage",
+        "Norway",
+        "Trial",
+        "History"
+      ]
+    },
+    {
+      "id": "the-girl-of-ink-and-stars",
+      "category": "Books",
+      "answer": "The Girl of Ink and Stars",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kiran Millwood Hargrave",
+        "Isabella",
+        "Cartographer",
+        "Island",
+        "Map",
+        "Friendship",
+        "Adventure",
+        "Myth",
+        "Journey",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "the-boy-who-grew-dragons",
+      "category": "Books",
+      "answer": "The Boy Who Grew Dragons",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Andy Shepherd",
+        "Tomas",
+        "Dragon fruit tree",
+        "Flicker",
+        "Fire-breathers",
+        "Garden",
+        "Magic",
+        "Grandad",
+        "Adventure",
+        "Growing"
+      ]
+    },
+    {
+      "id": "the-adventures-of-paddington",
+      "category": "Books",
+      "answer": "The Adventures of Paddington",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Michael Bond",
+        "Peru",
+        "Windsor Gardens",
+        "Marmalade sandwiches",
+        "Brown family",
+        "Mr Gruber",
+        "Red hat",
+        "Blue coat",
+        "London",
+        "Bear"
+      ]
+    },
+    {
+      "id": "the-little-mermaid",
+      "category": "Books",
+      "answer": "The Little Mermaid",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Hans Christian Andersen",
+        "Ariel",
+        "Under the sea",
+        "Sea witch",
+        "Voice",
+        "Prince",
+        "Sea maiden",
+        "Legs",
+        "Ocean",
+        "Fairy tale"
+      ]
+    },
+    {
+      "id": "the-princess-and-the-pea",
+      "category": "Books",
+      "answer": "The Princess and the Pea",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Hans Christian Andersen",
+        "Mattress",
+        "Tiny vegetable",
+        "Royal visitor",
+        "Queen",
+        "Castle",
+        "Sleep",
+        "Test",
+        "Fairy tale",
+        "Bed"
+      ]
+    },
+    {
+      "id": "the-three-little-pigs",
+      "category": "Books",
+      "answer": "The Three Little Pigs",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Big bad wolf",
+        "Straw house",
+        "Stick house",
+        "Brick house",
+        "Huff and puff",
+        "Chimney",
+        "Pig brothers",
+        "Fairy tale",
+        "Building",
+        "Wolf"
+      ]
+    },
+    {
+      "id": "goldilocks-and-the-three-bears",
+      "category": "Books",
+      "answer": "Goldilocks and the Three Bears",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Golden-haired girl",
+        "Papa Bear",
+        "Mama Bear",
+        "Baby Bear",
+        "Porridge",
+        "Too hot",
+        "Too cold",
+        "Just right",
+        "Chairs",
+        "Beds"
+      ]
+    },
+    {
+      "id": "the-gingerbread-man",
+      "category": "Books",
+      "answer": "The Gingerbread Man",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Run run",
+        "Elderly baker",
+        "Her husband",
+        "Fox",
+        "River",
+        "Biscuit",
+        "Chase",
+        "Fairy tale",
+        "Nursery story",
+        "Spiced treat"
+      ]
+    },
+    {
+      "id": "the-enormous-turnip",
+      "category": "Books",
+      "answer": "The Enormous Turnip",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Farmer",
+        "Grandmother",
+        "Granddaughter",
+        "Dog",
+        "Cat",
+        "Mouse",
+        "Pulling",
+        "Garden",
+        "Vegetable",
+        "Teamwork"
+      ]
+    },
+    {
+      "id": "the-little-red-hen",
+      "category": "Books",
+      "answer": "The Little Red Hen",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Wheat",
+        "Flour",
+        "Bread",
+        "Dog",
+        "Cat",
+        "Duck",
+        "Who will help",
+        "Harvest",
+        "Hard work",
+        "Farm"
+      ]
+    },
+    {
+      "id": "the-three-billy-goats-gruff",
+      "category": "Books",
+      "answer": "The Three Billy Goats Gruff",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Bridge",
+        "Troll",
+        "Hungry grazers",
+        "Grass",
+        "Under the bridge",
+        "Hooves",
+        "Mountain",
+        "Fairy tale",
+        "Trip trap",
+        "River"
+      ]
+    },
+    {
+      "id": "the-elves-and-the-shoemaker",
+      "category": "Books",
+      "answer": "The Elves and the Shoemaker",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Poor craftsman",
+        "Leather",
+        "Shoes",
+        "Midnight",
+        "Tiny helpers",
+        "Kindness",
+        "Clothes",
+        "Workshop",
+        "Fairy tale",
+        "Gifts"
+      ]
+    },
+    {
+      "id": "the-snow-queen",
+      "category": "Books",
+      "answer": "The Snow Queen",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Hans Christian Andersen",
+        "Kai",
+        "Gerda",
+        "Mirror",
+        "Ice",
+        "Sledge",
+        "Reindeer",
+        "Icy wasteland",
+        "Friendship",
+        "Winter"
+      ]
+    },
+    {
+      "id": "stig-of-the-dump",
+      "category": "Books",
+      "answer": "Stig of the Dump",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Clive King",
+        "Barney",
+        "Cave",
+        "Rubbish tip",
+        "Stone age boy",
+        "Grandfather",
+        "Adventure",
+        "Flint",
+        "Friendship",
+        "Prehistoric"
+      ]
+    },
+    {
+      "id": "the-iron-man",
+      "category": "Books",
+      "answer": "The Iron Man",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Ted Hughes",
+        "Giant metal figure",
+        "Scrap metal",
+        "Hogarth",
+        "Farmers",
+        "Space-Bat-Angel-Dragon",
+        "Cliff",
+        "Robot",
+        "Challenge",
+        "Science fiction"
+      ]
+    },
+    {
+      "id": "the-sheep-pig",
+      "category": "Books",
+      "answer": "The Sheep-Pig",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Dick King-Smith",
+        "Babe",
+        "Farm baby animal",
+        "Fly",
+        "Herding dog",
+        "Farmer Hogget",
+        "Flock duties",
+        "Farm",
+        "Animals",
+        "Kindness"
+      ]
+    },
+    {
+      "id": "the-hodgeheg",
+      "category": "Books",
+      "answer": "The Hodgeheg",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Dick King-Smith",
+        "Max",
+        "Hedgehog",
+        "Road",
+        "Traffic",
+        "Crossing",
+        "Family",
+        "Safety",
+        "Animals",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "the-butterfly-lion",
+      "category": "Books",
+      "answer": "The Butterfly Lion",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Michael Morpurgo",
+        "Bertie",
+        "Pale-coated big cat",
+        "Africa",
+        "Circus",
+        "France",
+        "Friendship",
+        "War",
+        "Adventure",
+        "Animal"
+      ]
+    },
+    {
+      "id": "war-horse",
+      "category": "Books",
+      "answer": "War Horse",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Michael Morpurgo",
+        "Joey",
+        "Albert",
+        "Battlefields of Europe",
+        "Cavalry",
+        "Farm",
+        "Conflict",
+        "Noble steed",
+        "Friendship",
+        "Journey"
+      ]
+    },
+    {
+      "id": "kensuke-s-kingdom",
+      "category": "Books",
+      "answer": "Kensuke's Kingdom",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Michael Morpurgo",
+        "Michael",
+        "Stella Artois",
+        "Dog",
+        "Pacific Ocean",
+        "Island",
+        "Survival",
+        "Japanese man",
+        "Friendship",
+        "Shipwreck"
+      ]
+    },
+    {
+      "id": "the-amazing-story-of-adolphus-tips",
+      "category": "Books",
+      "answer": "The Amazing Story of Adolphus Tips",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Michael Morpurgo",
+        "Lily Tregenza",
+        "Cat",
+        "Second World War",
+        "Evacuation",
+        "Devon",
+        "American soldiers",
+        "Village",
+        "Diary",
+        "Friendship"
+      ]
     },
     {
       "id": "private-peaceful",
-      "category": "Book",
+      "category": "Books",
       "answer": "Private Peaceful",
       "aliases": [],
       "strict": false,
-      "words": ["Devon countryside", "Brothers", "Trenches", "Desertion", "Firing squad",
-                "Farm boy", "Love triangle", "Soldier", "Execution", "World War One"]
+      "words": [
+        "Michael Morpurgo",
+        "Tommo",
+        "Charlie",
+        "First World War",
+        "Brothers",
+        "Soldiers",
+        "Trenches",
+        "Memory",
+        "Family",
+        "War"
+      ]
+    },
+    {
+      "id": "the-firework-maker-s-daughter",
+      "category": "Books",
+      "answer": "The Firework-Maker's Daughter",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Philip Pullman",
+        "Lila",
+        "Chulak",
+        "Hamlet",
+        "Explosive art",
+        "King",
+        "Dragon",
+        "Adventure",
+        "Craft",
+        "Journey"
+      ]
+    },
+    {
+      "id": "northern-lights",
+      "category": "Books",
+      "answer": "Northern Lights",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Philip Pullman",
+        "Lyra",
+        "Pantalaimon",
+        "Daemon",
+        "Alethiometer",
+        "Oxford",
+        "Dust",
+        "Armoured bears",
+        "Mrs Coulter",
+        "Parallel worlds"
+      ]
+    },
+    {
+      "id": "the-subtle-knife",
+      "category": "Books",
+      "answer": "The Subtle Knife",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Philip Pullman",
+        "Will Parry",
+        "Lyra",
+        "Window between worlds",
+        "Cittàgazze",
+        "Spectres",
+        "Worlds",
+        "Dust",
+        "Adventure",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "the-amber-spyglass",
+      "category": "Books",
+      "answer": "The Amber Spyglass",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Philip Pullman",
+        "Lyra",
+        "Will",
+        "Golden seeing-tool",
+        "Land of the dead",
+        "Dust",
+        "Authority",
+        "Daemon",
+        "Multiverse",
+        "Conclusion"
+      ]
+    },
+    {
+      "id": "coraline",
+      "category": "Books",
+      "answer": "Coraline",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Neil Gaiman",
+        "Other Mother",
+        "Button eyes",
+        "Black cat",
+        "Door",
+        "Parallel world",
+        "Bravery",
+        "Ghost children",
+        "Pink palace",
+        "Key"
+      ]
+    },
+    {
+      "id": "fortunately-the-milk",
+      "category": "Books",
+      "answer": "Fortunately, the Milk",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Neil Gaiman",
+        "Dad",
+        "Breakfast drink",
+        "Aliens",
+        "Time travel",
+        "Pirates",
+        "Dinosaurs",
+        "Professor Steg",
+        "Adventure",
+        "Breakfast"
+      ]
+    },
+    {
+      "id": "the-graveyard-book",
+      "category": "Books",
+      "answer": "The Graveyard Book",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Neil Gaiman",
+        "Nobody Owens",
+        "Ghosts",
+        "Silas",
+        "Cemetery home",
+        "Vampire",
+        "Growing up",
+        "Mystery",
+        "Fantasy",
+        "Family"
+      ]
+    },
+    {
+      "id": "the-amazing-maurice-and-his-educated-rodents",
+      "category": "Books",
+      "answer": "The Amazing Maurice and His Educated Rodents",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Terry Pratchett",
+        "Clever conman cat",
+        "Talking cat",
+        "Rats",
+        "Keith",
+        "Malicia",
+        "Pied Piper",
+        "Con",
+        "Fantasy",
+        "Town"
+      ]
+    },
+    {
+      "id": "the-wee-free-men",
+      "category": "Books",
+      "answer": "The Wee Free Men",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Terry Pratchett",
+        "Tiffany Aching",
+        "Nac Mac Feegle",
+        "Granny Aching",
+        "Chalk",
+        "Fairies",
+        "Witches",
+        "Adventure",
+        "Sheep",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "the-suitcase-kid",
+      "category": "Books",
+      "answer": "The Suitcase Kid",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jacqueline Wilson",
+        "Andy",
+        "Radishes",
+        "Parents separated",
+        "Two homes",
+        "Teddy",
+        "Family",
+        "School",
+        "Friendship",
+        "Moving"
+      ]
+    },
+    {
+      "id": "the-story-of-tracy-beaker",
+      "category": "Books",
+      "answer": "The Story of Tracy Beaker",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jacqueline Wilson",
+        "Care home girl",
+        "Care home",
+        "Justine",
+        "Cam",
+        "Diary",
+        "Foster care",
+        "Friendship",
+        "Dreams",
+        "School"
+      ]
+    },
+    {
+      "id": "double-act",
+      "category": "Books",
+      "answer": "Double Act",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jacqueline Wilson",
+        "Ruby",
+        "Garnet",
+        "Twins",
+        "Dad",
+        "New partner",
+        "Family",
+        "Moving",
+        "School",
+        "Sisters"
+      ]
+    },
+    {
+      "id": "the-lottie-project",
+      "category": "Books",
+      "answer": "The Lottie Project",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jacqueline Wilson",
+        "Charlie",
+        "Victorian school",
+        "Victorian alter-ego",
+        "School history task",
+        "Mum",
+        "School",
+        "Imagination",
+        "Diary",
+        "Friendship"
+      ]
+    },
+    {
+      "id": "the-bed-and-breakfast-star",
+      "category": "Books",
+      "answer": "The Bed and Breakfast Star",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jacqueline Wilson",
+        "Elsa",
+        "Comedy",
+        "Family",
+        "Homelessness",
+        "Hotel",
+        "School",
+        "Friendship",
+        "Performance",
+        "Dream"
+      ]
+    },
+    {
+      "id": "the-demon-headmaster",
+      "category": "Books",
+      "answer": "The Demon Headmaster",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Gillian Cross",
+        "Dinah",
+        "School",
+        "Headteacher",
+        "Hypnotic stare",
+        "Computer",
+        "Control",
+        "Mystery",
+        "Pupils",
+        "Science fiction"
+      ]
+    },
+    {
+      "id": "millions",
+      "category": "Books",
+      "answer": "Millions",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Frank Cottrell-Boyce",
+        "Damian",
+        "Anthony",
+        "Money",
+        "Train",
+        "Saints",
+        "Banknotes",
+        "Charity",
+        "Brotherhood",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "cosmic",
+      "category": "Books",
+      "answer": "Cosmic",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Frank Cottrell-Boyce",
+        "Liam",
+        "Space",
+        "Theme park",
+        "Dad",
+        "Tall child",
+        "Rocket",
+        "Adventure",
+        "Family",
+        "Competition"
+      ]
+    },
+    {
+      "id": "the-unforgotten-coat",
+      "category": "Books",
+      "answer": "The Unforgotten Coat",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Frank Cottrell-Boyce",
+        "Julie",
+        "Chingis",
+        "Nergui",
+        "Mongolia",
+        "School",
+        "Polaroid photos",
+        "Friendship",
+        "Refugees",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "the-london-eye-mystery",
+      "category": "Books",
+      "answer": "The London Eye Mystery",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Siobhan Dowd",
+        "Ted",
+        "Kat",
+        "Salim",
+        "Giant wheel landmark",
+        "Disappearance",
+        "Observation",
+        "Strange vanishing act",
+        "Cousins",
+        "Investigation"
+      ]
+    },
+    {
+      "id": "the-curious-incident-of-the-dog-in-the-night-time",
+      "category": "Books",
+      "answer": "The Curious Incident of the Dog in the Night-Time",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Mark Haddon",
+        "Christopher Boone",
+        "Wellington",
+        "Neighbour's pet",
+        "Neighbourhood",
+        "Mystery",
+        "Mathematics",
+        "Train journey",
+        "First person",
+        "Investigation"
+      ]
+    },
+    {
+      "id": "holes",
+      "category": "Books",
+      "answer": "Holes",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Louis Sachar",
+        "Stanley Yelnats",
+        "Camp Green Lake",
+        "Shovels",
+        "Yellow-spotted lizards",
+        "Zero",
+        "Curses",
+        "Onions",
+        "Warden",
+        "Desert"
+      ]
+    },
+    {
+      "id": "the-boy-who-swam-with-piranhas",
+      "category": "Books",
+      "answer": "The Boy Who Swam with Piranhas",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "David Almond",
+        "Stanley Potts",
+        "Fish",
+        "Uncle Ernie",
+        "Fairground",
+        "Adventure",
+        "Bravery",
+        "Flesh-eating fish",
+        "Circus",
+        "Family"
+      ]
+    },
+    {
+      "id": "skellig",
+      "category": "Books",
+      "answer": "Skellig",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "David Almond",
+        "Michael",
+        "Mina",
+        "Owl",
+        "Garage",
+        "Wings",
+        "Mystery",
+        "Friendship",
+        "Transformation",
+        "New baby"
+      ]
+    },
+    {
+      "id": "a-kind-of-spark",
+      "category": "Books",
+      "answer": "A Kind of Spark",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Elle McNicoll",
+        "Addie",
+        "Autism",
+        "School",
+        "Witch trials",
+        "Friendship",
+        "Sister",
+        "Inclusion",
+        "Scotland",
+        "Justice"
+      ]
+    },
+    {
+      "id": "the-girl-who-speaks-bear",
+      "category": "Books",
+      "answer": "The Girl Who Speaks Bear",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Sophie Anderson",
+        "Yanka",
+        "Growling companion",
+        "Forest",
+        "Folktales",
+        "Adventure",
+        "Identity",
+        "Family",
+        "Magic",
+        "Journey"
+      ]
+    },
+    {
+      "id": "the-house-with-chicken-legs",
+      "category": "Books",
+      "answer": "The House with Chicken Legs",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Sophie Anderson",
+        "Marinka",
+        "Baba Yaga",
+        "Walking home",
+        "Strange moving feet",
+        "Gate between worlds",
+        "Grandmother",
+        "Spirit guide",
+        "Folklore",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "the-train-to-impossible-places",
+      "category": "Books",
+      "answer": "The Train to Impossible Places",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "P G Bell",
+        "Suzy",
+        "Magical mail service",
+        "Steam engine",
+        "Trolls",
+        "Delivery",
+        "Magic",
+        "Adventure",
+        "Fantasy",
+        "Railway"
+      ]
+    },
+    {
+      "id": "the-land-of-stories",
+      "category": "Books",
+      "answer": "The Land of Stories",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Chris Colfer",
+        "Alex",
+        "Conner",
+        "Fairy tales",
+        "Magic book",
+        "Twins",
+        "Storybook world",
+        "Queen",
+        "Adventure",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "the-school-for-good-and-evil",
+      "category": "Books",
+      "answer": "The School for Good and Evil",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Soman Chainani",
+        "Sophie",
+        "Agatha",
+        "Academy of fables",
+        "Heroic side",
+        "Villainous side",
+        "Princes",
+        "Witches",
+        "Friendship",
+        "Magic"
+      ]
+    },
+    {
+      "id": "nevermoor-the-trials-of-morrigan-crow",
+      "category": "Books",
+      "answer": "Nevermoor: The Trials of Morrigan Crow",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Jessica Townsend",
+        "Doomed young girl",
+        "Jupiter North",
+        "Hidden magical city",
+        "Wundrous Society",
+        "Cursed child",
+        "Series of tests",
+        "Hotel Deucalion",
+        "Magic",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "amari-and-the-night-brothers",
+      "category": "Books",
+      "answer": "Amari and the Night Brothers",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "B B Alston",
+        "Thirteen-year-old recruit",
+        "Supernatural Bureau",
+        "Magic",
+        "Brother missing",
+        "Trials",
+        "Secret world",
+        "Agent",
+        "Fantasy",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "the-girl-who-drank-the-moon",
+      "category": "Books",
+      "answer": "The Girl Who Drank the Moon",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kelly Barnhill",
+        "Luna",
+        "Witch",
+        "Dragon",
+        "Swamp monster",
+        "Magic",
+        "Star Child",
+        "Forest",
+        "Family",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "the-wild-robot-escapes",
+      "category": "Books",
+      "answer": "The Wild Robot Escapes",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Peter Brown",
+        "Roz",
+        "Metal castaway",
+        "Brightbill",
+        "Farm",
+        "Escape",
+        "Animals",
+        "Nature",
+        "Technology",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "the-boy-who-harnessed-the-wind",
+      "category": "Books",
+      "answer": "The Boy Who Harnessed the Wind",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "William Kamkwamba",
+        "Malawi",
+        "Homemade power machine",
+        "Science",
+        "Invention",
+        "Electricity",
+        "Determination",
+        "True story",
+        "Education",
+        "Renewable energy"
+      ]
+    },
+    {
+      "id": "ada-twist-scientist",
+      "category": "Books",
+      "answer": "Ada Twist, Scientist",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Andrea Beaty",
+        "David Roberts",
+        "Curious young inventor",
+        "Questions",
+        "Experiments",
+        "Science",
+        "Curiosity",
+        "Family",
+        "Invention",
+        "Picture book"
+      ]
+    },
+    {
+      "id": "rosie-revere-engineer",
+      "category": "Books",
+      "answer": "Rosie Revere, Engineer",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Andrea Beaty",
+        "David Roberts",
+        "Young inventor",
+        "Inventions",
+        "Building contraptions",
+        "Failure",
+        "Great-great-aunt Rose",
+        "Confidence",
+        "Design",
+        "Problem solving"
+      ]
+    },
+    {
+      "id": "iggy-peck-architect",
+      "category": "Books",
+      "answer": "Iggy Peck, Architect",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Andrea Beaty",
+        "David Roberts",
+        "Young builder",
+        "Buildings",
+        "Building design",
+        "Teacher",
+        "Bridge",
+        "Creativity",
+        "Problem solving",
+        "Construction"
+      ]
+    },
+    {
+      "id": "the-day-i-fell-into-a-fairytale",
+      "category": "Books",
+      "answer": "The Day I Fell into a Fairytale",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Ben Miller",
+        "Lana",
+        "Harrison",
+        "Storybook world",
+        "Portal",
+        "Magic",
+        "Adventure",
+        "Siblings",
+        "Storybook",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "the-christmas-pig",
+      "category": "Books",
+      "answer": "The Christmas Pig",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "J K Rowling",
+        "Jack",
+        "Lily",
+        "Ordinary stand-in",
+        "Night before the big day",
+        "Lost toy",
+        "Land of the Lost",
+        "Hope",
+        "Adventure",
+        "Toy"
+      ]
+    },
+    {
+      "id": "the-ickabog",
+      "category": "Books",
+      "answer": "The Ickabog",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "J K Rowling",
+        "Cornucopia",
+        "Legendary beast",
+        "King Fred",
+        "Daisy",
+        "Bert",
+        "Monster",
+        "Kingdom",
+        "Courage",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "the-crossover",
+      "category": "Books",
+      "answer": "The Crossover",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Kwame Alexander",
+        "Josh Bell",
+        "Basketball",
+        "Twin brothers",
+        "Verse novel",
+        "Family",
+        "Dad",
+        "Sports",
+        "Growing up",
+        "Poetry"
+      ]
+    },
+    {
+      "id": "the-hate-u-give",
+      "category": "Books",
+      "answer": "The Hate U Give",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Angie Thomas",
+        "Starr Carter",
+        "Garden Heights",
+        "Basketball party",
+        "Police shooting",
+        "Two worlds",
+        "Voice",
+        "Justice",
+        "Friendship",
+        "Young adult"
+      ]
+    },
+    {
+      "id": "noughts-and-crosses",
+      "category": "Books",
+      "answer": "Noughts and Crosses",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Malorie Blackman",
+        "Sephy",
+        "Callum",
+        "Privileged group",
+        "Oppressed group",
+        "Dystopia",
+        "Love",
+        "Prejudice",
+        "School",
+        "Society"
+      ]
+    },
+    {
+      "id": "the-curious-case-of-the-missing-mammoth",
+      "category": "Books",
+      "answer": "The Curious Case of the Missing Mammoth",
+      "aliases": [],
+      "strict": false,
+      "words": [
+        "Ellie Hattie",
+        "Prehistoric giant",
+        "Museum",
+        "Vanished overnight",
+        "Mystery",
+        "Children",
+        "Adventure",
+        "Exhibition",
+        "Clues",
+        "Investigation"
+      ]
     }
   ]
 }

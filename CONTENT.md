@@ -26,25 +26,36 @@ editor at `/editor`, or directly in the pack's JSON file under
 | Arthur Christmas | | North Pole base, High-tech sleigh, Forgotten present, Reindeer sleigh, Youngest son, Grandsanta, Elves, Wrapping paper, Mission control, Bicycle |
 | Klaus | | Postman, Feuding town, Remote island, Toymaker, Letters to send, Chimney deliveries, Animated, Fishermen, Woodcutter, Lighthouse |
 
-## Books (`books`, 15 puzzles)
+## Books (`books`, 171 puzzles)
 
-| Answer | Aliases | Words (vaguest → most obvious) |
-|---|---|---|
-| Harry Potter and the Philosopher's Stone | Harry Potter and the Sorcerer's Stone, Philosopher's Stone | Cupboard, Letter, Owl, Platform, Castle, Troll, Mirror, Three-headed dog, Wizard, Scar |
-| Charlie and the Chocolate Factory | | Poverty, Golden ticket, Newspaper, Iron gates, River of sweets, Oompa Loompa, Television, Squirrels, Glass elevator, Wonka |
-| The Hobbit | Hobbit | Round door, Unexpected party, Dwarves, Map, Riddles, Ring, Spiders, Mountain, Dragon, Burglar |
-| The Gruffalo | Gruffalo | Deep wood, Mouse, Fox, Owl, Snake, Terrible teeth, Terrible claws, Logpile house, Purple prickles, Walk |
-| Matilda | | Neglected, Library card, Chokey, Headmistress, Newt, Telekinesis, Genius, Miss Honey, Trunchbull, Hammer throw |
-| The BFG | | Orphanage window, Cloak, Snozzcumber, Dream jar, Frobscottle, Buckingham Palace, Sophie, Man-eating, Trumpet, Whizzpopping |
-| Alice's Adventures in Wonderland | Alice in Wonderland | Pocket watch, Rabbit hole, Shrinking potion, Tea party, Playing cards, Grinning cat, Croquet, Mad Hatter, Queen of Hearts, White Rabbit |
-| Charlotte's Web | | Farm, Barn, Runt, Spider, Silk writing, Fair, Friendship, Some Pig, Templeton, Wilbur |
-| The Lion, the Witch and the Wardrobe | Lion, the Witch and the Wardrobe | Professor's house, Fur coats, Always winter, Turkish delight, Ice queen, Talking beavers, Four children, Stone table, Aslan, Narnia |
-| Goodnight Mister Tom | | Evacuee, Village, Air raid, Allotment, Piano, Grief, Friendship, London return, Sammy the dog, World War Two |
-| War Horse | | Farm, Auction, Devon, Trenches, No man's land, Barbed wire, Cavalry charge, Tank, Reunion, Joey |
-| Holes | | Camp Green Lake, Desert, Digging, Onions, Yellow-spotted lizard, Shovel, Curse, Treasure, Juvenile detention, Dried-up lakebed |
-| The Hunger Games | | District Twelve, Reaping, Arena, Tribute, Mockingjay pin, Bow and arrow, Capitol, Televised, Survival, Katniss |
-| Diary of a Wimpy Kid | | Middle school, Journal, Greg, Cheese touch, Best friend, Comic strip, Embarrassment, Family trouble, Drawings, Rowley |
-| Private Peaceful | | Devon countryside, Brothers, Trenches, Desertion, Firing squad, Farm boy, Love triangle, Soldier, Execution, World War One |
+Expanded by the user from the original 15 (picture books through to YA and
+adult-crossover classics). All 171 pass `lib/validatePack.js` after a
+content review fixed 109 puzzles where a clue word accidentally reused part
+of the title (e.g. "Afternoon tea" for *The Tiger Who Came to Tea*) with
+genuine, book-specific replacement clues. See `public/packs/books.json` for
+every puzzle's full answer, aliases and clue list.
+
+## Films (`films`, 261 puzzles)
+
+New pack covering mainstream blockbusters and franchises, distinct from the
+separate, unchanged `xmas-films` pack above. All 261 pass
+`lib/validatePack.js` after a content review fixed 135 puzzles, mostly
+franchise/character names (e.g. "Thor", "Avengers") reused as clues across
+sibling entries in the same franchise — replaced with clues specific to
+that film so siblings stay distinguishable. See `public/packs/films.json`
+for every puzzle's full answer, aliases and clue list.
+
+## Superheroes (`superheroes`, 275 puzzles)
+
+New pack. All 275 puzzles originally included their own literal answer as
+one of their clue words (e.g. the Spider-Man puzzle listed "Spider-Man" as
+a clue) — a systemic authoring slip rather than a one-off. Fixed by
+removing the giveaway word from every puzzle and writing genuine
+replacement clues (character names, origin details, nemeses, visual
+traits) for the 45 puzzles that dropped below the 8-word minimum as a
+result. All 275 now pass `lib/validatePack.js`. See
+`public/packs/superheroes.json` for every puzzle's full answer, aliases and
+clue list.
 
 ## Computing (496 puzzles across 7 packs)
 

@@ -2,6 +2,8 @@
   "packs": [
     { "id": "xmas-films", "title": "Christmas Films", "file": "xmas-films.json" },
     { "id": "books", "title": "Books", "file": "books.json" },
+    { "id": "films", "title": "Films", "file": "films.json" },
+    { "id": "superheroes", "title": "Superheroes", "file": "superheroes.json" },
     { "id": "computing-programming", "title": "Computing: Programming & Algorithms", "file": "computing-programming.json" },
     { "id": "computing-data", "title": "Computing: Web, Databases & Data", "file": "computing-data.json" },
     { "id": "computing-networking", "title": "Computing: Networking", "file": "computing-networking.json" },

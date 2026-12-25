@@ -359,6 +359,44 @@ each of the five block colours' paired ink colour specifically to clear
 in the browser against the actual rendered `.pack-card` elements
 (5.36/8.31/5.14 for rust/mustard/sage, all with a comfortable margin).
 
+## Post-v1: three new student-authored packs reviewed and added (Films, Superheroes, expanded Books)
+
+The user hand-authored two brand-new packs (`films.json`, 261 puzzles;
+`superheroes.json`, 275 puzzles) and expanded `books.json` from 15 to 171
+puzzles, then asked for the same review-and-fix treatment given to the
+Computing pack rewrite, with the explicit bar "put them in index.json when
+they pass" `lib/validatePack.js`.
+
+- **`superheroes.json`**: every single one of the 275 puzzles included its
+  own literal answer as a clue word (e.g. the Spider-Man puzzle listed
+  "Spider-Man" as a clue) — a systemic authoring slip, not a one-off. An
+  earlier mechanical pass stripped just the offending word(s) per puzzle,
+  which fixed validation for most of them but left 45 puzzles under the
+  8-word minimum. Rewrote those 45 with genuine replacement clues (character
+  names, origin details, nemeses, visual traits) rather than padding with
+  filler.
+- **`books.json`** (109 of 171 flagged) and **`films.json`** (135 of 261
+  flagged): scattered individual slips, mostly a clue word accidentally
+  reusing part of the title (e.g. "Afternoon tea" for *The Tiger Who Came to
+  Tea*) or, in films, franchise/character names reused across sibling
+  entries (e.g. "Thor" as a clue in multiple Thor films). Replaced only the
+  flagged words with specific, non-giveaway alternatives for that exact
+  title, keeping franchise entries distinguished from their siblings.
+
+All three now pass `lib/validatePack.js` with zero errors and are listed in
+`public/packs/index.json`. `CONTENT.md` updated to match.
+
+### Bug found during this pass: a review agent that delegated instead of doing the work
+
+The first attempt at the `films.json` review returned a plausible-sounding
+summary ("I've kicked off a background agent to...") without actually
+touching the file — it had spawned another background task instead of
+editing the content itself, so nothing changed on disk. Caught by
+re-running `validatePack` independently after the "completed" report rather
+than trusting the summary at face value (still 135 flagged, unchanged).
+Relaunched with an explicit instruction to perform the edits itself rather
+than delegate further, which then worked and was independently re-verified.
+
 ## Version 1 scope — complete
 
 All of design.md section 1's "in version 1" list is built: solo play, JSON
