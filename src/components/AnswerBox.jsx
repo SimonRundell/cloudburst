@@ -18,11 +18,25 @@ export default function AnswerBox({ category, answerTimeMs, wasWrong, onSubmit, 
   const [value, setValue] = useState('');
   const inputRef = useRef(null);
   const timeoutRef = useRef(null);
+  const barRef = useRef(null);
 
   useEffect(() => {
     inputRef.current?.focus();
     timeoutRef.current = setTimeout(onTimeout, answerTimeMs);
-    return () => clearTimeout(timeoutRef.current);
+
+    const start = performance.now();
+    let frameId;
+    const tick = () => {
+      const remaining = Math.max(0, 1 - (performance.now() - start) / answerTimeMs);
+      if (barRef.current) barRef.current.style.width = `${remaining * 100}%`;
+      if (remaining > 0) frameId = requestAnimationFrame(tick);
+    };
+    frameId = requestAnimationFrame(tick);
+
+    return () => {
+      clearTimeout(timeoutRef.current);
+      cancelAnimationFrame(frameId);
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -53,8 +67,10 @@ export default function AnswerBox({ category, answerTimeMs, wasWrong, onSubmit, 
         onChange={(event) => setValue(event.target.value)}
         onKeyDown={handleKeyDown}
         autoComplete="off"
-        style={{ animationDuration: `${answerTimeMs}ms` }}
       />
+      <div className="answer-box__timer" aria-hidden="true">
+        <div className="answer-box__timer-bar" ref={barRef} />
+      </div>
       <p className="answer-box__hint" aria-live="polite">
         {wasWrong ? 'Not quite — keep watching the cloud.' : 'Press Enter to submit.'}
       </p>

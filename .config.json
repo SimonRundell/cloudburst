@@ -1,6 +1,6 @@
 {
   "revealIntervalMs": 2500,
-  "answerTimeMs": 12000,
+  "answerTimeMs": 15000,
   "graceMs": 10000,
   "maxPoints": 1000,
   "minPoints": 100,

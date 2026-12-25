@@ -1,5 +1,25 @@
 # Progress
 
+## Post-v1: answer timer had no visible indicator
+
+User reported timing out twice while typing a correct answer right after
+buzzing in. The answer window (`answerTimeMs`, 12s) was real and correctly
+independent of the reveal/grace clock, but `AnswerBox` had a leftover
+`style={{ animationDuration: ... }}` on the input with no matching CSS
+`animation` — so the countdown was completely invisible. Fixed by:
+
+- Adding a visible shrinking bar under the input, driven by
+  `requestAnimationFrame` directly mutating the bar's width via a ref
+  (not a CSS `animation`), so it's unaffected by the global
+  `prefers-reduced-motion` rule that forces all animation durations near
+  zero — that rule is meant for decorative motion, but here the shrinking
+  bar *is* the information, so forcing it to instantly show "no time left"
+  for reduced-motion users would have been actively misleading.
+- Bumped `answerTimeMs` from 12000 to 15000 in `.config.json` — several of
+  the real pack titles (e.g. "National Lampoon's Christmas Vacation") are
+  long enough that 12 seconds was genuinely tight for anyone who isn't a
+  fast typist.
+
 ## Phase 1: Project set-up, lib/ functions, services — done
 
 - Scaffolded with `npm create vite@latest` (React, JavaScript template).

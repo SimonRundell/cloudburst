@@ -354,6 +354,19 @@ textarea {
   color: var(--colour-text);
 }
 
+.answer-box__timer {
+  height: 8px;
+  border: 2px solid var(--colour-border);
+  background: var(--colour-surface);
+  overflow: hidden;
+}
+
+.answer-box__timer-bar {
+  height: 100%;
+  width: 100%;
+  background: var(--colour-accent);
+}
+
 .answer-box__hint {
   margin: 0;
   font-size: var(--text-sm);
