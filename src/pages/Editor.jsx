@@ -205,7 +205,14 @@ export default function Editor() {
 
           <div className="editor-page__import">
             <label htmlFor="import-file">Or import a pack file</label>
-            <input id="import-file" ref={fileInputRef} type="file" accept=".json" onChange={handleImportFile} />
+            <input
+              id="import-file"
+              ref={fileInputRef}
+              type="file"
+              accept=".json"
+              onChange={handleImportFile}
+              className="file-input"
+            />
           </div>
         </div>
       </div>

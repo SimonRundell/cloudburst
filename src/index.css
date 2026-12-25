@@ -725,6 +725,42 @@ kbd {
   gap: var(--space-2);
 }
 
+.file-input {
+  align-self: flex-start;
+}
+
+.file-input::file-selector-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  min-width: 44px;
+  margin-right: var(--space-3);
+  padding: var(--space-2) var(--space-6);
+  border: var(--border-width) solid var(--colour-text);
+  border-radius: var(--radius-md);
+  background: var(--colour-primary);
+  color: var(--colour-primary-ink);
+  font-weight: bold;
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--duration-fast) var(--ease), box-shadow var(--duration-fast) var(--ease);
+}
+
+.file-input::file-selector-button:hover {
+  background: var(--colour-primary-hover);
+  transform: translate(-1px, -1px);
+  box-shadow: var(--shadow-md);
+}
+
+.file-input::file-selector-button:active {
+  transform: translate(1px, 1px);
+  box-shadow: none;
+}
+
 .editor-page__header {
   display: flex;
   flex-wrap: wrap;
