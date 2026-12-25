@@ -8,11 +8,13 @@ import Game from './pages/Game.jsx';
 import Results from './pages/Results.jsx';
 import Editor from './pages/Editor.jsx';
 import CMFloatAd from './cmFloatAd.jsx';
+import NavBar from './components/NavBar.jsx';
 
 export default function App() {
   return (
     <BrowserRouter>
       <div className="app-shell">
+        <NavBar />
         <main className="app-shell__main">
           <Routes>
             <Route path="/" element={<Home />} />

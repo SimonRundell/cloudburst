@@ -145,6 +145,63 @@ textarea {
   padding: var(--space-4);
 }
 
+/* Nav bar */
+
+.nav-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  background: var(--colour-surface);
+  border-bottom: var(--border-width) solid var(--colour-border);
+}
+
+.nav-bar__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-weight: bold;
+  font-size: var(--text-lg);
+  color: var(--colour-text);
+  text-decoration: none;
+}
+
+.nav-bar__brand:hover {
+  color: var(--colour-primary-hover);
+}
+
+.nav-bar__logo {
+  width: 28px;
+  height: 28px;
+}
+
+.nav-bar__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.nav-bar__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--space-2);
+  color: var(--colour-text);
+  font-weight: bold;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}
+
+.nav-bar__link:hover {
+  color: var(--colour-primary-hover);
+}
+
+.nav-bar__link--active {
+  border-bottom-color: var(--colour-accent);
+}
+
 .container--prose {
   max-width: 70ch;
   margin: 0 auto;
@@ -363,8 +420,19 @@ textarea {
 
 .answer-box__timer-bar {
   height: 100%;
-  width: 100%;
   background: var(--colour-accent);
+  animation-name: answer-box-shrink;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes answer-box-shrink {
+  from {
+    width: 100%;
+  }
+  to {
+    width: 0%;
+  }
 }
 
 .answer-box__hint {
@@ -395,7 +463,7 @@ textarea {
 .home-page__logo{
   width: 128px;
   height:  128px;
-object-fit: cover;
+  object-fit: cover;
 }
 
 kbd {
