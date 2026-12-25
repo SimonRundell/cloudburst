@@ -40,6 +40,7 @@ export default function Home() {
   return (
     <div className="home-page">
       <div className="home-page__header">
+        <img src="/favicon.png" alt="Cloudburst logo" className="home-page__logo" />
         <h1 className="home-page__title">Cloudburst</h1>
         <button type="button" className="btn btn--secondary" onClick={toggleMuted}>
           {muted ? 'Unmute sound' : 'Mute sound'}

@@ -392,6 +392,12 @@ textarea {
   margin: 0;
 }
 
+.home-page__logo{
+  width: 128px;
+  height:  128px;
+object-fit: cover;
+}
+
 kbd {
   background: var(--colour-surface);
   border: 2px solid var(--colour-border);
