@@ -46,22 +46,67 @@ editor at `/editor`, or directly in the pack's JSON file under
 | Diary of a Wimpy Kid | | Middle school, Journal, Greg, Cheese touch, Best friend, Comic strip, Embarrassment, Family trouble, Drawings, Rowley |
 | Private Peaceful | | Devon countryside, Brothers, Trenches, Desertion, Firing squad, Farm boy, Love triangle, Soldier, Execution, World War One |
 
-## Computing Starter (`computing-starter`, 8 puzzles)
+## Computing (496 puzzles across 7 packs)
 
-Proves the engine runs a revision pack with no code changes. `HTTPS`, `SQL
-Injection` and `Phishing` are marked `strict` (no spelling slips), since a
-one-letter slip changes the meaning (e.g. HTTP vs HTTPS).
+Replaces the original 8-puzzle "Computing Starter" pack. Split into seven
+subject-area packs so a specific lesson can draw on just the relevant pack,
+rather than one big grab-bag. Each is listed below by pack and category;
+see the pack's own JSON file under `public/packs/` for every puzzle's full
+clue list, or open it in the editor at `/editor`.
 
-| Answer | Strict | Words (vaguest → most obvious) |
-|---|---|---|
-| Router | | Network, Hardware box, Blinking lights, Signal, Packets, Wi-Fi, IP address, Gateway, Forwards traffic, Home broadband |
-| SQL Injection | Yes | Login form, User input, Database, Query, Attacker, Apostrophe, Statement, Unvalidated, Bypass, Drop table |
-| Recursion | | Function, Calls itself, Base case, Call stack, Repeats, Smaller problem, Loop alternative, Factorial, Depth, Return value |
-| HTTPS | Yes | Protocol, Browser, Padlock icon, Certificate, Secure, Encrypted, Port 443, Handshake, Trust, Web address |
-| Firewall | | Network security, Barrier, Rules list, Packet filter, Blocks traffic, Hardware or software, Perimeter, Inbound, Outbound, Trusted zone |
-| Binary | | Digital, Base two, Switches, On or off, Bits, Byte, Zeros, Ones, Computer language, Data storage |
-| Algorithm | | Steps, Instructions, Flowchart, Pseudocode, Input, Output, Logic, Problem solving, Sequence, Recipe |
-| Phishing | Yes | Email scam, Fake link, Password theft, Spoofed sender, Urgency, Suspicious attachment, Social engineering, Fraud, Click bait, Impersonation |
+Pitched at BTec Level 2/3, T-Level and GCSE Computer Science. A handful of
+terms from the original student-supplied list were judged too advanced or
+niche for these levels and removed rather than kept in (e.g. `ETL`/`ELT`,
+`ACID`, `WET code` — degree-level data engineering and software engineering
+jargon not generally taught at this level).
 
-All three packs pass `lib/validatePack.js` (8–15 unique, non-blank words;
-no word gives away a significant word from the answer).
+### Computing: Programming & Algorithms (`computing-programming`, 99 puzzles)
+
+Programming fundamentals · Control structures · Algorithms · Functions and
+modularity · Collections and data structures · Object-oriented programming
+· Programming languages and tools · Programming principles · Errors and
+data integrity · Number systems and logic.
+
+### Computing: Web, Databases & Data (`computing-data`, 89 puzzles)
+
+Web development · Databases · Data analysis · Data visualisation and
+statistics · Data acquisition and preparation · Data quality and
+governance · Data modelling and databases advanced · Spreadsheet and
+business intelligence · Research and communication · Graphics, media and
+content.
+
+### Computing: Networking (`computing-networking`, 49 puzzles)
+
+Networking concepts · Network hardware · Network addressing and protocols
+· Network security and services · Network cabling.
+
+### Computing: Hardware & Systems (`computing-hardware`, 100 puzzles)
+
+Hardware components · Storage and peripherals · Operating systems · Cloud
+and virtualisation · Digital systems and architecture · Data representation
+· Media and compression · Computer systems performance · Installation and
+maintenance · Digital support and service management.
+
+### Computing: Cyber Security (`computing-cybersecurity`, 60 puzzles)
+
+Cyber security threats · Social engineering and attacks · Security
+controls · Security governance and law · Cyber security operations ·
+Threat intelligence and resilience.
+
+### Computing: Project, Design & Testing (`computing-project`, 59 puzzles)
+
+Software development lifecycle · Requirements and project management ·
+Design and user experience · Testing and quality assurance · Testing
+techniques and debugging · DevOps and code quality.
+
+### Computing: Digital Society & Emerging Tech (`computing-society`, 40 puzzles)
+
+Ethics, law and professional practice · Digital business and service
+delivery · Emerging technology and IoT · Digital inclusion and
+accessibility.
+
+All packs pass `lib/validatePack.js` (8–15 unique, non-blank words; no word
+gives away a significant word from the answer). Several computing answers
+are marked `strict` where a one-letter slip changes the meaning (e.g.
+`HTTPS` vs `HTTP`, `SQL Injection`, `Phishing`, `DHCP`, `DNS`, `TCP`, `UDP`,
+`ARP`, `ICMP`, `NAT`, `SSH`, `FTP`, `SFTP`, `TLS`).

@@ -1,0 +1,799 @@
+{
+  "schemaVersion": 1,
+  "id": "computing-programming",
+  "title": "Computing: Programming & Algorithms",
+  "puzzles": [
+    {
+      "id": "variable",
+      "category": "Programming fundamentals",
+      "answer": "Variable",
+      "aliases": [],
+      "strict": false,
+      "words": ["Can change value", "Has a name", "Stores data", "Declared in code", "int x = 5;", "Used to hold input", "Updated while the program runs", "Different data types", "Not fixed in memory"]
+    },
+    {
+      "id": "constant",
+      "category": "Programming fundamentals",
+      "answer": "Constant",
+      "aliases": [],
+      "strict": false,
+      "words": ["Does not change", "Set once", "Fixed value", "Often written in capitals", "PI = 3.14", "Protects important numbers", "Cannot be reassigned", "Declared with const", "Stays the same throughout"]
+    },
+    {
+      "id": "data-type",
+      "category": "Programming fundamentals",
+      "answer": "Data type",
+      "aliases": [],
+      "strict": false,
+      "words": ["Classifies values", "Determines storage size", "Decides allowed operations", "Integer, string, boolean...", "Checked by the compiler", "Affects memory used", "Chosen when declaring", "Can be converted", "Category of a value"]
+    },
+    {
+      "id": "integer",
+      "category": "Programming fundamentals",
+      "answer": "Integer",
+      "aliases": [],
+      "strict": false,
+      "words": ["Whole number", "No decimal point", "Positive or negative", "Used for counting", "7, -3, 1000", "Int keyword", "Cannot store 3.5", "Common loop counter", "Basic numeric type"]
+    },
+    {
+      "id": "float",
+      "category": "Programming fundamentals",
+      "answer": "Float",
+      "aliases": [],
+      "strict": false,
+      "words": ["Has a decimal point", "Approximate value", "Used for measurements", "3.14, 0.5, -2.75", "More memory than a whole number", "Can lose precision", "Needed for division results", "Numeric but not whole", "Opposite of a whole number type"]
+    },
+    {
+      "id": "string",
+      "category": "Programming fundamentals",
+      "answer": "String",
+      "aliases": [],
+      "strict": false,
+      "words": ["Sequence of characters", "Held in quotes", "\"Hello world\"", "Used for names and text", "Can be joined together", "Has a length", "Not used for maths directly", "Made of individual letters", "Common input and output type"]
+    },
+    {
+      "id": "boolean",
+      "category": "Programming fundamentals",
+      "answer": "Boolean",
+      "aliases": [],
+      "strict": false,
+      "words": ["Only two values", "True or false", "Used in conditions", "Result of a comparison", "x > 5", "Named after a mathematician", "Controls program flow", "One bit of logic", "if (flag) ..."]
+    },
+    {
+      "id": "character",
+      "category": "Programming fundamentals",
+      "answer": "Character",
+      "aliases": [],
+      "strict": false,
+      "words": ["Single symbol", "Letter, digit or punctuation", "'A', 'z', '7'", "Stored with a code number", "Building block of text", "Takes one memory unit", "Compared using its code value", "Not the same as a full word", "Smallest unit of text"]
+    },
+    {
+      "id": "array",
+      "category": "Programming fundamentals",
+      "answer": "Array",
+      "aliases": [],
+      "strict": false,
+      "words": ["Group of values", "Same data type", "Accessed by position", "Fixed size", "numbers[0]", "Index starts at zero", "Declared with square brackets", "Good for ordered data", "One name, many items"]
+    },
+    {
+      "id": "list",
+      "category": "Programming fundamentals",
+      "answer": "List",
+      "aliases": [],
+      "strict": false,
+      "words": ["Collection of items", "Can grow or shrink", "Ordered", "Items added and removed", "my_items.append(5)", "More flexible than a fixed-size group", "Common in Python", "Holds mixed or same types", "Changes while the program runs"]
+    },
+    {
+      "id": "sequence",
+      "category": "Control structures",
+      "answer": "Sequence",
+      "aliases": [],
+      "strict": false,
+      "words": ["Order matters", "Top to bottom", "One instruction then the next", "Simplest control structure", "No branching", "No repeating", "Default program flow", "Executed line by line", "First concept you learn"]
+    },
+    {
+      "id": "selection",
+      "category": "Control structures",
+      "answer": "Selection",
+      "aliases": [],
+      "strict": false,
+      "words": ["Choosing a path", "Based on a condition", "Program branches", "Uses a decision block", "Only one path runs", "True or false outcome", "Controls which code runs", "Second control structure", "Decides between options"]
+    },
+    {
+      "id": "iteration",
+      "category": "Control structures",
+      "answer": "Iteration",
+      "aliases": [],
+      "strict": false,
+      "words": ["Doing it again", "Repeats code", "Controlled by a condition", "Saves writing duplicate lines", "Runs until finished", "Can run forever by mistake", "Counter or condition controlled", "Third control structure", "The repeating idea behind loops"]
+    },
+    {
+      "id": "for-loop",
+      "category": "Control structures",
+      "answer": "For loop",
+      "aliases": [],
+      "strict": false,
+      "words": ["Known number of repeats", "Counter controlled", "Runs a set number of times", "i = 0 to 9", "Common with arrays", "Starts, checks, updates", "Counts up or down", "Often uses i as the counter", "Finishes after a set repeats"]
+    },
+    {
+      "id": "while-loop",
+      "category": "Control structures",
+      "answer": "While loop",
+      "aliases": [],
+      "strict": false,
+      "words": ["Condition controlled", "Checked before running", "Repeats as long as true", "Might run zero times", "x < 10", "Stops when the test fails", "Pre-tested repetition", "No fixed repeat count", "Risk of running forever"]
+    },
+    {
+      "id": "do-while-loop",
+      "category": "Control structures",
+      "answer": "Do while loop",
+      "aliases": [],
+      "strict": false,
+      "words": ["Runs the body first", "Checked after running", "Guaranteed at least once", "Post-tested repetition", "Menu keeps showing until quit", "Condition tested at the end", "Good for checking user input", "Repeats until told to stop", "Opposite order to a pre-tested version"]
+    },
+    {
+      "id": "if-statement",
+      "category": "Control structures",
+      "answer": "If statement",
+      "aliases": [],
+      "strict": false,
+      "words": ["Decision point", "Runs code only sometimes", "Checks a condition", "True branch only", "age >= 18", "No alternative path needed", "Simplest form of selection", "Skipped when the condition fails", "A single conditional block"]
+    },
+    {
+      "id": "else-statement",
+      "category": "Control structures",
+      "answer": "Else statement",
+      "aliases": [],
+      "strict": false,
+      "words": ["The other path", "Runs when a condition fails", "Paired with a main check", "Catches the remaining case", "Provides an alternative action", "Only one branch runs", "Completes a two-way choice", "Optional extra block", "Comes after the main check"]
+    },
+    {
+      "id": "nested-loop",
+      "category": "Control structures",
+      "answer": "Nested loop",
+      "aliases": [],
+      "strict": false,
+      "words": ["One inside another", "Multiplies the total repeats", "Common in grids and tables", "Outer and inner counters", "Slower as size grows", "Rows and columns pattern", "The inner one finishes first each time", "Used for two-dimensional data", "Repetition within repetition"]
+    },
+    {
+      "id": "switch-statement",
+      "category": "Control structures",
+      "answer": "Switch statement",
+      "aliases": [],
+      "strict": false,
+      "words": ["Many possible branches", "Matches a single value", "Replaces many chained checks", "Each option has its own case", "Good for menus", "Compares one variable to options", "Cleaner than repeated comparisons", "A default option catches the rest", "One value, several outcomes"]
+    },
+    {
+      "id": "algorithm",
+      "category": "Algorithms",
+      "answer": "Algorithm",
+      "aliases": [],
+      "strict": false,
+      "words": ["Step by step plan", "Solves a problem", "Must finish eventually", "Not tied to one language", "Can be written as a diagram", "Checked for correctness", "Judged by efficiency", "Followed in exact order", "The 'recipe' behind a program"]
+    },
+    {
+      "id": "pseudocode",
+      "category": "Algorithms",
+      "answer": "Pseudocode",
+      "aliases": [],
+      "strict": false,
+      "words": ["Plain language steps", "Not tied to any language", "Easier to read than real syntax", "No strict syntax rules", "Helps planning before coding", "Looks like simplified instructions", "Readable by non-programmers", "Bridges ideas and implementation", "Written before the real thing"]
+    },
+    {
+      "id": "flowchart",
+      "category": "Algorithms",
+      "answer": "Flowchart",
+      "aliases": [],
+      "strict": false,
+      "words": ["Visual representation", "Boxes and arrows", "Diamond means decision", "Oval marks start and end", "Shows the logic of a solution", "Easy to follow by eye", "Alternative to plain-language steps", "Rectangle means a process step", "Arrows show the direction of flow"]
+    },
+    {
+      "id": "decomposition",
+      "category": "Algorithms",
+      "answer": "Decomposition",
+      "aliases": [],
+      "strict": false,
+      "words": ["Breaking a problem down", "Smaller, manageable parts", "Easier to solve piece by piece", "First computational thinking skill", "Each part solved separately", "Makes a big task less daunting", "Often shown as sub-tasks", "Helps teamwork on a project", "Divide the problem up"]
+    },
+    {
+      "id": "abstraction",
+      "category": "Algorithms",
+      "answer": "Abstraction",
+      "aliases": [],
+      "strict": false,
+      "words": ["Hiding unnecessary detail", "Focus on what matters", "Simplified model of something", "Ignores irrelevant information", "Makes complex things manageable", "A steering wheel hides the engine", "You don't need every detail to use it", "Reduces complexity for the user", "Key computational thinking skill"]
+    },
+    {
+      "id": "pattern-recognition",
+      "category": "Algorithms",
+      "answer": "Pattern recognition",
+      "aliases": [],
+      "strict": false,
+      "words": ["Spotting similarities", "Reused solutions", "Looking for repeated features", "Helps solve new problems faster", "Links a new problem to a known one", "Common trends across examples", "Used before writing a solution", "Notices what keeps appearing", "A computational thinking skill"]
+    },
+    {
+      "id": "linear-search",
+      "category": "Algorithms",
+      "answer": "Linear search",
+      "aliases": [],
+      "strict": false,
+      "words": ["Checks one item at a time", "Starts at the beginning", "Works on any list", "Does not need sorted data first", "Stops once the item is found", "Slow for large lists", "Simplest way to look for something", "Worst case checks every item", "Step by step through the data"]
+    },
+    {
+      "id": "binary-search",
+      "category": "Algorithms",
+      "answer": "Binary search",
+      "aliases": [],
+      "strict": false,
+      "words": ["Repeatedly halves the data", "Needs sorted data first", "Much faster than checking one by one", "Compares to the middle item", "Discards half each time", "Efficient for large lists", "Used in a phone book lookup", "Jumps rather than steps through", "Keeps narrowing the range"]
+    },
+    {
+      "id": "bubble-sort",
+      "category": "Algorithms",
+      "answer": "Bubble sort",
+      "aliases": [],
+      "strict": false,
+      "words": ["Compares neighbours", "Swaps if out of order", "Largest value rises to the end", "Repeats passes through the list", "Simple but slow", "Easy to understand, not efficient", "Good for teaching the idea of ordering", "Many passes for a long list", "Finishes early if nothing swaps"]
+    },
+    {
+      "id": "merge-sort",
+      "category": "Algorithms",
+      "answer": "Merge sort",
+      "aliases": [],
+      "strict": false,
+      "words": ["Divide and combine", "Splits the list in half repeatedly", "A recursive technique", "Combines two ordered halves", "Efficient for large data sets", "Faster than the simple swapping method", "Breaks down until single items remain", "Rebuilds order while combining", "Good performance at scale"]
+    },
+    {
+      "id": "function",
+      "category": "Functions and modularity",
+      "answer": "Function",
+      "aliases": [],
+      "strict": false,
+      "words": ["Reusable block of code", "Can send back a result", "Named and callable", "Takes inputs", "total = add(2, 3)", "Avoids repeating yourself", "Called whenever needed", "Makes programs easier to read", "A mini program within a program"]
+    },
+    {
+      "id": "procedure",
+      "category": "Functions and modularity",
+      "answer": "Procedure",
+      "aliases": [],
+      "strict": false,
+      "words": ["Named block of instructions", "Does not send back a result", "Performs an action", "Can still take inputs", "Called by name", "Groups steps together", "Used for organisation", "Simpler cousin of a value-returning block", "Runs a task, no output expected"]
+    },
+    {
+      "id": "parameter",
+      "category": "Functions and modularity",
+      "answer": "Parameter",
+      "aliases": [],
+      "strict": false,
+      "words": ["Placeholder in a definition", "Named in the brackets", "def greet(name):", "Given a real value when called", "Lets code be reused differently each time", "Local to that block", "Can have a default", "Listed when it's written", "Filled in by the caller"]
+    },
+    {
+      "id": "argument",
+      "category": "Functions and modularity",
+      "answer": "Argument",
+      "aliases": [],
+      "strict": false,
+      "words": ["Value passed in", "Supplied at call time", "greet(\"Simon\")", "Matches a placeholder", "Can be a literal or a variable", "Order usually matters", "Different each time it's called", "The real data going in", "Fills a slot in the brackets"]
+    },
+    {
+      "id": "return-value",
+      "category": "Functions and modularity",
+      "answer": "Return value",
+      "aliases": [],
+      "strict": false,
+      "words": ["Comes back to the caller", "Sent using a keyword", "Can be stored in a variable", "Ends execution of the block", "result = total(4, 5)", "Not every block produces one", "The output of the work done", "Used straight away or saved", "What a function hands back"]
+    },
+    {
+      "id": "scope",
+      "category": "Functions and modularity",
+      "answer": "Scope",
+      "aliases": [],
+      "strict": false,
+      "words": ["Where a name is visible", "Local or wider", "Decided by where it's declared", "Disappears when the block ends", "Can cause naming clashes", "Limits what can see a variable", "Inner blocks can see outer names", "Not the same everywhere", "Visibility rules for names"]
+    },
+    {
+      "id": "local-variable",
+      "category": "Functions and modularity",
+      "answer": "Local variable",
+      "aliases": [],
+      "strict": false,
+      "words": ["Created inside a block", "Short lifetime", "Invisible outside that block", "Disappears once finished", "Safe from outside interference", "Declared where it's needed", "Each call gets its own copy", "Can't be used elsewhere in the program", "Temporary by nature"]
+    },
+    {
+      "id": "global-variable",
+      "category": "Functions and modularity",
+      "answer": "Global variable",
+      "aliases": [],
+      "strict": false,
+      "words": ["Visible everywhere", "Declared outside any block", "Shared across the whole program", "Can be risky to overuse", "Keeps its value throughout", "Any part of the code can change it", "Can cause unexpected bugs", "Not private to one section", "The opposite of a temporary one"]
+    },
+    {
+      "id": "recursion",
+      "category": "Functions and modularity",
+      "answer": "Recursion",
+      "aliases": [],
+      "strict": false,
+      "words": ["Calls itself", "Needs a stopping condition", "Builds up on the call stack", "Alternative to a loop", "Used for factorials and trees", "Smaller version of the same problem", "Can overflow the stack if unbounded", "Elegant but can be memory-heavy", "Solves a problem in terms of itself"]
+    },
+    {
+      "id": "lambda",
+      "category": "Functions and modularity",
+      "answer": "Lambda",
+      "aliases": [],
+      "strict": false,
+      "words": ["Anonymous block of code", "No name needed", "Written on a single line", "Used for short, throwaway logic", "square = x: x * x", "Common in sorting and filtering", "Not meant for complex tasks", "Quick, disposable piece of logic", "Defined where it's used"]
+    },
+    {
+      "id": "stack",
+      "category": "Collections and data structures",
+      "answer": "Stack",
+      "aliases": [],
+      "strict": false,
+      "words": ["Last in, first out", "Add and remove from the top", "Push and pop", "Think of a pile of plates", "Used to track function calls", "Only the top is reachable", "Supports undo features", "Order reverses on removal", "LIFO"]
+    },
+    {
+      "id": "queue",
+      "category": "Collections and data structures",
+      "answer": "Queue",
+      "aliases": [],
+      "strict": false,
+      "words": ["First in, first out", "Add at the back, remove from the front", "Think of people waiting in line", "Order is preserved", "Used for print jobs", "Fairer than a last-in structure", "Front and rear ends", "Nothing added jumps the line", "FIFO"]
+    },
+    {
+      "id": "linked-list",
+      "category": "Collections and data structures",
+      "answer": "Linked list",
+      "aliases": [],
+      "strict": false,
+      "words": ["Chain of connected items", "Each item points to the next", "Easy to insert and remove", "Not stored in one solid block", "No fixed size", "Slower to jump to a position", "Each link holds data and a pointer", "Grows one connection at a time", "A chain, not a row"]
+    },
+    {
+      "id": "tuple",
+      "category": "Collections and data structures",
+      "answer": "Tuple",
+      "aliases": [],
+      "strict": false,
+      "words": ["Cannot be changed once made", "Ordered group of values", "(x, y) coordinates", "Faster than a changeable group", "Good for fixed pairs of data", "Written with round brackets", "Protects data from accidental edits", "Still accessed by position", "Immutable collection"]
+    },
+    {
+      "id": "dictionary",
+      "category": "Collections and data structures",
+      "answer": "Dictionary",
+      "aliases": [],
+      "strict": false,
+      "words": ["Pairs of linked values", "Looked up by a key, not a number", "{\"name\": \"Simon\"}", "No duplicate keys", "Fast lookup by name", "Order of pairs may not matter", "Good for real-world labelled data", "Each key maps to one value", "Like a real-world reference book"]
+    },
+    {
+      "id": "set",
+      "category": "Collections and data structures",
+      "answer": "Set",
+      "aliases": [],
+      "strict": false,
+      "words": ["Unique values only", "No duplicates allowed", "Order is not guaranteed", "Good for removing repeats", "Supports union and intersection", "Checks membership quickly", "{1, 2, 3}", "Adding the same value twice changes nothing", "Mathematical in origin"]
+    },
+    {
+      "id": "tree",
+      "category": "Collections and data structures",
+      "answer": "Tree",
+      "aliases": [],
+      "strict": false,
+      "words": ["Hierarchical structure", "One root, many branches", "Parent and child relationships", "Grows downward on paper", "Used for file systems", "No loops between items", "Each item can have many below it", "Nodes connected by edges", "Branching, not linear"]
+    },
+    {
+      "id": "binary-tree",
+      "category": "Collections and data structures",
+      "answer": "Binary tree",
+      "aliases": [],
+      "strict": false,
+      "words": ["Each item has at most two below it", "Left and right positions", "Used for fast searching", "Balanced versions are efficient", "Smaller values often go one way", "Special case of a branching structure", "Root at the very top", "Two children maximum per item", "Half the data each level down"]
+    },
+    {
+      "id": "graph",
+      "category": "Collections and data structures",
+      "answer": "Graph",
+      "aliases": [],
+      "strict": false,
+      "words": ["Points connected by lines", "Models relationships", "Can have cycles", "Used for maps and networks", "Not always hierarchical", "Connections can be one-way or two-way", "Social networks are a real example", "Nodes and the links between them", "More flexible than a branching structure"]
+    },
+    {
+      "id": "hash-table",
+      "category": "Collections and data structures",
+      "answer": "Hash table",
+      "aliases": [],
+      "strict": false,
+      "words": ["Very fast lookup", "Values stored by a calculated position", "A function turns a key into a slot", "Collisions can happen", "Used to build dictionaries internally", "Near-instant access regardless of size", "Trades memory for speed", "Position worked out, not searched for", "Behind the scenes of fast lookups"]
+    },
+    {
+      "id": "class",
+      "category": "Object-oriented programming",
+      "answer": "Class",
+      "aliases": [],
+      "strict": false,
+      "words": ["Blueprint for making things", "Defines data and behaviour", "Not a real thing until created", "Describes a category", "Car = template, your car = the real thing", "Many things can be made from one", "Template, not an actual item", "Used to create real instances", "A plan, not the finished product"]
+    },
+    {
+      "id": "object",
+      "category": "Object-oriented programming",
+      "answer": "Object",
+      "aliases": [],
+      "strict": false,
+      "words": ["A real, created thing", "Made from a blueprint", "Has its own data", "my_car = Car()", "Can act independently of other examples", "Each one is separate", "Has state and behaviour", "A specific example of a category", "Many can exist at once"]
+    },
+    {
+      "id": "encapsulation",
+      "category": "Object-oriented programming",
+      "answer": "Encapsulation",
+      "aliases": [],
+      "strict": false,
+      "words": ["Bundling data with its behaviour", "Hides the inner workings", "Protects against unwanted changes", "Access through controlled methods only", "Keeps details private", "Think of a sealed capsule", "Outside code doesn't need to know how", "Reduces accidental interference", "Data and actions kept together"]
+    },
+    {
+      "id": "inheritance",
+      "category": "Object-oriented programming",
+      "answer": "Inheritance",
+      "aliases": [],
+      "strict": false,
+      "words": ["Reuses features from another category", "Parent and child relationship", "Avoids rewriting shared behaviour", "class ElectricCar(Car):", "The new one gets the old one's traits", "Can add or change what it got", "Saves duplicating common code", "Builds specific from general", "Passed down like a family trait"]
+    },
+    {
+      "id": "polymorphism",
+      "category": "Object-oriented programming",
+      "answer": "Polymorphism",
+      "aliases": [],
+      "strict": false,
+      "words": ["One action, many forms", "Different things respond differently", "Same call, different result", "A shape can draw itself differently", "Depends on which type is involved", "Flexible, shared behaviour name", "Many takes on the same action", "Lets code treat different types the same way", "Same instruction, type-specific outcome"]
+    },
+    {
+      "id": "abstraction-oop",
+      "category": "Object-oriented programming",
+      "answer": "Abstraction",
+      "aliases": [],
+      "strict": false,
+      "words": ["Hides how something is built", "Shows only what's needed to use it", "You drive without knowing the engine", "Simplifies a complicated idea", "Focuses on essential features", "Keeps the interface simple", "Complexity stays out of sight", "Easier for other code to use", "What it does, not how it does it"]
+    },
+    {
+      "id": "constructor",
+      "category": "Object-oriented programming",
+      "answer": "Constructor",
+      "aliases": [],
+      "strict": false,
+      "words": ["Runs automatically when created", "Sets up starting values", "__init__ in Python", "Called once per new instance", "Prepares an object for use", "Can take starting parameters", "Happens before anything else runs", "The 'birth' moment of an object", "Initialises its data"]
+    },
+    {
+      "id": "method",
+      "category": "Object-oriented programming",
+      "answer": "Method",
+      "aliases": [],
+      "strict": false,
+      "words": ["An action a thing can do", "Belongs to a category of object", "car.drive()", "Can use the object's own data", "Called using dot notation", "Defines behaviour, not data", "Every instance can use it", "The verbs of a blueprint", "Shared behaviour for all its instances"]
+    },
+    {
+      "id": "attribute",
+      "category": "Object-oriented programming",
+      "answer": "Attribute",
+      "aliases": [],
+      "strict": false,
+      "words": ["A piece of stored data", "Belongs to a specific instance", "car.colour", "Can differ between examples", "Set in the constructor usually", "The nouns of a blueprint", "Describes a property", "Each instance can have its own value", "Part of an object's state"]
+    },
+    {
+      "id": "interface",
+      "category": "Object-oriented programming",
+      "answer": "Interface",
+      "aliases": [],
+      "strict": false,
+      "words": ["A contract to follow", "Lists required actions, no detail", "Must be implemented to be used", "Guarantees certain behaviour exists", "No shared code, just promises", "Different categories can agree to one", "Defines what, not how", "Used to enforce consistency", "A checklist a class must meet"]
+    },
+    {
+      "id": "compiler",
+      "category": "Programming languages and tools",
+      "answer": "Compiler",
+      "aliases": [],
+      "strict": false,
+      "words": ["Translates before running", "Produces a ready-to-run file", "Whole program converted at once", "Errors caught before execution", "Faster once finished", "Needed for languages like C++", "Separate translation and run steps", "Checks everything ahead of time", "Build happens once, runs many times"]
+    },
+    {
+      "id": "interpreter",
+      "category": "Programming languages and tools",
+      "answer": "Interpreter",
+      "aliases": [],
+      "strict": false,
+      "words": ["Translates line by line", "Runs as it reads", "No separate build step", "Used by Python", "Easier for beginners to test quickly", "Errors appear as they're reached", "Slower than a pre-built version", "Good for experimenting", "Translation happens every time it runs"]
+    },
+    {
+      "id": "source-code",
+      "category": "Programming languages and tools",
+      "answer": "Source code",
+      "aliases": [],
+      "strict": false,
+      "words": ["Human-written instructions", "What a programmer actually types", "Needs translating to run", "Stored in text files", "Can be shared and edited", "Starting point of any program", ".py or .java file", "Readable by people, not machines directly", "The raw material of software"]
+    },
+    {
+      "id": "machine-code",
+      "category": "Programming languages and tools",
+      "answer": "Machine code",
+      "aliases": [],
+      "strict": false,
+      "words": ["Only 1s and 0s", "Directly understood by the processor", "Not readable by people", "The final translated form", "Specific to a processor type", "Nothing left to translate", "Fastest possible execution", "What every program becomes eventually", "Pure binary instructions"]
+    },
+    {
+      "id": "assembly-language",
+      "category": "Programming languages and tools",
+      "answer": "Assembly language",
+      "aliases": [],
+      "strict": false,
+      "words": ["Short memorable instructions", "One step above pure binary", "MOV, ADD, JMP", "Specific to a processor family", "Needs an assembler to translate", "More readable than raw binary", "Very low-level", "Used when speed matters most", "Close to the hardware"]
+    },
+    {
+      "id": "syntax",
+      "category": "Programming languages and tools",
+      "answer": "Syntax",
+      "aliases": [],
+      "strict": false,
+      "words": ["The grammar of a language", "Rules for valid structure", "Missing a bracket breaks it", "Checked before the program can run", "Different for every language", "Punctuation and keywords matter", "Doesn't care about meaning", "Spotted immediately by the translator", "Structure, not sense"]
+    },
+    {
+      "id": "semantic-error",
+      "category": "Programming languages and tools",
+      "answer": "Semantic error",
+      "aliases": [],
+      "strict": false,
+      "words": ["Runs without complaint", "Produces the wrong result", "Meaning is wrong, not structure", "Hardest type of mistake to spot", "Program looks perfectly valid", "Nothing warns you at all", "Needs testing to catch", "Logic doesn't match intention", "Grammatically fine, practically wrong"]
+    },
+    {
+      "id": "ide",
+      "category": "Programming languages and tools",
+      "answer": "IDE",
+      "aliases": [],
+      "strict": false,
+      "words": ["All-in-one coding tool", "Editor, runner and checker together", "Highlights mistakes as you type", "Visual Studio, PyCharm, VS Code", "Speeds up development", "Includes a built-in way to step through code", "More than just a plain text editor", "One program for the whole workflow", "Integrated development environment"]
+    },
+    {
+      "id": "debugger",
+      "category": "Programming languages and tools",
+      "answer": "Debugger",
+      "aliases": [],
+      "strict": false,
+      "words": ["Pauses a running program", "Lets you inspect values mid-run", "Step through one line at a time", "Set a breakpoint", "Shows what variables actually hold", "Finds where logic goes wrong", "Watch the program think", "Slower, more controlled execution", "A magnifying glass for your code"]
+    },
+    {
+      "id": "version-control",
+      "category": "Programming languages and tools",
+      "answer": "Version control",
+      "aliases": [],
+      "strict": false,
+      "words": ["Tracks every change made", "Lets you go back in time", "git commit", "Multiple people can work together safely", "A history of a project", "Avoids 'final_final_v2' file names", "Changes can be undone", "Branches let you try things safely", "Full record of who changed what"]
+    },
+    {
+      "id": "kiss",
+      "category": "Programming principles",
+      "answer": "KISS",
+      "aliases": [],
+      "strict": false,
+      "words": ["A design principle", "Favours the simplest solution", "Avoids unnecessary cleverness", "Easier code is easier to maintain", "Fewer moving parts to break", "Simple beats complicated", "An acronym with a cheeky name", "Don't overengineer it", "Keep it straightforward"]
+    },
+    {
+      "id": "dry",
+      "category": "Programming principles",
+      "answer": "DRY",
+      "aliases": [],
+      "strict": false,
+      "words": ["A coding principle", "Avoid writing the same thing twice", "Reuse instead of copy and paste", "One source of truth", "Easier to fix in one place", "Opposite of repeating yourself", "Functions help you follow it", "An acronym about repetition", "Change it once, not everywhere"]
+    },
+    {
+      "id": "solid",
+      "category": "Programming principles",
+      "answer": "SOLID",
+      "aliases": [],
+      "strict": false,
+      "words": ["Five design principles together", "Aimed at object-oriented code", "Makes software easier to change later", "Each letter stands for a rule", "Encourages well-structured classes", "Widely taught in software engineering", "Helps avoid fragile designs", "A set, not a single idea", "Guides how classes should be built"]
+    },
+    {
+      "id": "single-responsibility",
+      "category": "Programming principles",
+      "answer": "Single responsibility",
+      "aliases": [],
+      "strict": false,
+      "words": ["One job per unit of code", "Easier to change safely", "Part of a well-known set of rules", "A class should do one thing well", "Fewer reasons for something to break", "Keeps code focused", "Mixing jobs causes fragile designs", "Narrow, clear purpose", "Do less, but do it well"]
+    },
+    {
+      "id": "separation-of-concerns",
+      "category": "Programming principles",
+      "answer": "Separation of concerns",
+      "aliases": [],
+      "strict": false,
+      "words": ["Different jobs kept apart", "Display logic separate from data logic", "Easier to work on one part at a time", "Reduces tangled dependencies", "Each section has a clear role", "Common in well-organised projects", "Keeps unrelated changes from clashing", "Structure by purpose, not convenience", "Divides a system by responsibility"]
+    },
+    {
+      "id": "defensive-programming",
+      "category": "Programming principles",
+      "answer": "Defensive programming",
+      "aliases": [],
+      "strict": false,
+      "words": ["Expects things to go wrong", "Checks input before trusting it", "Guards against bad data", "Anticipates misuse", "Fails safely rather than crashing", "Adds checks a 'perfect user' wouldn't need", "Reduces unexpected crashes", "Written assuming mistakes will happen", "Builds in safety nets"]
+    },
+    {
+      "id": "robustness",
+      "category": "Programming principles",
+      "answer": "Robustness",
+      "aliases": [],
+      "strict": false,
+      "words": ["Keeps working under pressure", "Handles unexpected input gracefully", "Doesn't crash easily", "Copes with edge cases", "A measure of reliability", "Tested against odd situations", "Survives things going wrong", "Dependable under stress", "Tough, not fragile"]
+    },
+    {
+      "id": "open-source",
+      "category": "Programming principles",
+      "answer": "Open source",
+      "aliases": [],
+      "strict": false,
+      "words": ["Anyone can see how it works", "Free to inspect and modify", "Built with community contributions", "Linux and Firefox are examples", "No hidden inner workings", "Can be forked and changed", "Transparent by design", "Shared publicly for others to use", "Available to study and improve"]
+    },
+    {
+      "id": "closed-source",
+      "category": "Programming principles",
+      "answer": "Closed source",
+      "aliases": [],
+      "strict": false,
+      "words": ["Kept private by the owner", "Cannot be freely inspected", "Protects commercial advantage", "Many well-known software products", "Licensed, not shared openly", "Only the company can modify it", "Internal changes stay internal", "Opposite of a publicly shared project", "Hidden from outside developers"]
+    },
+    {
+      "id": "syntax-error",
+      "category": "Errors and data integrity",
+      "answer": "Syntax error",
+      "aliases": [],
+      "strict": false,
+      "words": ["Breaks the rules of the language", "Caught before the program runs", "Missing bracket or colon", "Easiest type of mistake to fix", "Translator refuses to continue", "Structural, not logical", "Pointed out with a line number", "Program won't even start", "A grammar mistake in code"]
+    },
+    {
+      "id": "runtime-error",
+      "category": "Errors and data integrity",
+      "answer": "Runtime error",
+      "aliases": [],
+      "strict": false,
+      "words": ["Happens while the program is running", "Divide by zero", "Program crashes mid-execution", "Valid structure, invalid action", "Not caught by the translator in advance", "Can depend on the input given", "Appears only under certain conditions", "Stops execution suddenly", "Fine on paper, fails in practice"]
+    },
+    {
+      "id": "logic-error",
+      "category": "Errors and data integrity",
+      "answer": "Logic error",
+      "aliases": [],
+      "strict": false,
+      "words": ["Program runs but gives wrong answers", "No crash, no warning", "Hardest kind to notice", "Wrong formula or condition", "Needs testing to uncover", "Looks fine, behaves wrongly", "Intention and code don't match", "Only shows up through checking results", "Silent but wrong"]
+    },
+    {
+      "id": "off-by-one-error",
+      "category": "Errors and data integrity",
+      "answer": "Off-by-one error",
+      "aliases": [],
+      "strict": false,
+      "words": ["A tiny miscount", "Common with array indexes", "Starting at 0 trips people up", "Loop ends slightly wrong", "Easy mistake, annoying to find", "Boundary gets missed or repeated", "Very common beginner mistake", "A result just a little out", "The last or first item goes wrong"]
+    },
+    {
+      "id": "null-value",
+      "category": "Errors and data integrity",
+      "answer": "Null value",
+      "aliases": [],
+      "strict": false,
+      "words": ["Means nothing assigned yet", "Not the same as zero", "Represents an absence", "Can cause unexpected crashes if unchecked", "Often the default before setup", "Must be checked for before use", "Placeholder for 'no answer'", "Different from an empty piece of text", "Nothing stored here at all"]
+    },
+    {
+      "id": "input-validation",
+      "category": "Errors and data integrity",
+      "answer": "Input validation",
+      "aliases": [],
+      "strict": false,
+      "words": ["Checks before accepting data", "Rejects anything that doesn't fit the rules", "Stops bad data entering a system", "Age cannot be negative", "First line of defence", "Catches mistakes at the door", "Happens before processing begins", "Range, type and format checks", "Keeps rubbish out of the system"]
+    },
+    {
+      "id": "sanitisation",
+      "category": "Errors and data integrity",
+      "answer": "Sanitisation",
+      "aliases": [],
+      "strict": false,
+      "words": ["Cleans risky characters from input", "Protects against malicious entries", "Removes or neutralises dangerous content", "Important for anything typed by a user", "Different from just checking the format", "Stops code being smuggled in as text", "A security-focused cleaning step", "Makes input safe to use", "Strips out what shouldn't be there"]
+    },
+    {
+      "id": "overflow",
+      "category": "Errors and data integrity",
+      "answer": "Overflow",
+      "aliases": [],
+      "strict": false,
+      "words": ["Value too big to store", "Exceeds the maximum allowed", "Can wrap around unexpectedly", "Linked to a fixed number of bits", "Causes strange, incorrect results", "More than the container can hold", "A classic cause of odd bugs", "Goes past the upper limit", "Too much for the space available"]
+    },
+    {
+      "id": "underflow",
+      "category": "Errors and data integrity",
+      "answer": "Underflow",
+      "aliases": [],
+      "strict": false,
+      "words": ["Value too small to represent", "Falls below the minimum", "Can also wrap around unexpectedly", "Less common than its opposite", "Related to a fixed storage size", "Rare but still a real bug", "Drops past the lower limit", "Too little for the format to show", "The flip side of a too-big value"]
+    },
+    {
+      "id": "race-condition",
+      "category": "Errors and data integrity",
+      "answer": "Race condition",
+      "aliases": [],
+      "strict": false,
+      "words": ["Timing causes the bug", "Two processes compete for the same resource", "Result depends on which finishes first", "Hard to reproduce reliably", "Common in multi-threaded programs", "Unpredictable outcome from shared access", "Order of events matters unexpectedly", "A subtle, intermittent fault", "Whoever gets there first wins, unpredictably"]
+    },
+    {
+      "id": "denary",
+      "category": "Number systems and logic",
+      "answer": "Denary",
+      "aliases": ["Decimal"],
+      "strict": false,
+      "words": ["Base ten", "The number system people use daily", "Digits 0 to 9", "What most people just call 'normal' numbers", "Everyday counting system", "Ten unique digit symbols", "Place values go up in powers of ten", "Humans default to this", "The familiar counting base"]
+    },
+    {
+      "id": "octal",
+      "category": "Number systems and logic",
+      "answer": "Octal",
+      "aliases": [],
+      "strict": false,
+      "words": ["Base eight", "Digits 0 to 7", "Less common today", "Groups bits in threes", "Used historically in some computing", "Place values go up in powers of eight", "Rarely seen outside older systems", "No 8 or 9 digit exists", "An old alternative number base"]
+    },
+    {
+      "id": "and-gate",
+      "category": "Number systems and logic",
+      "answer": "AND gate",
+      "aliases": [],
+      "strict": false,
+      "words": ["Both inputs must be true", "Output is true only if everything is true", "One false input ruins the result", "Strict logical combination", "Like needing two keys to unlock", "Only one true output pattern", "Used for strict conditions", "Everything required, no exceptions", "All or nothing logic"]
+    },
+    {
+      "id": "or-gate",
+      "category": "Number systems and logic",
+      "answer": "OR gate",
+      "aliases": [],
+      "strict": false,
+      "words": ["At least one input must be true", "Output is false only if everything is false", "Easier to satisfy than a strict match", "Like either door working to get in", "Only one false output pattern", "One true input is enough", "Used when any option will do", "More permissive logical combination", "Any input being true is enough"]
+    },
+    {
+      "id": "not-gate",
+      "category": "Number systems and logic",
+      "answer": "NOT gate",
+      "aliases": [],
+      "strict": false,
+      "words": ["Flips the input", "True becomes false and back again", "Only one input", "Simplest possible logical operation", "Reverses whatever it receives", "Also called an inverter", "Output is always the opposite", "One in, opposite out", "A single-input flip"]
+    },
+    {
+      "id": "xor-gate",
+      "category": "Number systems and logic",
+      "answer": "XOR gate",
+      "aliases": [],
+      "strict": false,
+      "words": ["True only if inputs differ", "Both the same gives false", "Used in simple addition circuits", "An exclusive either/or", "Spots a mismatch between two inputs", "Neither strict match nor simple either/or", "Output flips when inputs disagree", "Detects difference, not agreement", "A fussier version of a basic either/or logic component"]
+    },
+    {
+      "id": "truth-table",
+      "category": "Number systems and logic",
+      "answer": "Truth table",
+      "aliases": [],
+      "strict": false,
+      "words": ["Shows every input combination", "Lists the matching outputs", "Used to check logical circuits", "Rows for each possible case", "True and false laid out systematically", "Proves a circuit behaves as intended", "A complete map of possibilities", "Every combination accounted for", "The full set of input and output pairs"]
+    },
+    {
+      "id": "logic-circuit",
+      "category": "Number systems and logic",
+      "answer": "Logic circuit",
+      "aliases": [],
+      "strict": false,
+      "words": ["Built from connected components", "Processes true and false signals", "Underpins how a processor decides", "Combines several basic building blocks", "Can be drawn as a diagram", "Makes decisions using electricity", "Physical form of true/false reasoning", "Hardware that computes with true and false", "The wiring behind computer decisions"]
+    },
+    {
+      "id": "twos-complement",
+      "category": "Number systems and logic",
+      "answer": "Two's complement",
+      "aliases": [],
+      "strict": false,
+      "words": ["Represents negative numbers in binary", "Flip the bits and add one", "Leading bit shows the sign", "Avoids a duplicate zero representation", "Used in real processors", "Makes subtraction work like addition", "A clever binary trick", "Standard method for signed numbers", "Negative numbers without a separate minus symbol"]
+    },
+    {
+      "id": "overflow-error",
+      "category": "Number systems and logic",
+      "answer": "Overflow error",
+      "aliases": [],
+      "strict": false,
+      "words": ["Result needs more bits than available", "Happens during binary arithmetic", "Can silently give a wrong answer", "Caused by a fixed register size", "Important to check for in calculations", "Carry has nowhere left to go", "A result too large for its box", "Wraps around unexpectedly", "The arithmetic version of a cup filled too full"]
+    }
+  ]
+}

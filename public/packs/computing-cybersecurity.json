@@ -1,0 +1,487 @@
+{
+  "schemaVersion": 1,
+  "id": "computing-cybersecurity",
+  "title": "Computing: Cyber Security",
+  "puzzles": [
+    {
+      "id": "malware",
+      "category": "Cyber security threats",
+      "answer": "Malware",
+      "aliases": [],
+      "strict": false,
+      "words": ["Umbrella term for harmful software", "Covers many different types of threat", "Designed to damage or exploit a device", "Installed without the owner's real consent", "Includes viruses, worms and more", "Software with harmful intent by design", "The general name for all the bad stuff", "Any program built to cause harm", "A catch-all for intentionally harmful code"]
+    },
+    {
+      "id": "virus",
+      "category": "Cyber security threats",
+      "answer": "Virus",
+      "aliases": [],
+      "strict": false,
+      "words": ["Attaches itself to a legitimate file", "Needs that file to be opened or run", "Spreads when the infected file is shared", "Named after its biological equivalent", "Cannot spread entirely on its own", "Hitches a ride on something else", "Spreads through human action, not automatically", "Dormant until its host file is triggered", "Requires a carrier file to travel"]
+    },
+    {
+      "id": "worm",
+      "category": "Cyber security threats",
+      "answer": "Worm",
+      "aliases": [],
+      "strict": false,
+      "words": ["Spreads across a network by itself", "No host file needed", "Can replicate without any user action", "Exploits weaknesses to travel automatically", "Can overwhelm a network just by spreading", "Self-propagating, unlike its attached-file cousin", "Moves machine to machine unaided", "Travels the network on its own steam", "Copies itself from device to device automatically"]
+    },
+    {
+      "id": "trojan",
+      "category": "Cyber security threats",
+      "answer": "Trojan",
+      "aliases": [],
+      "strict": false,
+      "words": ["Disguised as something useful or desirable", "Named after an ancient wooden deception", "Doesn't replicate itself like some other threats", "Relies on tricking the user into running it", "Often hides a harmful payload inside", "Looks harmless, isn't", "A gift that turns out to be a trap", "Deception is the delivery method", "Pretends to be legitimate software"]
+    },
+    {
+      "id": "ransomware",
+      "category": "Cyber security threats",
+      "answer": "Ransomware",
+      "aliases": [],
+      "strict": false,
+      "words": ["Locks away access to files", "Demands payment for their return", "Often spread through a deceptive email", "Backups are the best defence against it", "Can cripple an organisation overnight", "Holds data hostage for money", "Pay up, or lose it all, is the threat", "Encrypts first, then extorts", "Files held for a price"]
+    },
+    {
+      "id": "spyware",
+      "category": "Cyber security threats",
+      "answer": "Spyware",
+      "aliases": [],
+      "strict": false,
+      "words": ["Secretly watches what you do", "Collects information without consent", "Often bundled with other free software", "Hard to notice while it's running", "Sends gathered details elsewhere", "Covert monitoring software", "Watches quietly in the background", "A silent observer on your device", "Harvests information while staying hidden"]
+    },
+    {
+      "id": "keylogger",
+      "category": "Cyber security threats",
+      "answer": "Keylogger",
+      "aliases": [],
+      "strict": false,
+      "words": ["Records every keypress made", "Captures passwords as they're typed", "Can be software or a physical device", "Installed secretly to steal information", "Particularly dangerous on shared computers", "Catches login details at the source", "Watches what's typed, not what's clicked", "Silent recorder of every keystroke", "Steals credentials as they're entered"]
+    },
+    {
+      "id": "rootkit",
+      "category": "Cyber security threats",
+      "answer": "Rootkit",
+      "aliases": [],
+      "strict": false,
+      "words": ["Hides its own presence deeply", "Grants ongoing privileged access", "Extremely hard to detect or remove", "Can hide other threats alongside itself", "Buries itself deep in the system", "Operates below normal security checks", "Conceals itself and whatever it's protecting", "Designed for long-term, undetected control", "A deeply hidden backdoor into a system"]
+    },
+    {
+      "id": "botnet",
+      "category": "Cyber security threats",
+      "answer": "Botnet",
+      "aliases": [],
+      "strict": false,
+      "words": ["Network of hijacked devices", "Controlled remotely by an attacker", "Owners often unaware their device is involved", "Used to launch large coordinated attacks", "Each device plays a small part in something bigger", "An army of secretly compromised machines", "Many devices, one hidden controller", "Quietly recruited into something larger", "Strength in numbers, stolen rather than willing"]
+    },
+    {
+      "id": "adware",
+      "category": "Cyber security threats",
+      "answer": "Adware",
+      "aliases": [],
+      "strict": false,
+      "words": ["Floods a device with unwanted adverts", "Often bundled with free downloads", "Usually more annoying than dangerous", "Can slow a device down noticeably", "Generates revenue for whoever created it", "The nuisance end of unwanted software", "Pop-ups and banners nobody asked for", "Mostly irritating rather than destructive", "Unwanted promotional software riding along with something else"]
+    },
+    {
+      "id": "phishing",
+      "category": "Social engineering and attacks",
+      "answer": "Phishing",
+      "aliases": [],
+      "strict": true,
+      "words": ["Fraudulent message pretending to be trustworthy", "Aims to steal login details or money", "Often creates a false sense of urgency", "Comes via email in the classic case", "Relies on the reader not looking closely", "Bait designed to hook a careless click", "Pretends to be someone you'd trust", "A trap disguised as a normal message", "The most common trick in the social engineer's book"]
+    },
+    {
+      "id": "spear-phishing",
+      "category": "Social engineering and attacks",
+      "answer": "Spear phishing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Targeted version of a common scam message", "Personalised using real details about the victim", "More convincing because it's tailored specifically", "Aimed at one person or small group", "Research goes into making it believable", "Not a mass blast, a precise strike", "Crafted using facts the target would recognise", "Far more convincing than a generic attempt", "Personal detail makes this harder to spot"]
+    },
+    {
+      "id": "whaling",
+      "category": "Social engineering and attacks",
+      "answer": "Whaling",
+      "aliases": [],
+      "strict": false,
+      "words": ["Targets senior decision makers specifically", "Named for going after the biggest targets", "Often impersonates another executive", "Potential payoff is much higher than usual", "Highly researched before the approach", "Aimed at the people with real authority", "Goes after the biggest fish in the organisation", "Targets those who can authorise large transfers", "Executive-level version of a common scam"]
+    },
+    {
+      "id": "smishing",
+      "category": "Social engineering and attacks",
+      "answer": "Smishing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Scam delivered by text message", "Often contains a suspicious short link", "Pretends to be a delivery company or bank", "Plays on urgency within a short message", "Easy to send to huge numbers of people", "The mobile-messaging version of a classic scam", "Arrives in your texts, not your inbox", "Same trick, different messaging channel", "A scam squeezed into a text message"]
+    },
+    {
+      "id": "vishing",
+      "category": "Social engineering and attacks",
+      "answer": "Vishing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Scam carried out over a phone call", "Voice adds a false sense of legitimacy", "Often impersonates a bank or official body", "Pressures the victim in the moment, live", "Harder to screenshot or verify afterwards", "A live, spoken version of a classic scam", "Relies on a convincing voice, not just text", "Real-time pressure instead of a written message", "The telephone call version of online deception"]
+    },
+    {
+      "id": "pretexting",
+      "category": "Social engineering and attacks",
+      "answer": "Pretexting",
+      "aliases": [],
+      "strict": false,
+      "words": ["Builds a believable false scenario", "Attacker invents a plausible role or reason", "Used to justify an unusual request", "Often precedes another type of attack", "Relies on a convincing cover story", "A fabricated situation used to gain trust", "The lie that sets everything else up", "Sets the scene before the real ask", "An invented reason to seem legitimate"]
+    },
+    {
+      "id": "shoulder-surfing",
+      "category": "Social engineering and attacks",
+      "answer": "Shoulder surfing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Watching someone enter sensitive details", "Purely physical, no software involved", "Common in public places like cafes", "Can capture a PIN or password visually", "Simple to do, often overlooked as a risk", "Low-tech snooping while standing close by", "Just watching, nothing hacked at all", "A direct, physical kind of spying", "Stealing information with the naked eye"]
+    },
+    {
+      "id": "tailgating",
+      "category": "Social engineering and attacks",
+      "answer": "Tailgating",
+      "aliases": [],
+      "strict": false,
+      "words": ["Following someone through a secure door", "Relies on politeness holding the door open", "Bypasses a physical access control entirely", "No credentials of their own needed", "Common way to bypass building security", "Slipping in behind an authorised person", "Walks past security without ever being checked", "A physical bypass, not a digital one", "Rides in on someone else's legitimate access"]
+    },
+    {
+      "id": "brute-force-attack",
+      "category": "Social engineering and attacks",
+      "answer": "Brute force attack",
+      "aliases": [],
+      "strict": false,
+      "words": ["Tries combination after combination", "No cleverness, just relentless persistence", "Automated software usually does the trying", "Slowed down by longer, more complex passwords", "Can be stopped by limiting failed attempts", "Guesses endlessly until something finally works", "Sheer repetition rather than any trickery", "A battering ram instead of a lock pick", "Wears down security through pure repetition"]
+    },
+    {
+      "id": "denial-of-service",
+      "category": "Social engineering and attacks",
+      "answer": "Denial of service",
+      "aliases": ["DoS"],
+      "strict": false,
+      "words": ["Floods a target with excessive traffic", "Aims to make a system unavailable", "Doesn't necessarily steal any information", "Can come from many sources simultaneously", "Overwhelms rather than breaks in", "Shuts the doors by sheer volume of demand", "Knocks a system over through sheer traffic", "The target is availability, not secrecy", "Overloads a system until it can't respond"]
+    },
+    {
+      "id": "encryption",
+      "category": "Security controls",
+      "answer": "Encryption",
+      "aliases": [],
+      "strict": false,
+      "words": ["Scrambles readable information", "Needs a key to reverse it", "Protects data in transit and at rest", "Unreadable without the correct key", "Underpins secure web browsing", "Turns plain information into gibberish on purpose", "Makes intercepted data useless without the key", "The scrambling half of a protective pair", "Keeps information private even if it's intercepted"]
+    },
+    {
+      "id": "decryption",
+      "category": "Security controls",
+      "answer": "Decryption",
+      "aliases": [],
+      "strict": false,
+      "words": ["Reverses a scrambling process", "Restores the original, readable form", "Requires the correct key to work", "Without the key, this isn't possible", "The undoing half of a protective pair", "Turns gibberish back into something meaningful", "Only works with the right unlocking key", "Brings hidden information back into view", "Converts protected information back to plain form"]
+    },
+    {
+      "id": "hashing",
+      "category": "Security controls",
+      "answer": "Hashing",
+      "aliases": [],
+      "strict": false,
+      "words": ["One-way scrambling, not meant to be reversed", "Produces a fixed-length output every time", "Used to store passwords securely", "Same input always gives the same result", "Tiny input changes give wildly different output", "Different purpose from a reversible scrambling technique", "Verifies rather than conceals", "A digital fingerprint for data", "Checks something matches without ever storing the original"]
+    },
+    {
+      "id": "salt",
+      "category": "Security controls",
+      "answer": "Salt",
+      "aliases": [],
+      "strict": false,
+      "words": ["Random value added before a one-way scramble", "Makes identical passwords look different when stored", "Defeats pre-built cracking lookup tables", "Unique per user, ideally", "Strengthens password storage significantly", "A pinch of randomness added for protection", "Stops two identical passwords looking the same", "Adds unpredictability to a stored password", "Extra randomness mixed in before storage"]
+    },
+    {
+      "id": "multi-factor-authentication",
+      "category": "Security controls",
+      "answer": "Multi-factor authentication",
+      "aliases": ["MFA", "2FA"],
+      "strict": false,
+      "words": ["Combines more than one proof of identity", "Password plus a one-time code is common", "Harder to beat than a password alone", "Something you know plus something you have", "Widely recommended for important accounts", "Several locks instead of just one", "Stacks different kinds of proof together", "Even a stolen password alone isn't enough", "Layers of proof rather than a single check"]
+    },
+    {
+      "id": "biometrics",
+      "category": "Security controls",
+      "answer": "Biometrics",
+      "aliases": [],
+      "strict": false,
+      "words": ["Uses a physical trait to prove identity", "Fingerprint and face scanning are examples", "Hard to lose, unlike a written password", "Can't simply be reset if ever compromised", "Unique to the individual by nature", "Your body becomes the password", "Measures something that's physically, uniquely you", "Convenient, but raises its own privacy questions", "Identity proven through physical characteristics"]
+    },
+    {
+      "id": "access-control",
+      "category": "Security controls",
+      "answer": "Access control",
+      "aliases": [],
+      "strict": false,
+      "words": ["Restricts who can do what", "Based on identity, role or permission level", "Prevents unauthorised actions, not just unauthorised entry", "Applied to files, systems and physical spaces alike", "A core part of keeping information protected", "Decides who's allowed to do what, and where", "Gatekeeping applied to digital and physical spaces", "Permission-based restriction on actions and entry", "Limits reach to only what's actually needed"]
+    },
+    {
+      "id": "least-privilege",
+      "category": "Security controls",
+      "answer": "Least privilege",
+      "aliases": [],
+      "strict": false,
+      "words": ["Gives only the access actually needed", "Limits damage if an account is compromised", "A guiding principle in system design", "Nobody gets more rights than their role requires", "Reduces the overall attack surface", "Minimum necessary access, nothing extra", "The opposite of giving everyone full rights by default", "Just enough rights, never more than that", "Keeps unnecessary permissions out of reach"]
+    },
+    {
+      "id": "firewall",
+      "category": "Security controls",
+      "answer": "Firewall",
+      "aliases": [],
+      "strict": false,
+      "words": ["Filters traffic entering and leaving a network", "Allows or blocks based on defined rules", "Can be hardware, software, or both", "Sits at the boundary of a protected network", "A gatekeeper for network traffic", "Decides what's allowed through the border", "The barrier between trusted and untrusted networks", "Rules-based filtering at the network's edge", "Lets legitimate traffic through, blocks the rest"]
+    },
+    {
+      "id": "antivirus",
+      "category": "Security controls",
+      "answer": "Antivirus",
+      "aliases": [],
+      "strict": false,
+      "words": ["Scans for known malicious software", "Can quarantine or remove a threat", "Relies on regularly updated definitions", "Runs continuously in the background", "Alerts the user to suspicious files", "Software built to hunt and remove threats", "Needs frequent updates to stay useful", "The classic defensive software on most devices", "Looks for known patterns of malicious code"]
+    },
+    {
+      "id": "penetration-testing",
+      "category": "Security governance and law",
+      "answer": "Penetration testing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Authorised, simulated attack on a system", "Finds weaknesses before a real attacker does", "Carried out with explicit permission", "Results in a report of findings", "Ethical hacking, essentially", "Breaking in deliberately, with permission, to help", "Finds the cracks before someone malicious does", "A planned, legitimate attempt to get in", "Proactively probing defences by trying to beat them"]
+    },
+    {
+      "id": "vulnerability",
+      "category": "Security governance and law",
+      "answer": "Vulnerability",
+      "aliases": [],
+      "strict": false,
+      "words": ["A weakness that could be exploited", "Can exist in software, hardware or process", "Patched once discovered and reported", "Doesn't cause harm until something takes advantage of it", "The gap an attacker would aim for", "A flaw waiting to be exploited", "The 'unlocked window' in a system", "Something an attacker could take advantage of", "The specific weakness behind a potential attack"]
+    },
+    {
+      "id": "risk-assessment",
+      "category": "Security governance and law",
+      "answer": "Risk assessment",
+      "aliases": [],
+      "strict": false,
+      "words": ["Evaluates likelihood and impact together", "Carried out before deciding on protections", "Prioritises what to protect first", "Weighs potential harm against the cost of fixing it", "Produces a ranked list of concerns", "Thinking through what could go wrong, and how badly", "Balances probability against consequence", "Decides where limited protection effort should go first", "Systematic look at what could go wrong"]
+    },
+    {
+      "id": "incident-response",
+      "category": "Security governance and law",
+      "answer": "Incident response",
+      "aliases": [],
+      "strict": false,
+      "words": ["Planned reaction to a security event", "Covers containment, recovery and review", "Reduces damage from an ongoing attack", "Practised in advance, not improvised", "Includes learning lessons for next time", "What happens the moment something goes wrong", "A rehearsed plan, not a panicked reaction", "Contain, recover, then learn from it", "The organised reaction once a breach is detected"]
+    },
+    {
+      "id": "audit-log",
+      "category": "Security governance and law",
+      "answer": "Audit log",
+      "aliases": [],
+      "strict": false,
+      "words": ["Records who did what, and when", "Useful evidence after something goes wrong", "Helps trace the source of a problem", "Often required for compliance reasons", "Can deter misuse simply by existing", "A detailed trail of system activity", "The record you check after something odd happens", "Proof of exactly what happened and by whom", "A timestamped record of significant actions"]
+    },
+    {
+      "id": "backup",
+      "category": "Security governance and law",
+      "answer": "Backup",
+      "aliases": [],
+      "strict": false,
+      "words": ["Separate copy kept in case of loss", "Protects against accidental deletion or failure", "Should be stored somewhere physically separate", "Tested occasionally to confirm it actually works", "The best defence against many threats", "A safety net for important information", "Useless if never actually tested", "Insurance against losing everything at once", "A copy you hope you never need"]
+    },
+    {
+      "id": "disaster-recovery",
+      "category": "Security governance and law",
+      "answer": "Disaster recovery",
+      "aliases": [],
+      "strict": false,
+      "words": ["Plan for restoring systems after a major failure", "Covers more than just restoring a backup", "Includes timelines for getting back online", "Tested through planned rehearsals", "Deals with worst-case scenarios specifically", "Getting critical systems back on their feet", "The plan for the day everything goes wrong", "Structured path back from a major outage", "Rebuilding operations after something serious fails"]
+    },
+    {
+      "id": "business-continuity",
+      "category": "Security governance and law",
+      "answer": "Business continuity",
+      "aliases": [],
+      "strict": false,
+      "words": ["Keeps essential operations running through disruption", "Broader than just restoring computer systems", "Covers people and processes, not only equipment", "Plans for keeping the organisation functioning at all", "Includes alternative ways of working if needed", "Staying operational, whatever gets thrown at you", "The wider plan beyond just technical recovery", "Keeping the doors open, one way or another", "Ensures critical functions survive a serious disruption"]
+    },
+    {
+      "id": "data-minimisation",
+      "category": "Security governance and law",
+      "answer": "Data minimisation",
+      "aliases": [],
+      "strict": false,
+      "words": ["Collect only what's genuinely needed", "A key principle of modern privacy law", "Reduces exposure if information is ever stolen", "Less held means less at risk", "Avoids gathering information 'just in case'", "Keep only what's truly necessary, nothing more", "Less collected, less that can ever leak", "Restraint applied to what's gathered in the first place", "The principle of not hoarding unneeded information"]
+    },
+    {
+      "id": "data-breach",
+      "category": "Security governance and law",
+      "answer": "Data breach",
+      "aliases": [],
+      "strict": false,
+      "words": ["Unauthorised exposure of protected information", "Can result from hacking or simple human error", "Organisations are usually legally required to report it", "Can damage reputation as well as individuals", "Often triggers a mandatory notification process", "Confidential information getting out when it shouldn't", "Protected information ending up somewhere it shouldn't", "A serious failure of confidentiality", "The moment protected information escapes its proper boundary"]
+    },
+    {
+      "id": "allowlist",
+      "category": "Cyber security operations",
+      "answer": "Allowlist",
+      "aliases": ["Whitelist"],
+      "strict": false,
+      "words": ["Lists exactly what's permitted", "Everything else is blocked by default", "Stricter approach than blocking known bad entries", "Useful in tightly controlled environments", "Nothing gets through unless it's explicitly named", "Default-deny, with specific exceptions granted", "The strict 'only these' approach", "Trust is earned by being named, not assumed", "Permission by explicit inclusion only"]
+    },
+    {
+      "id": "denylist",
+      "category": "Cyber security operations",
+      "answer": "Denylist",
+      "aliases": ["Blacklist"],
+      "strict": false,
+      "words": ["Lists exactly what's blocked", "Everything else is allowed by default", "Easier to maintain than a strict permit-only approach", "Relies on already knowing the threats", "Won't catch something entirely new and unlisted", "Default-allow, with specific exceptions refused", "Blocks the known troublemakers specifically", "Reactive rather than strict by default", "Permission by default, with named exceptions refused"]
+    },
+    {
+      "id": "access-control-list",
+      "category": "Cyber security operations",
+      "answer": "Access control list",
+      "aliases": ["ACL"],
+      "strict": false,
+      "words": ["Specifies exactly who can do what to a resource", "Attached directly to a file, folder or device", "Can grant different rights to different users", "More detailed than a simple on/off permission", "Reviewed regularly to keep permissions accurate", "A detailed permissions rulebook for one specific resource", "Fine-grained rules about who's allowed to do what", "Different people, different rights, all spelled out", "Precise permission rules tied to a specific item"]
+    },
+    {
+      "id": "sandboxing",
+      "category": "Cyber security operations",
+      "answer": "Sandboxing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Runs something in an isolated test space", "Contains any damage to that enclosed space", "Used to safely examine suspicious files", "Nothing inside can affect the real system", "A safe space to test the unknown", "Lets something risky run without real consequences", "Isolated so nothing escapes if it misbehaves", "A contained environment for testing something untrusted", "Quarantined testing before anything gets real access"]
+    },
+    {
+      "id": "device-hardening",
+      "category": "Cyber security operations",
+      "answer": "Device hardening",
+      "aliases": [],
+      "strict": false,
+      "words": ["Reduces something's exposed weaknesses", "Removes unnecessary software and services", "Changes risky default settings", "Shrinks the number of ways in for an attacker", "Ongoing process, not a one-off task", "Tightening a system before it's exposed to risk", "Closes doors that didn't need to be open", "Strips away anything that isn't strictly necessary", "Turns an everyday machine into a harder target"]
+    },
+    {
+      "id": "certificate-authority",
+      "category": "Cyber security operations",
+      "answer": "Certificate authority",
+      "aliases": ["CA"],
+      "strict": false,
+      "words": ["Trusted organisation that vouches for identity online", "Issues proof that a website is genuine", "Browsers trust a known list of these", "Underpins secure connections across the web", "Without trust in these, secure browsing would collapse", "Vouches for a website so your browser doesn't have to guess", "The trusted third party behind secure connections", "Issues the credentials that prove authenticity online", "A recognised issuer of digital proof of identity"]
+    },
+    {
+      "id": "digital-certificate",
+      "category": "Cyber security operations",
+      "answer": "Digital certificate",
+      "aliases": [],
+      "strict": false,
+      "words": ["Proves a website or sender is genuine", "Issued by a recognised trusted organisation", "Contains identity details and a public key", "Expires and needs periodic renewal", "Checked automatically by your browser", "An electronic proof of identity", "What your browser silently checks before trusting a site", "A verified ID card for the online world", "Confirms who you're really connecting with"]
+    },
+    {
+      "id": "public-key",
+      "category": "Cyber security operations",
+      "answer": "Public key",
+      "aliases": [],
+      "strict": false,
+      "words": ["Can be shared with anyone", "Used to lock information, not unlock it", "Works as half of a matched pair", "Safe to publish openly", "Encrypting something anyone can do with this", "Freely given out, unlike its matching counterpart", "Open to the world, by design", "Lets anyone send something only one person can open", "The half of a pair that's meant to be shared openly"]
+    },
+    {
+      "id": "private-key",
+      "category": "Cyber security operations",
+      "answer": "Private key",
+      "aliases": [],
+      "strict": false,
+      "words": ["Must never be shared with anyone", "Used to unlock information, not lock it", "Works as half of a matched pair", "Kept secret by its single owner", "Decrypting something only this can do", "Guarded closely, unlike its matching counterpart", "Secret, by necessity", "The only thing able to open what the matching half locked", "The half of a pair that must stay hidden"]
+    },
+    {
+      "id": "digital-signature",
+      "category": "Cyber security operations",
+      "answer": "Digital signature",
+      "aliases": [],
+      "strict": false,
+      "words": ["Proves a message hasn't been altered", "Confirms who really sent something", "Created using a sender's private credential", "Verified using the matching public credential", "Provides both authenticity and integrity together", "An electronic seal that detects tampering", "Confirms both who sent it and that it's unchanged", "Mathematical proof attached to a message", "The electronic equivalent of a tamper-evident seal"]
+    },
+    {
+      "id": "threat-actor",
+      "category": "Threat intelligence and resilience",
+      "answer": "Threat actor",
+      "aliases": [],
+      "strict": false,
+      "words": ["Whoever is behind an attack", "Could be an individual or an organised group", "Motivations vary from money to ideology", "Understanding one helps predict their next move", "Ranges from a lone individual to a nation state", "The person or group actually responsible", "Who's behind the keyboard matters for defence", "Different types pose very different levels of risk", "The 'who' behind a cyber attack"]
+    },
+    {
+      "id": "attack-surface",
+      "category": "Threat intelligence and resilience",
+      "answer": "Attack surface",
+      "aliases": [],
+      "strict": false,
+      "words": ["Every possible way in for someone hostile", "Grows as more systems and services are added", "Reducing this is a core defensive goal", "Includes software, hardware and even people", "The sum of every exposed weak point", "All the doors and windows, figuratively speaking", "Shrinks when unnecessary access is removed", "Everything exposed that could possibly be targeted", "The full extent of what could be exploited"]
+    },
+    {
+      "id": "exploit",
+      "category": "Threat intelligence and resilience",
+      "answer": "Exploit",
+      "aliases": [],
+      "strict": false,
+      "words": ["Takes advantage of a specific weakness", "Turns a flaw into an actual attack", "Written specifically to target one known issue", "Patching removes the opportunity to use it", "The tool, not the weakness itself", "Where theory becomes a working attack", "Weaponises a known flaw into something usable", "The method that actually abuses a weakness", "Code or technique that abuses a known flaw"]
+    },
+    {
+      "id": "zero-day",
+      "category": "Threat intelligence and resilience",
+      "answer": "Zero-day",
+      "aliases": [],
+      "strict": false,
+      "words": ["Unknown to the people who could fix it", "No patch exists yet when it's first used", "Named for how much warning the defenders had", "Highly valuable to attackers while unfixed", "Discovered and exploited before anyone else knew", "The most dangerous kind of unknown flaw", "Caught defenders completely off guard", "A weakness nobody official knew about yet", "Used before the people responsible even knew it existed"]
+    },
+    {
+      "id": "patch-management",
+      "category": "Threat intelligence and resilience",
+      "answer": "Patch management",
+      "aliases": [],
+      "strict": false,
+      "words": ["Process of applying fixes consistently", "Keeps known weaknesses closed across many devices", "Delayed application leaves systems exposed longer", "Tracks what's been applied and what hasn't", "A routine, ongoing responsibility, not a one-off task", "Making sure known fixes actually get applied everywhere", "Closing known gaps before they're exploited elsewhere", "The unglamorous but essential discipline of staying updated", "Systematic rollout of fixes across an organisation"]
+    },
+    {
+      "id": "security-policy",
+      "category": "Threat intelligence and resilience",
+      "answer": "Security policy",
+      "aliases": [],
+      "strict": false,
+      "words": ["Written rules for protecting an organisation", "Covers acceptable use and expected behaviour", "Sets the standard everyone is expected to follow", "Reviewed and updated periodically", "Forms the foundation for technical controls", "The rulebook behind the technical measures", "What's expected, written down and agreed", "Sets expectations before any technology is even involved", "The documented standard everything else is built on"]
+    },
+    {
+      "id": "physical-security",
+      "category": "Threat intelligence and resilience",
+      "answer": "Physical security",
+      "aliases": [],
+      "strict": false,
+      "words": ["Protects the actual hardware and premises", "Locks, badges and barriers are examples", "Easy to overlook compared to digital protections", "Stops someone simply walking off with equipment", "Works alongside, not instead of, digital protections", "Keeping the real-world side of things locked down", "No amount of software helps if a server walks out the door", "Protects what can be touched, not just accessed remotely", "Tangible, real-world protection rather than digital"]
+    },
+    {
+      "id": "social-engineering",
+      "category": "Threat intelligence and resilience",
+      "answer": "Social engineering",
+      "aliases": [],
+      "strict": false,
+      "words": ["Manipulates people rather than machines", "Exploits trust, urgency or helpfulness", "Umbrella term covering many manipulation tactics", "Often easier than breaking a technical defence", "The human being is the actual target here", "Bypasses firewalls entirely by convincing a person instead", "Tricking people rather than hacking systems", "The weakest link is often human, not technical", "Targets trust and habit rather than code"]
+    },
+    {
+      "id": "exfiltration",
+      "category": "Threat intelligence and resilience",
+      "answer": "Exfiltration",
+      "aliases": [],
+      "strict": false,
+      "words": ["Secretly moving stolen information out", "The 'getting away with it' stage of an attack", "Often disguised as normal network traffic", "A key goal once initial access is gained", "Detecting this stops an attack causing real harm", "Smuggling information quietly out of a network", "The theft isn't complete until this happens", "Sneaking stolen material past the defences, outward bound", "Removing stolen data without being noticed"]
+    },
+    {
+      "id": "recovery-time-objective",
+      "category": "Threat intelligence and resilience",
+      "answer": "Recovery time objective",
+      "aliases": ["RTO"],
+      "strict": false,
+      "words": ["Target for how quickly a service must return", "Set in advance as part of planning", "Shorter means more investment is usually needed", "Measured from the moment of disruption", "Guides how much redundancy is worth building", "The deadline for getting back up and running", "How long is acceptable before it really hurts", "A promise about the maximum acceptable outage", "Defines the acceptable gap before things must be restored"]
+    }
+  ]
+}

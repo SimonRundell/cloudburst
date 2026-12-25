@@ -1,0 +1,719 @@
+{
+  "schemaVersion": 1,
+  "id": "computing-data",
+  "title": "Computing: Web, Databases & Data",
+  "puzzles": [
+    {
+      "id": "html",
+      "category": "Web development",
+      "answer": "HTML",
+      "aliases": [],
+      "strict": false,
+      "words": ["Skeleton of a web page", "Uses tags like <p> and <div>", "Interpreted by every browser", "Not a programming language", "Structures headings and paragraphs", "Works with a separate styling layer", "Markup, not logic", "Hypertext markup language", "The structural layer of a page"]
+    },
+    {
+      "id": "css",
+      "category": "Web development",
+      "answer": "CSS",
+      "aliases": [],
+      "strict": false,
+      "words": ["Controls appearance, not content", "Colours, fonts and spacing", "Selectors target specific elements", "Separate file or inline block", "Makes a page look polished", "Rules cascade from general to specific", "Works alongside structural markup", "Cascading style sheets", "Responsible for layout and style"]
+    },
+    {
+      "id": "javascript",
+      "category": "Web development",
+      "answer": "JavaScript",
+      "aliases": [],
+      "strict": false,
+      "words": ["Runs inside the browser", "Adds interactivity to a page", "Reacts to clicks and typing", "Can change a page after it loads", "Different from a similarly-named language", "Used for client-side logic", "Validates forms before sending", "The scripting language of the web", "Powers dynamic, reactive pages"]
+    },
+    {
+      "id": "dom",
+      "category": "Web development",
+      "answer": "DOM",
+      "aliases": [],
+      "strict": false,
+      "words": ["Tree structure of a page", "Represents every element as a node", "Changed live by scripts", "Not the same as the original markup file", "Browser's in-memory model of a page", "Lets code find and update elements", "Built after the page loads", "Document object model", "What a script actually manipulates"]
+    },
+    {
+      "id": "http",
+      "category": "Web development",
+      "answer": "HTTP",
+      "aliases": [],
+      "strict": false,
+      "words": ["Rules for web communication", "Request and response pattern", "Not encrypted by default", "Used every time a page loads", "Client asks, server answers", "Stateless by design", "Foundation of browsing the web", "Older, unprotected version of a web protocol", "Hypertext transfer protocol"]
+    },
+    {
+      "id": "https",
+      "category": "Web development",
+      "answer": "HTTPS",
+      "aliases": [],
+      "strict": true,
+      "words": ["Encrypted version of a web protocol", "Padlock icon in the browser", "Protects data in transit", "Needs a digital certificate", "Prevents eavesdropping on traffic", "Standard for anything handling passwords", "Trusted by browsers via a third party", "Secure variant of an everyday protocol", "S stands for secure"]
+    },
+    {
+      "id": "url",
+      "category": "Web development",
+      "answer": "URL",
+      "aliases": [],
+      "strict": false,
+      "words": ["Address of a resource", "Includes a scheme and a domain", "Typed into the address bar", "Can include a path and parameters", "Unique location on the web", "Points to exactly one place", "Shortened versions redirect to the full one", "Uniform resource locator", "Every web page has one"]
+    },
+    {
+      "id": "cookie",
+      "category": "Web development",
+      "answer": "Cookie",
+      "aliases": [],
+      "strict": false,
+      "words": ["Small piece of stored data", "Saved by the browser", "Remembers login state", "Used for tracking and preferences", "Sent back on every request to that site", "Can expire after a set time", "Raises privacy questions", "Not a server-side file", "Sweet-sounding, often misunderstood"]
+    },
+    {
+      "id": "responsive-design",
+      "category": "Web development",
+      "answer": "Responsive design",
+      "aliases": [],
+      "strict": false,
+      "words": ["Adapts to screen size", "Looks right on phone and desktop alike", "Uses flexible layouts", "Breakpoints change the arrangement", "No separate mobile site needed", "Media queries adjust the style", "Content reflows rather than shrinking tiny", "Mobile-first thinking", "One website, many screen sizes"]
+    },
+    {
+      "id": "accessibility-web",
+      "category": "Web development",
+      "answer": "Accessibility",
+      "aliases": [],
+      "strict": false,
+      "words": ["Usable by everyone", "Considers disabled users", "Screen readers depend on it", "Colour contrast matters", "Keyboard-only navigation should work", "Alt text describes images", "A legal as well as ethical concern", "Inclusive by design, not an afterthought", "Making digital content usable for all"]
+    },
+    {
+      "id": "database",
+      "category": "Databases",
+      "answer": "Database",
+      "aliases": [],
+      "strict": false,
+      "words": ["Organised collection of data", "Structured for easy retrieval", "More than a single spreadsheet", "Supports searching and filtering", "Holds related information together", "Accessed through software, not directly", "Scales to huge amounts of information", "Underpins most real applications", "Where persistent information actually lives"]
+    },
+    {
+      "id": "dbms",
+      "category": "Databases",
+      "answer": "DBMS",
+      "aliases": [],
+      "strict": false,
+      "words": ["Software that manages stored information", "Controls access and security", "Handles storage behind the scenes", "MySQL, Oracle, SQL Server", "Sits between the records and the user", "Enforces rules on stored data", "Provides tools to query and update", "Database management system", "The engine running underneath"]
+    },
+    {
+      "id": "relational-database",
+      "category": "Databases",
+      "answer": "Relational database",
+      "aliases": [],
+      "strict": false,
+      "words": ["Data stored in linked tables", "Rows and columns", "Connections defined between tables", "Reduces repeated information", "Most common type taught at this level", "Uses a structured query language", "Tables relate through shared values", "Think of linked spreadsheets", "Organised around links between tables"]
+    },
+    {
+      "id": "primary-key",
+      "category": "Databases",
+      "answer": "Primary key",
+      "aliases": [],
+      "strict": false,
+      "words": ["Uniquely identifies each row", "No two rows can share one", "Often an ID number", "Cannot be left blank", "Every table usually has one", "Used to link to other tables", "Guarantees each record is distinct", "The row's unique fingerprint", "One per table, never repeated"]
+    },
+    {
+      "id": "foreign-key",
+      "category": "Databases",
+      "answer": "Foreign key",
+      "aliases": [],
+      "strict": false,
+      "words": ["Points to another table", "Creates the link between tables", "Matches a unique identifier elsewhere", "Enforces valid relationships", "Prevents orphaned records", "Not unique within its own table", "The glue between related tables", "Refers outward, not inward", "Borrowed identifier from another table"]
+    },
+    {
+      "id": "sql",
+      "category": "Databases",
+      "answer": "SQL",
+      "aliases": [],
+      "strict": true,
+      "words": ["Language for talking to a database", "Used to retrieve and change data", "SELECT, INSERT, UPDATE, DELETE", "Not specific to one database brand", "Declarative rather than step-by-step", "Industry-standard query language", "Pronounced 'sequel' by many", "Structured query language", "How you actually ask for data"]
+    },
+    {
+      "id": "select-query",
+      "category": "Databases",
+      "answer": "SELECT query",
+      "aliases": [],
+      "strict": false,
+      "words": ["Retrieves data without changing it", "Starts with a keyword asking for information", "Can filter with a WHERE clause", "Chooses which columns to show", "Most common type of database request", "Returns a result set, not an action", "Read-only by nature", "How you look data up", "The 'ask a question' statement"]
+    },
+    {
+      "id": "join",
+      "category": "Databases",
+      "answer": "JOIN",
+      "aliases": [],
+      "strict": false,
+      "words": ["Combines rows from two tables", "Matches on a shared key", "Lets related tables be queried together", "Without it, tables stay separate", "Several variations exist", "Brings linked information into one result", "Essential for relational databases", "Stitches related data back together", "Pulls connected tables into a single view"]
+    },
+    {
+      "id": "normalisation",
+      "category": "Databases",
+      "answer": "Normalisation",
+      "aliases": [],
+      "strict": false,
+      "words": ["Organises tables to reduce repetition", "Splits data into related tables", "Follows a series of defined forms", "Avoids storing the same fact twice", "Improves data consistency", "Can mean queries need more joins", "A design process, not a one-off fix", "Tidies up a database's structure", "The opposite of one giant, messy table"]
+    },
+    {
+      "id": "index-database",
+      "category": "Databases",
+      "answer": "Index",
+      "aliases": [],
+      "strict": false,
+      "words": ["Speeds up searching", "Built on one or more columns", "Trades storage space for speed", "Like a book's contents page", "Avoids scanning every row", "Slows down writes slightly", "Invisible to the end user", "Makes lookups much faster", "A shortcut built ahead of time"]
+    },
+    {
+      "id": "dataset",
+      "category": "Data analysis",
+      "answer": "Dataset",
+      "aliases": [],
+      "strict": false,
+      "words": ["Collection of related data", "Rows of individual observations", "Can be small or huge", "Starting point for any analysis", "May come from many sources", "Usually needs cleaning before use", "A table's worth of real-world facts", "The raw material of analysis", "What you actually analyse"]
+    },
+    {
+      "id": "data-cleaning",
+      "category": "Data analysis",
+      "answer": "Data cleaning",
+      "aliases": [],
+      "strict": false,
+      "words": ["Fixes inaccurate values", "Removes duplicate entries", "Happens before real analysis begins", "Handles gaps and typos", "Makes results trustworthy", "Often the most time-consuming step", "Tidies up messy real-world records", "Garbage in, garbage out otherwise", "Preparing raw information for use"]
+    },
+    {
+      "id": "data-validation",
+      "category": "Data analysis",
+      "answer": "Data validation",
+      "aliases": [],
+      "strict": false,
+      "words": ["Checks against acceptable rules", "Rejects impossible entries", "Age cannot be -5", "Applied as information is collected", "Different from fixing it afterwards", "A range or format check", "Stops bad entries at the source", "Gatekeeper before storage", "Confirms it's at least plausible"]
+    },
+    {
+      "id": "data-type-conversion",
+      "category": "Data analysis",
+      "answer": "Data type conversion",
+      "aliases": [],
+      "strict": false,
+      "words": ["Changes how a value is represented", "Text turned into a number", "Needed before doing maths on it", "Can lose information if done carelessly", "Common after importing from a file", "Switches between formats", "\"42\" becoming the number 42", "Translates between representations", "Reshaping a value's format"]
+    },
+    {
+      "id": "missing-data",
+      "category": "Data analysis",
+      "answer": "Missing data",
+      "aliases": [],
+      "strict": false,
+      "words": ["Gaps in a set of records", "Blank or null entries", "Can skew an average badly", "Several ways to handle it", "Sometimes filled in, sometimes removed", "A common real-world problem", "Incomplete records", "Something expected but not recorded", "Holes in the collected information"]
+    },
+    {
+      "id": "outlier",
+      "category": "Data analysis",
+      "answer": "Outlier",
+      "aliases": [],
+      "strict": false,
+      "words": ["Unusually extreme value", "Far from the rest of the group", "Can distort an average", "Might be an error, might be real", "Worth investigating before removing", "Stands out on a graph", "The odd one out in a dataset", "A value that doesn't fit the pattern", "Spotted easily on a scatter graph"]
+    },
+    {
+      "id": "mean",
+      "category": "Data analysis",
+      "answer": "Mean",
+      "aliases": [],
+      "strict": false,
+      "words": ["Add them all, divide by how many", "Common type of average", "Pulled by extreme values", "Sensitive to outliers", "Used constantly in everyday statistics", "Not always the most representative figure", "The familiar 'average'", "Total divided by count", "Affected by a single extreme entry"]
+    },
+    {
+      "id": "median",
+      "category": "Data analysis",
+      "answer": "Median",
+      "aliases": [],
+      "strict": false,
+      "words": ["Middle value when ordered", "Resistant to extreme values", "Different from the familiar average", "Found by sorting first", "Even count means averaging the middle two", "Better for skewed data", "Less affected by outliers", "Sits exactly in the centre", "The 'typical' value when extremes mislead"]
+    },
+    {
+      "id": "mode",
+      "category": "Data analysis",
+      "answer": "Mode",
+      "aliases": [],
+      "strict": false,
+      "words": ["Most frequently occurring value", "Can have more than one", "Only measure that works on non-numeric data", "Useful for categorical data", "Simplest average to spot visually", "The most common entry", "Peak of a frequency table", "What appears most often", "The crowd favourite value"]
+    },
+    {
+      "id": "range",
+      "category": "Data analysis",
+      "answer": "Range",
+      "aliases": [],
+      "strict": false,
+      "words": ["Maximum minus minimum", "Measures spread, not centre", "Very sensitive to outliers", "Simplest spread measure", "Quick but crude", "One extreme value can distort it", "Tells you how spread out data is", "Difference between the two extremes", "A rough measure of variability"]
+    },
+    {
+      "id": "bar-chart",
+      "category": "Data visualisation and statistics",
+      "answer": "Bar chart",
+      "aliases": [],
+      "strict": false,
+      "words": ["Compares separate categories", "Rectangles of different lengths", "Gaps between each column", "Height or length shows the value", "Easy to compare at a glance", "Good for non-continuous groups", "One of the most common visuals", "Categories side by side", "Columns, not connected points"]
+    },
+    {
+      "id": "histogram",
+      "category": "Data visualisation and statistics",
+      "answer": "Histogram",
+      "aliases": [],
+      "strict": false,
+      "words": ["Shows a continuous distribution", "Bars touch, unlike a similar chart type", "Groups data into ranges", "Reveals the shape of spread", "Used for grouped numerical data", "No gaps between columns", "Frequency shown by column height", "Shows where most values cluster", "Continuous data grouped into intervals"]
+    },
+    {
+      "id": "line-graph",
+      "category": "Data visualisation and statistics",
+      "answer": "Line graph",
+      "aliases": [],
+      "strict": false,
+      "words": ["Shows change over time", "Points joined in sequence", "Good for trends", "X-axis is usually time", "Rising and falling shown clearly", "Connects data points in order", "Reveals direction of change", "Common for tracking progress", "Trend over a continuous period"]
+    },
+    {
+      "id": "scatter-graph",
+      "category": "Data visualisation and statistics",
+      "answer": "Scatter graph",
+      "aliases": [],
+      "strict": false,
+      "words": ["Shows two variables plotted together", "Each point is one observation", "Reveals a possible relationship", "Dots, not connected lines", "Used to spot patterns between variables", "Can reveal clusters or outliers", "No fixed order to the points", "Relationship between two measurements", "A cloud of individual points"]
+    },
+    {
+      "id": "pie-chart",
+      "category": "Data visualisation and statistics",
+      "answer": "Pie chart",
+      "aliases": [],
+      "strict": false,
+      "words": ["Shows parts of a whole", "Circle divided into slices", "Best with few categories", "Percentages add up to 100", "Each slice is proportional", "Criticised for small differences being hard to see", "Whole-to-part comparison", "A sliced circle of proportions", "Shows share, not amount"]
+    },
+    {
+      "id": "box-plot",
+      "category": "Data visualisation and statistics",
+      "answer": "Box plot",
+      "aliases": [],
+      "strict": false,
+      "words": ["Shows the spread and middle value", "Quartiles marked clearly", "Whiskers show the range", "Reveals outliers as separate dots", "Compares distributions side by side", "More detail than a single average", "Five-number summary visualised", "A compact spread-and-centre diagram", "Good for comparing several groups at once"]
+    },
+    {
+      "id": "correlation",
+      "category": "Data visualisation and statistics",
+      "answer": "Correlation",
+      "aliases": [],
+      "strict": false,
+      "words": ["A relationship between two variables", "Can be positive or negative", "Measured, not just observed", "Shown clearly on a scatter graph", "Strength can vary", "Doesn't prove one thing caused another", "Two things moving together", "Linked, but not necessarily connected", "An association worth investigating further"]
+    },
+    {
+      "id": "causation",
+      "category": "Data visualisation and statistics",
+      "answer": "Causation",
+      "aliases": [],
+      "strict": false,
+      "words": ["One factor actually produces another", "Stronger claim than a simple link", "Needs more evidence than association alone", "Easy to wrongly assume", "Requires ruling out other explanations", "Direct cause and effect", "Needs more than just a pattern to prove", "The 'why', not just the pattern", "A true, provable cause-and-effect relationship"]
+    },
+    {
+      "id": "standard-deviation",
+      "category": "Data visualisation and statistics",
+      "answer": "Standard deviation",
+      "aliases": [],
+      "strict": false,
+      "words": ["Measures how spread out values are", "Low value means data clusters tightly", "Based on distance from the average", "More informative than the simple range", "Common in statistical analysis", "Affected by every value, not just extremes", "A precise measure of spread", "Describes typical distance from the mean", "Shows how consistent a set of values is"]
+    },
+    {
+      "id": "dashboard",
+      "category": "Data visualisation and statistics",
+      "answer": "Dashboard",
+      "aliases": [],
+      "strict": false,
+      "words": ["Several visuals in one place", "Key figures at a glance", "Often updates in real time", "Used by managers for quick decisions", "Combines charts into one view", "Summarises without needing the raw data", "A control-room view of the numbers", "One screen, many metrics", "Built for quick, informed decisions"]
+    },
+    {
+      "id": "primary-data",
+      "category": "Data acquisition and preparation",
+      "answer": "Primary data",
+      "aliases": [],
+      "strict": false,
+      "words": ["Collected first-hand", "Gathered specifically for this purpose", "Surveys and original experiments", "Nobody else has it yet", "More control over what's collected", "Original, not reused", "Fresh information gathered by you", "Direct from the source", "Collected for this exact investigation"]
+    },
+    {
+      "id": "secondary-data",
+      "category": "Data acquisition and preparation",
+      "answer": "Secondary data",
+      "aliases": [],
+      "strict": false,
+      "words": ["Collected by someone else already", "Reused for a new purpose", "Government statistics, published reports", "Cheaper and faster than gathering your own", "May not fit the new need perfectly", "Already existed before this research", "Second-hand, not freshly gathered", "Borrowed rather than original", "Existing information put to new use"]
+    },
+    {
+      "id": "structured-data",
+      "category": "Data acquisition and preparation",
+      "answer": "Structured data",
+      "aliases": [],
+      "strict": false,
+      "words": ["Fits neatly into rows and columns", "Easy to store in a table", "Highly organised format", "Spreadsheets are a good example", "Predictable, consistent fields", "Simple to search and sort", "Organised into a clear, fixed layout", "Tidy by nature", "Fits a predefined format"]
+    },
+    {
+      "id": "unstructured-data",
+      "category": "Data acquisition and preparation",
+      "answer": "Unstructured data",
+      "aliases": [],
+      "strict": false,
+      "words": ["No fixed format", "Photos, videos and free text", "Harder to search and analyse", "Does not fit neatly into a table", "Growing faster than organised information", "Needs extra processing to use", "Freeform by nature", "Resistant to simple rows and columns", "Messy, irregular information"]
+    },
+    {
+      "id": "semi-structured-data",
+      "category": "Data acquisition and preparation",
+      "answer": "Semi-structured data",
+      "aliases": [],
+      "strict": false,
+      "words": ["Some organisation, but not rigid", "Tags or labels without a fixed table shape", "JSON and XML are examples", "In between the two extremes", "Flexible yet still has some order", "Neither fully tidy nor totally freeform", "Partial structure, partial flexibility", "A middle ground format", "Organised loosely rather than strictly"]
+    },
+    {
+      "id": "data-source",
+      "category": "Data acquisition and preparation",
+      "answer": "Data source",
+      "aliases": [],
+      "strict": false,
+      "words": ["Where information originates", "Could be a sensor, form or file", "Feeds into a wider system", "Quality depends on where it begins", "The starting point of a pipeline", "Every analysis begins here", "The origin point", "Where the numbers first come from", "Input point for a system"]
+    },
+    {
+      "id": "data-ingestion",
+      "category": "Data acquisition and preparation",
+      "answer": "Data ingestion",
+      "aliases": [],
+      "strict": false,
+      "words": ["Bringing information into a system", "First step before processing", "Can happen in real time or batches", "Pulls from various origins", "Gateway into a storage system", "Loading raw material in", "The intake stage", "Getting information through the front door", "Collecting it into one place to work with"]
+    },
+    {
+      "id": "data-integration",
+      "category": "Data acquisition and preparation",
+      "answer": "Data integration",
+      "aliases": [],
+      "strict": false,
+      "words": ["Combining information from different places", "Merges separate sources into one view", "Resolves mismatched formats", "Needed when systems don't talk to each other naturally", "Creates a single, unified picture", "Harder when sources disagree on format", "Stitching together scattered information", "One consistent view from many origins", "Bringing separate records together"]
+    },
+    {
+      "id": "data-quality",
+      "category": "Data quality and governance",
+      "answer": "Data quality",
+      "aliases": [],
+      "strict": false,
+      "words": ["How fit for purpose information is", "Measured across several dimensions", "Poor input leads to poor decisions", "Not just about being error-free", "Covers accuracy, completeness and more", "A broad measure of trustworthiness", "Determines how much you can rely on it", "The overall health of your information", "Good decisions depend on this"]
+    },
+    {
+      "id": "accuracy-data",
+      "category": "Data quality and governance",
+      "answer": "Accuracy",
+      "aliases": [],
+      "strict": false,
+      "words": ["How close to the true value", "One dimension of data quality", "Can be correct but incomplete", "Errors reduce this directly", "Checked against a known truth where possible", "Being right, not just present", "Freedom from mistakes", "Correctness of recorded values", "Matching reality"]
+    },
+    {
+      "id": "completeness",
+      "category": "Data quality and governance",
+      "answer": "Completeness",
+      "aliases": [],
+      "strict": false,
+      "words": ["Nothing important is missing", "One dimension of data quality", "Gaps reduce this measure", "Can be accurate but still fall short here", "All required fields filled in", "No blank entries where needed", "The 'nothing left out' measure", "Every expected piece present", "Fully filled in, not partial"]
+    },
+    {
+      "id": "timeliness",
+      "category": "Data quality and governance",
+      "answer": "Timeliness",
+      "aliases": [],
+      "strict": false,
+      "words": ["How up to date information is", "One dimension of data quality", "Stale figures can mislead decisions", "Matters most for fast-changing data", "Freshness of the recorded value", "Old but accurate can still be a problem", "Recency of the information", "Still relevant right now, or not", "Current rather than outdated"]
+    },
+    {
+      "id": "validity",
+      "category": "Data quality and governance",
+      "answer": "Validity",
+      "aliases": [],
+      "strict": false,
+      "words": ["Follows the expected rules and format", "One dimension of data quality", "A date that doesn't exist fails this", "Checked against defined constraints", "Different from simply being accurate", "Conforms to what's allowed", "Fits within sensible boundaries", "Meets the format requirements", "Plausible and properly formed"]
+    },
+    {
+      "id": "uniqueness",
+      "category": "Data quality and governance",
+      "answer": "Uniqueness",
+      "aliases": [],
+      "strict": false,
+      "words": ["No unwanted duplicate records", "One dimension of data quality", "Same customer entered twice is a problem", "Each real-world thing appears once", "Duplicates inflate totals incorrectly", "Distinct, not repeated", "One record per real entity", "Avoiding accidental repeats", "Each thing counted only once"]
+    },
+    {
+      "id": "data-lineage",
+      "category": "Data quality and governance",
+      "answer": "Data lineage",
+      "aliases": [],
+      "strict": false,
+      "words": ["Traces where information has been", "Shows its journey through a system", "Helps explain how a figure was produced", "Useful when something looks wrong", "A record of origin and transformations", "Follows the trail back to the source", "The history behind a number", "Where it came from and how it changed", "A paper trail for information"]
+    },
+    {
+      "id": "data-dictionary",
+      "category": "Data quality and governance",
+      "answer": "Data dictionary",
+      "aliases": [],
+      "strict": false,
+      "words": ["Explains what each field means", "Reference for a set of records' structure", "Lists field names, types and descriptions", "Keeps everyone using the same definitions", "Prevents confusion between teams", "A glossary for one particular table", "Documents the meaning behind the columns", "The rulebook for a table's fields", "What each piece of stored information represents"]
+    },
+    {
+      "id": "data-governance",
+      "category": "Data quality and governance",
+      "answer": "Data governance",
+      "aliases": [],
+      "strict": false,
+      "words": ["Rules for managing information responsibly", "Decides who can access what", "Covers accuracy, security and compliance together", "Assigns ownership and accountability", "A policy-level approach to information", "Oversight across an entire organisation", "The management framework around information", "Who's responsible for which records", "Organisation-wide stewardship of information"]
+    },
+    {
+      "id": "entity",
+      "category": "Data modelling and databases advanced",
+      "answer": "Entity",
+      "aliases": [],
+      "strict": false,
+      "words": ["A distinct thing to be stored about", "Becomes a table in a database", "Customer, Order, Product are examples", "Has defined attributes", "The 'what' being modelled", "A real-world object represented in data", "Building block of a data model", "Something a system needs to remember", "A named 'thing' with its own attributes"]
+    },
+    {
+      "id": "relationship-erd",
+      "category": "Data modelling and databases advanced",
+      "answer": "Relationship",
+      "aliases": [],
+      "strict": false,
+      "words": ["Connection between two things being modelled", "Shown as a line on a diagram", "Can be one-to-many or many-to-many", "Represented using foreign keys", "Links entities together meaningfully", "Describes how two things interact", "The 'how they connect' part of a model", "Defines how records relate", "A link, not a thing itself"]
+    },
+    {
+      "id": "erd",
+      "category": "Data modelling and databases advanced",
+      "answer": "ERD",
+      "aliases": [],
+      "strict": false,
+      "words": ["Diagram of things and their links", "Used before building a database", "Shows structure without any real data", "Boxes for things, lines for links", "Planning tool for database design", "Visual blueprint of a data model", "Entity relationship diagram", "Maps out the database before it exists", "A database's structure, drawn out"]
+    },
+    {
+      "id": "cardinality",
+      "category": "Data modelling and databases advanced",
+      "answer": "Cardinality",
+      "aliases": [],
+      "strict": false,
+      "words": ["Describes how many of one thing relate to another", "One-to-one, one-to-many, many-to-many", "Shown with symbols on a diagram", "Defines the nature of a connection", "Crucial for correct database design", "Numbers behind a relationship", "How many on each side of a link", "The 'how many' of a relationship", "Shapes how tables should be linked"]
+    },
+    {
+      "id": "schema",
+      "category": "Data modelling and databases advanced",
+      "answer": "Schema",
+      "aliases": [],
+      "strict": false,
+      "words": ["Blueprint of a database's structure", "Defines tables, fields and types", "Created before any real data exists", "The database's overall design", "Describes shape, not content", "A map of what the database looks like", "Structure without the actual records", "The plan a database follows", "Defines the shape everything must fit"]
+    },
+    {
+      "id": "view-database",
+      "category": "Data modelling and databases advanced",
+      "answer": "View",
+      "aliases": [],
+      "strict": false,
+      "words": ["A saved, reusable query result", "Looks like a table, isn't stored separately", "Simplifies complex queries for users", "Can restrict what someone sees", "Built from one or more underlying tables", "Updates automatically as the data changes", "A window onto the real tables", "Virtual table based on a query", "Presents data without duplicating it"]
+    },
+    {
+      "id": "stored-procedure",
+      "category": "Data modelling and databases advanced",
+      "answer": "Stored procedure",
+      "aliases": [],
+      "strict": false,
+      "words": ["Reusable block of database logic", "Saved inside the database itself", "Called rather than rewritten each time", "Can accept parameters", "Runs on the database server directly", "Keeps logic close to the data", "Pre-written routine for common tasks", "Database-side reusable code", "Business logic that lives with the data"]
+    },
+    {
+      "id": "transaction-database",
+      "category": "Data modelling and databases advanced",
+      "answer": "Transaction",
+      "aliases": [],
+      "strict": false,
+      "words": ["A group of actions treated as one unit", "All succeed or all fail together", "Protects against partial updates", "Used for things like bank transfers", "Can be rolled back if something fails", "Ensures consistency during multi-step changes", "All-or-nothing database operation", "Keeps data correct even if something goes wrong midway", "A safe bundle of related changes"]
+    },
+    {
+      "id": "cell-reference",
+      "category": "Spreadsheet and business intelligence",
+      "answer": "Cell reference",
+      "aliases": [],
+      "strict": false,
+      "words": ["Identifies a specific spot in a sheet", "Column letter plus row number", "B3, C12, A1", "Used inside formulas", "Points to a value, not a copy of it", "Changes meaning depending on type", "Shorthand address within a grid", "Lets a formula use another spot's value", "The 'coordinates' of a spreadsheet"]
+    },
+    {
+      "id": "formula",
+      "category": "Spreadsheet and business intelligence",
+      "answer": "Formula",
+      "aliases": [],
+      "strict": false,
+      "words": ["Starts with an equals sign", "Calculates a result automatically", "=A1+A2", "Updates when inputs change", "Can reference other cells", "Turns raw numbers into useful answers", "The engine behind spreadsheet maths", "Written once, recalculated constantly", "Instructions for a calculation"]
+    },
+    {
+      "id": "absolute-reference",
+      "category": "Spreadsheet and business intelligence",
+      "answer": "Absolute reference",
+      "aliases": [],
+      "strict": false,
+      "words": ["Stays fixed when copied", "Uses dollar signs", "$A$1", "Doesn't shift with the formula", "Useful for a fixed constant like a tax rate", "Locked row and column", "Stops a cell address from changing", "Pinned in place, unlike its counterpart", "Copy it anywhere, it still points the same way"]
+    },
+    {
+      "id": "relative-reference",
+      "category": "Spreadsheet and business intelligence",
+      "answer": "Relative reference",
+      "aliases": [],
+      "strict": false,
+      "words": ["Shifts when copied elsewhere", "Default behaviour in most spreadsheets", "Adjusts based on its new position", "A1 becomes B1 when copied across", "Flexible, changes with context", "Good for repeating a pattern down a column", "Moves with the formula", "The usual, unlocked kind", "Automatically updates position when copied"]
+    },
+    {
+      "id": "pivot-table",
+      "category": "Spreadsheet and business intelligence",
+      "answer": "Pivot table",
+      "aliases": [],
+      "strict": false,
+      "words": ["Summarises large amounts of data", "Drag and drop fields to rearrange", "Groups and totals automatically", "Turns rows of raw data into a summary", "No formulas needed to build it", "Great for spotting patterns quickly", "Reorganises data without changing the source", "Interactive summary tool", "Built from raw rows into a tidy summary"]
+    },
+    {
+      "id": "conditional-formatting",
+      "category": "Spreadsheet and business intelligence",
+      "answer": "Conditional formatting",
+      "aliases": [],
+      "strict": false,
+      "words": ["Changes appearance based on a rule", "Highlights values automatically", "Red for negative numbers", "Makes patterns visible at a glance", "Rule-based colouring or styling", "Updates as the data changes", "Visual flag for values meeting a condition", "Styling that reacts to the numbers", "Draws the eye to what matters"]
+    },
+    {
+      "id": "lookup",
+      "category": "Spreadsheet and business intelligence",
+      "answer": "Lookup",
+      "aliases": [],
+      "strict": false,
+      "words": ["Finds a matching value elsewhere", "Searches a reference table", "A common spreadsheet function family", "Returns a related piece of information", "Avoids manually searching a long list", "Matches on a shared value", "Pulls back an answer from another range", "Cross-references automatically", "Finds and retrieves, rather than calculates"]
+    },
+    {
+      "id": "kpi",
+      "category": "Spreadsheet and business intelligence",
+      "answer": "KPI",
+      "aliases": [],
+      "strict": false,
+      "words": ["A measurable sign of success", "Tracked over time against a target", "Specific to a business goal", "Key performance indicator", "Chosen to reflect what matters most", "Reported regularly to decision makers", "A number leaders actually watch", "Boils performance down to a figure", "The metric that tells you if you're winning"]
+    },
+    {
+      "id": "business-intelligence",
+      "category": "Spreadsheet and business intelligence",
+      "answer": "Business intelligence",
+      "aliases": [],
+      "strict": false,
+      "words": ["Turns raw data into decisions", "Combines reporting, dashboards and analysis", "Helps leaders see trends clearly", "Supports strategic choices", "Often built around a central dashboard", "Converts numbers into insight", "The analysis layer above raw data", "Decision support built on data", "Making sense of data for better choices"]
+    },
+    {
+      "id": "primary-research",
+      "category": "Research and communication",
+      "answer": "Primary research",
+      "aliases": [],
+      "strict": false,
+      "words": ["First-hand information gathering", "Surveys, interviews, experiments", "Designed around a specific question", "No one else has collected it yet", "Time-consuming but highly targeted", "Original investigation", "Collected directly for the purpose at hand", "Fresh evidence, gathered yourself", "Hands-on data collection"]
+    },
+    {
+      "id": "secondary-research",
+      "category": "Research and communication",
+      "answer": "Secondary research",
+      "aliases": [],
+      "strict": false,
+      "words": ["Uses existing published information", "Reports, articles, past studies", "Faster and cheaper than starting from scratch", "Risk that it doesn't quite fit your question", "Reviewing what's already out there", "Building on other people's findings", "Desk-based investigation", "Relies on work already done", "Borrowing existing findings"]
+    },
+    {
+      "id": "sampling",
+      "category": "Research and communication",
+      "answer": "Sampling",
+      "aliases": [],
+      "strict": false,
+      "words": ["Choosing a smaller group to represent a larger one", "Saves time compared to asking everyone", "Must be chosen carefully to be fair", "Can introduce bias if done poorly", "Random or targeted selection", "A slice meant to reflect the whole", "Not the whole population, just part of it", "Representative subset, not everyone", "A manageable stand-in for the full group"]
+    },
+    {
+      "id": "bias-research",
+      "category": "Research and communication",
+      "answer": "Bias",
+      "aliases": [],
+      "strict": false,
+      "words": ["Skews results unfairly", "Can come from the question wording", "Or from who was asked", "Undermines trustworthy conclusions", "Not always intentional", "A systematic lean in one direction", "Something researchers try hard to avoid", "Distorts findings away from the truth", "An unfair tilt in the results"]
+    },
+    {
+      "id": "reliability-research",
+      "category": "Research and communication",
+      "answer": "Reliability",
+      "aliases": [],
+      "strict": false,
+      "words": ["Would you get the same result again?", "Consistency of a method", "Repeating the test should repeat the outcome", "Different from being correct", "A shaky method undermines this", "Dependable, repeatable results", "Trustworthy through consistency", "Same conditions, same answer", "Consistency you can count on"]
+    },
+    {
+      "id": "citation",
+      "category": "Research and communication",
+      "answer": "Citation",
+      "aliases": [],
+      "strict": false,
+      "words": ["Credits where information came from", "Avoids presenting others' work as your own", "Found in a reference list", "Lets readers check your sources", "Required in academic and professional writing", "Points back to the original source", "Gives proper credit", "The paper trail for a claim", "Acknowledging where an idea originated"]
+    },
+    {
+      "id": "data-storytelling",
+      "category": "Research and communication",
+      "answer": "Data storytelling",
+      "aliases": [],
+      "strict": false,
+      "words": ["Presents findings as a clear narrative", "More than just showing numbers", "Chooses visuals to support a point", "Makes figures memorable and persuasive", "Builds a case, not just a chart", "Turns analysis into something people act on", "Communicating insight, not just output", "Numbers with a point to make", "Making information mean something to an audience"]
+    },
+    {
+      "id": "executive-summary",
+      "category": "Research and communication",
+      "answer": "Executive summary",
+      "aliases": [],
+      "strict": false,
+      "words": ["Short overview at the start of a report", "Written for busy decision makers", "Covers the key points only", "Usually written last, read first", "No need to read everything after this", "Done properly, saves everyone time", "Condensed version of the full findings", "A snapshot of the whole report", "Gets the main message across quickly"]
+    },
+    {
+      "id": "stakeholder-communication",
+      "category": "Research and communication",
+      "answer": "Stakeholder communication",
+      "aliases": [],
+      "strict": false,
+      "words": ["Keeping interested parties informed", "Tailored to the audience's needs", "Builds trust in a project", "Can be formal reports or quick updates", "Manages expectations throughout a project", "Different groups need different detail levels", "Keeps everyone with an interest in the loop", "Two-way, not just one update", "Sharing progress with those who care about it"]
+    },
+    {
+      "id": "vector-path",
+      "category": "Graphics, media and content",
+      "answer": "Vector path",
+      "aliases": [],
+      "strict": false,
+      "words": ["Made of points and lines, not pixels", "Scales without losing quality", "Used for logos and icons", "Defined mathematically", "Stays sharp at any size", "Resizable without blur", "Shapes described by coordinates", "Built from anchor points", "Smooth at any zoom level"]
+    },
+    {
+      "id": "layer",
+      "category": "Graphics, media and content",
+      "answer": "Layer",
+      "aliases": [],
+      "strict": false,
+      "words": ["Stacked, separate editable parts", "Can be hidden or reordered", "Changes to one don't affect the others", "Common in image and video editing", "Built up like sheets of acetate", "Keeps elements independent while editing", "Stacked transparency sheets", "Each piece kept separate until flattened", "Non-destructive way to combine elements"]
+    },
+    {
+      "id": "transparency-graphics",
+      "category": "Graphics, media and content",
+      "answer": "Transparency",
+      "aliases": [],
+      "strict": false,
+      "words": ["How much you can see through something", "Measured as an opacity value", "Lets a background show through", "Used for overlays and watermarks", "Zero means invisible, full means solid", "Controls how see-through an element is", "Alpha channel controls this", "See-through to varying degrees", "From fully solid to fully invisible"]
+    },
+    {
+      "id": "aspect-ratio",
+      "category": "Graphics, media and content",
+      "answer": "Aspect ratio",
+      "aliases": [],
+      "strict": false,
+      "words": ["Relationship between width and height", "16:9, 4:3, 1:1", "Changing it can distort an image", "Matters for screens and video", "Keeps proportions consistent when resizing", "Describes a shape, not a size", "Same shape, any size", "Width-to-height proportion", "Determines whether something looks stretched"]
+    },
+    {
+      "id": "cropping",
+      "category": "Graphics, media and content",
+      "answer": "Cropping",
+      "aliases": [],
+      "strict": false,
+      "words": ["Cutting away unwanted edges", "Focuses attention on what matters", "Changes composition, not quality inside the kept area", "Removes, doesn't distort", "Common first edit on a photo", "Trims the frame", "Keeps only the useful part", "A rectangle selected and the rest discarded", "Tightening the frame around the subject"]
+    },
+    {
+      "id": "anti-aliasing",
+      "category": "Graphics, media and content",
+      "answer": "Anti-aliasing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Smooths jagged edges", "Blends pixel colours at a boundary", "Makes diagonal lines look less blocky", "A rendering technique, not an editing choice alone", "Trades a little sharpness for smoothness", "Softens the stair-step effect on curves", "Makes curves look less pixelated", "Blurs the boundary just enough to look smooth", "The fix for jagged diagonal lines"]
+    }
+  ]
+}

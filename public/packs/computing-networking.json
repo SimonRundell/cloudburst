@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "id": "computing-networking",
+  "title": "Computing: Networking",
+  "puzzles": [
+    {
+      "id": "lan",
+      "category": "Networking concepts",
+      "answer": "LAN",
+      "aliases": [],
+      "strict": false,
+      "words": ["Confined to one site", "Covers a home, school or office", "Usually owned by one organisation", "High speed over short distances", "Devices wired or on the same Wi-Fi", "Smallest common network type taught", "Local area network", "One building or campus", "Everything connected close together"]
+    },
+    {
+      "id": "wan",
+      "category": "Networking concepts",
+      "answer": "WAN",
+      "aliases": [],
+      "strict": false,
+      "words": ["Spans a large geographic area", "Connects separate sites together", "The internet is the biggest example", "Often relies on third-party infrastructure", "Slower than a local network typically", "Wide area network", "Links networks across cities or countries", "Crosses distances a cable alone can't easily cover", "Multiple local networks joined together"]
+    },
+    {
+      "id": "wlan",
+      "category": "Networking concepts",
+      "answer": "WLAN",
+      "aliases": [],
+      "strict": false,
+      "words": ["Wireless version of a local network", "Uses radio signals instead of cables", "Devices connect via an access point", "Convenient but more exposed to interference", "Needs a password to join safely", "Signal weakens with distance and walls", "Wireless local area network", "The Wi-Fi network at home", "No physical cable needed to join"]
+    },
+    {
+      "id": "pan",
+      "category": "Networking concepts",
+      "answer": "PAN",
+      "aliases": [],
+      "strict": false,
+      "words": ["Very short range connections", "Centred on one person's devices", "Bluetooth is a common example", "Phone to headphones, watch to phone", "Smallest scale of network", "Personal area network", "Usually just a few metres", "Connects your own gadgets together", "One person's bubble of devices"]
+    },
+    {
+      "id": "topology",
+      "category": "Networking concepts",
+      "answer": "Topology",
+      "aliases": [],
+      "strict": false,
+      "words": ["The shape of a network", "Star, bus and mesh are examples", "Affects reliability if one device fails", "Shown as a diagram of connections", "Influences cost and cabling needed", "How devices are physically or logically arranged", "The layout, not the equipment itself", "Different shapes suit different needs", "The wiring pattern behind a network"]
+    },
+    {
+      "id": "bandwidth",
+      "category": "Networking concepts",
+      "answer": "Bandwidth",
+      "aliases": [],
+      "strict": false,
+      "words": ["Maximum data capacity of a connection", "Measured in bits per second", "Wider means more can flow at once", "Advertised by internet providers", "A ceiling, not a guaranteed speed", "Think of it as pipe width", "More capacity for data to travel through", "Shared between everyone using the connection", "How much can be carried, not how fast each bit arrives"]
+    },
+    {
+      "id": "latency",
+      "category": "Networking concepts",
+      "answer": "Latency",
+      "aliases": [],
+      "strict": false,
+      "words": ["Delay before data arrives", "Measured in milliseconds", "Noticeable in online gaming", "Distance and hops both add to it", "Low is better for real-time use", "The 'lag' players complain about", "Time taken, not amount carried", "A round trip takes time to complete", "How long a signal takes to get there"]
+    },
+    {
+      "id": "throughput",
+      "category": "Networking concepts",
+      "answer": "Throughput",
+      "aliases": [],
+      "strict": false,
+      "words": ["Actual data transferred in practice", "Often lower than the advertised maximum", "Affected by congestion and interference", "What you really get, not what's promised", "Measured over a real period of use", "The real-world result, not the theoretical limit", "Can vary depending on network conditions", "Everyday performance you actually experience", "The true rate once reality gets involved"]
+    },
+    {
+      "id": "packet",
+      "category": "Networking concepts",
+      "answer": "Packet",
+      "aliases": [],
+      "strict": false,
+      "words": ["Small chunk of data sent over a network", "Has a header and a payload", "Reassembled in the right order at the other end", "Can take different routes to the same destination", "Data broken up before sending", "Travels independently across a network", "The basic unit a network actually moves", "Numbered so it can be put back together", "A fragment of a bigger message"]
+    },
+    {
+      "id": "protocol",
+      "category": "Networking concepts",
+      "answer": "Protocol",
+      "aliases": [],
+      "strict": false,
+      "words": ["Agreed set of rules for communication", "Lets different devices understand each other", "Defines format, timing and error handling", "Without it, devices couldn't interoperate", "A shared language for machines", "Examples include ones for web and email traffic", "Standardised so anyone can build compatible devices", "The rulebook two systems both follow", "Agreed conventions, not just good manners"]
+    },
+    {
+      "id": "switch",
+      "category": "Network hardware",
+      "answer": "Switch",
+      "aliases": [],
+      "strict": false,
+      "words": ["Connects devices within one network", "Sends data only to the intended recipient", "Learns device addresses over time", "More efficient than an older, simpler device", "Central box in a wired office network", "Reduces unnecessary traffic compared to broadcasting to everyone", "Multiple ports for wired devices", "Directs traffic intelligently, not blindly", "The smart hub of a wired network"]
+    },
+    {
+      "id": "hub",
+      "category": "Network hardware",
+      "answer": "Hub",
+      "aliases": [],
+      "strict": false,
+      "words": ["Connects devices within one network", "Sends every message to every port", "Simpler and older than its smarter replacement", "No awareness of which device needs what", "Causes unnecessary network traffic", "Broadcasts rather than directs", "Largely replaced in modern networks", "Dumb, not selective", "Everyone hears everything, whether they need it or not"]
+    },
+    {
+      "id": "router",
+      "category": "Network hardware",
+      "answer": "Router",
+      "aliases": [],
+      "strict": false,
+      "words": ["Connects separate networks together", "Directs traffic between a home and the internet", "Chooses the best path for data", "Assigns addresses to devices on a local network", "Sits at the edge of a local network", "Usually combined with other hardware at home", "Decides where data needs to go next", "The gateway to everywhere else", "Joins your network to the wider world"]
+    },
+    {
+      "id": "modem",
+      "category": "Network hardware",
+      "answer": "Modem",
+      "aliases": [],
+      "strict": false,
+      "words": ["Converts signals for a connection type", "Links a home network to an internet provider", "Translates between formats used indoors and outdoors", "Often combined with a router in one box", "Needed for broadband and some older connections", "Short for a pairing of two technical processes", "The bridge to your internet provider's line", "Turns incoming signals into something usable", "Sits between your network and the outside line"]
+    },
+    {
+      "id": "access-point",
+      "category": "Network hardware",
+      "answer": "Access point",
+      "aliases": [],
+      "strict": false,
+      "words": ["Creates a wireless network", "Extends coverage from a wired connection", "What devices connect to for Wi-Fi", "Can cover a large building with several of them", "Broadcasts a network name", "Bridges wireless devices into a wired network", "Turns a cable connection into a wireless one", "The thing phones and laptops actually join", "Where wireless devices get onto the network"]
+    },
+    {
+      "id": "repeater",
+      "category": "Network hardware",
+      "answer": "Repeater",
+      "aliases": [],
+      "strict": false,
+      "words": ["Boosts a weakening signal", "Extends the reach of a network", "Placed partway along a long cable or wireless range", "Doesn't change the content, just strengthens it", "Useful in large buildings with dead spots", "Picks up and retransmits", "Fixes range, not speed", "Keeps a signal alive over distance", "A signal booster for a network"]
+    },
+    {
+      "id": "bridge",
+      "category": "Network hardware",
+      "answer": "Bridge",
+      "aliases": [],
+      "strict": false,
+      "words": ["Joins two separate network segments", "Filters traffic between the two sides", "Makes two networks behave as one", "Reduces unnecessary traffic crossing over", "Operates at a lower level than a full connector of networks", "Connects without fully merging configurations", "Less common today than other hardware", "Links, but keeps some separation", "A connector between two distinct segments"]
+    },
+    {
+      "id": "nic",
+      "category": "Network hardware",
+      "answer": "NIC",
+      "aliases": [],
+      "strict": false,
+      "words": ["Lets a device join a network at all", "Has its own unique hardware address", "Built into most modern devices", "Can be wired or wireless", "Without one, no connection is possible", "The physical connection point inside a device", "Network interface card", "Every networked device needs one", "The part that actually talks to the network"]
+    },
+    {
+      "id": "patch-panel",
+      "category": "Network hardware",
+      "answer": "Patch panel",
+      "aliases": [],
+      "strict": false,
+      "words": ["Organises many cable connections neatly", "Found in server rooms and comms cabinets", "Cables terminate here before going further", "Makes rewiring simple without touching wall cabling", "A row of labelled ports", "Short leads connect it onward to equipment", "Keeps structured wiring tidy and manageable", "The tidy middleman in a cabling system", "Where the building's fixed wiring ends"]
+    },
+    {
+      "id": "load-balancer",
+      "category": "Network hardware",
+      "answer": "Load balancer",
+      "aliases": [],
+      "strict": false,
+      "words": ["Spreads demand across several servers", "Prevents one machine being overwhelmed", "Keeps a busy website responsive", "Redirects requests to whichever server has spare capacity", "Improves reliability as well as speed", "Spreads requests fairly", "Important for large-scale websites", "Stops a single point from buckling under traffic", "Distributes incoming requests intelligently"]
+    },
+    {
+      "id": "ip-address",
+      "category": "Network addressing and protocols",
+      "answer": "IP address",
+      "aliases": [],
+      "strict": false,
+      "words": ["Identifies a device on a network", "Can change each time you connect", "192.168.1.5 style format", "Assigned automatically in most homes", "Needed to route data correctly", "Two common versions in use today", "A numeric location, not a name", "Every connected device needs one", "The 'postal location' a message is sent to"]
+    },
+    {
+      "id": "mac-address",
+      "category": "Network addressing and protocols",
+      "answer": "MAC address",
+      "aliases": [],
+      "strict": false,
+      "words": ["Built into the hardware itself", "Does not normally change", "Six pairs of characters", "Unique to every network card ever made", "Used for local delivery, not global routing", "Physical identifier, not a logical one", "Set by the manufacturer", "A permanent hardware fingerprint", "Fixed, unlike its changeable logical counterpart"]
+    },
+    {
+      "id": "subnet-mask",
+      "category": "Network addressing and protocols",
+      "answer": "Subnet mask",
+      "aliases": [],
+      "strict": false,
+      "words": ["Splits an address into network and device parts", "Works alongside every device address", "255.255.255.0 is a common example", "Defines how big a local network is", "Helps a device know what's local and what isn't", "Used in every basic network configuration", "Determines the size of a network segment", "Not an address itself, but a filter for one", "Shapes how addresses get grouped together"]
+    },
+    {
+      "id": "default-gateway",
+      "category": "Network addressing and protocols",
+      "answer": "Default gateway",
+      "aliases": [],
+      "strict": false,
+      "words": ["Exit point to other networks", "Usually the router's own address", "Used when the destination isn't local", "Every device configuration needs one for internet access", "The 'way out' of a local network", "Traffic heading elsewhere passes through here first", "Set automatically on most home networks", "Without it, outside traffic has nowhere to go", "The door out of your local network"]
+    },
+    {
+      "id": "dhcp",
+      "category": "Network addressing and protocols",
+      "answer": "DHCP",
+      "aliases": [],
+      "strict": true,
+      "words": ["Hands out addresses automatically", "Saves manually configuring every device", "Leases an address for a period of time", "Runs on a router or a server", "Why your phone 'just works' on new Wi-Fi", "Avoids two devices clashing by accident", "Dynamic host configuration protocol", "Assigns settings without any manual typing", "The automatic address-giver of a network"]
+    },
+    {
+      "id": "dns",
+      "category": "Network addressing and protocols",
+      "answer": "DNS",
+      "aliases": [],
+      "strict": true,
+      "words": ["Turns names into numbers", "Looks up a website's real address", "Without it, you'd need to remember numbers", "Works like a phone book for the internet", "Queried every time you type a web address", "Domain name system", "The internet's lookup service", "Converts something memorable into something routable", "Why you don't need to remember long numeric addresses"]
+    },
+    {
+      "id": "tcp",
+      "category": "Network addressing and protocols",
+      "answer": "TCP",
+      "aliases": [],
+      "strict": true,
+      "words": ["Guarantees delivery and correct order", "Confirms receipt of each piece", "Resends anything that goes missing", "Slower but more reliable", "Used for web pages and file transfers", "Transmission control protocol", "Reliability over raw speed", "Checks everything arrived intact", "The careful, double-checking delivery method"]
+    },
+    {
+      "id": "udp",
+      "category": "Network addressing and protocols",
+      "answer": "UDP",
+      "aliases": [],
+      "strict": true,
+      "words": ["No guarantee of delivery", "Faster but less reliable", "Used for live video and gaming", "Doesn't wait to confirm receipt", "Missing pieces are simply skipped", "Prioritises speed over certainty", "User datagram protocol", "Fire it and move on", "The quick, no-confirmation delivery method"]
+    },
+    {
+      "id": "arp",
+      "category": "Network addressing and protocols",
+      "answer": "ARP",
+      "aliases": [],
+      "strict": true,
+      "words": ["Finds a hardware identifier from a network address", "Works only within a local network", "Builds a short-term lookup table", "Asks 'who has this address?' on the network", "Bridges two different addressing systems", "Address resolution protocol", "Needed before local delivery can happen", "Matches a logical address to a physical one", "Translates between two addressing layers"]
+    },
+    {
+      "id": "icmp",
+      "category": "Network addressing and protocols",
+      "answer": "ICMP",
+      "aliases": [],
+      "strict": true,
+      "words": ["Carries diagnostic and error messages", "Used by a common connectivity test tool", "Reports when a destination is unreachable", "Not used to carry ordinary data", "Helps diagnose network problems", "Internet control message protocol", "What 'ping' actually relies on", "The network's way of saying something went wrong", "Used for testing and troubleshooting connections"]
+    },
+    {
+      "id": "vpn",
+      "category": "Network security and services",
+      "answer": "VPN",
+      "aliases": [],
+      "strict": false,
+      "words": ["Creates a private tunnel over a public network", "Encrypts traffic between two points", "Hides your real location from websites", "Often used for remote working securely", "Makes a public connection behave like a private one", "Routes traffic through another location first", "Protects data on untrusted networks like public Wi-Fi", "Virtual private network", "A secure tunnel through an otherwise open network"]
+    },
+    {
+      "id": "proxy-server",
+      "category": "Network security and services",
+      "answer": "Proxy server",
+      "aliases": [],
+      "strict": false,
+      "words": ["Sits between a user and the internet", "Can filter or log requests", "Hides the real requester's address", "Used for content filtering in schools", "Forwards requests on someone's behalf", "Can cache popular content for speed", "An intermediary stop for web traffic", "Middleman between client and destination", "Requests go through it before reaching the real target"]
+    },
+    {
+      "id": "dmz",
+      "category": "Network security and services",
+      "answer": "DMZ",
+      "aliases": [],
+      "strict": false,
+      "words": ["A buffer zone between networks", "Hosts services the public needs to reach", "Keeps external traffic away from the internal network", "Named after a military concept", "Common home for a public web server", "Separates risky exposure from internal systems", "Demilitarized zone", "Exposed, but isolated from the sensitive core", "A protective middle ground for public-facing systems"]
+    },
+    {
+      "id": "nat",
+      "category": "Network security and services",
+      "answer": "NAT",
+      "aliases": [],
+      "strict": true,
+      "words": ["Lets many devices share one public address", "Hides internal addressing from the outside", "Translates between internal and external addressing", "Common on home routers", "Conserves a limited supply of public addresses", "Adds a layer of obscurity as a side effect", "Network address translation", "Many devices, one visible face to the world", "Masks the real internal layout from outsiders"]
+    },
+    {
+      "id": "port-networking",
+      "category": "Network security and services",
+      "answer": "Port",
+      "aliases": [],
+      "strict": false,
+      "words": ["Numbered channel for a specific service", "Paired with an address to reach an application", "Web traffic typically uses one well-known number", "Can be opened or closed by a firewall", "Thousands available, most unused", "Identifies which service should handle the traffic", "Lets one device run many services at once", "The 'door number' alongside a building's address", "Specifies which application a message is for"]
+    },
+    {
+      "id": "ssh",
+      "category": "Network security and services",
+      "answer": "SSH",
+      "aliases": [],
+      "strict": true,
+      "words": ["Secure remote access to another computer", "Encrypted command-line connection", "Replaced an older, unprotected equivalent", "Common for managing servers remotely", "Uses keys or a password to authenticate", "Keeps remote sessions private from eavesdroppers", "Secure shell", "A safe way to control a distant machine", "Remote control, properly encrypted"]
+    },
+    {
+      "id": "ftp",
+      "category": "Network security and services",
+      "answer": "FTP",
+      "aliases": [],
+      "strict": true,
+      "words": ["Moves files between computers", "One of the oldest internet protocols still used", "Not encrypted by default", "Has a safer, protected version", "Used for uploading website content historically", "Separate channels for commands and data", "File transfer protocol", "Built specifically for sending files, not browsing", "A dedicated protocol for file uploads and downloads"]
+    },
+    {
+      "id": "sftp",
+      "category": "Network security and services",
+      "answer": "SFTP",
+      "aliases": [],
+      "strict": true,
+      "words": ["Encrypted way to move files", "Protected version of an older file transfer method", "Travels over a secure remote-access channel", "Prevents files being intercepted in transit", "Preferred for anything sensitive", "Same purpose, added protection", "Secure file transfer protocol", "Keeps uploads and downloads private", "The safer sibling of an unprotected file transfer standard"]
+    },
+    {
+      "id": "tls",
+      "category": "Network security and services",
+      "answer": "TLS",
+      "aliases": [],
+      "strict": true,
+      "words": ["Encrypts traffic between browser and server", "Behind the padlock icon", "Successor to an older encryption standard", "Protects passwords and card details in transit", "Confirms you're talking to the real website", "Works quietly in the background of secure browsing", "Transport layer security", "Makes a secure web connection possible", "The encryption underneath a secure website"]
+    },
+    {
+      "id": "qos",
+      "category": "Network security and services",
+      "answer": "QoS",
+      "aliases": [],
+      "strict": false,
+      "words": ["Prioritises certain traffic over other traffic", "Keeps video calls smooth when the network is busy", "Gives time-sensitive traffic priority", "Configured on routers for home or business use", "Stops one download hogging the whole connection", "Balances fairness against urgency", "Quality of service", "Decides who gets the network's attention first", "Manages competing demands on limited capacity"]
+    },
+    {
+      "id": "utp-cable",
+      "category": "Network cabling",
+      "answer": "UTP cable",
+      "aliases": [],
+      "strict": false,
+      "words": ["Common wiring in offices and homes", "Pairs of wires twisted together", "No extra shielding layer", "Cheaper than its shielded counterpart", "Twisting reduces interference naturally", "Standard choice for everyday wired networks", "Unshielded twisted pair", "Relies on twisting alone for interference reduction", "The everyday wiring behind most wired connections"]
+    },
+    {
+      "id": "stp-cable",
+      "category": "Network cabling",
+      "answer": "STP cable",
+      "aliases": [],
+      "strict": false,
+      "words": ["Has an extra protective layer", "Better resistance to interference", "More expensive than the unshielded version", "Used in electrically noisy environments", "Shielding wraps the twisted pairs", "Chosen near heavy machinery or power lines", "Shielded twisted pair", "The protected version of an everyday wiring type", "Extra defence against electrical interference"]
+    },
+    {
+      "id": "coaxial-cable",
+      "category": "Network cabling",
+      "answer": "Coaxial cable",
+      "aliases": [],
+      "strict": false,
+      "words": ["Single central conductor with layered shielding", "Used historically for early networks", "Still common for television signals", "Thicker and stiffer than modern network cabling", "Named for its layered, centred construction", "Good shielding against interference", "Largely replaced for modern networking", "Round, rigid and heavily shielded", "An older, heavily shielded wiring style"]
+    },
+    {
+      "id": "fibre-optic",
+      "category": "Network cabling",
+      "answer": "Fibre optic",
+      "aliases": ["Fiber optic"],
+      "strict": false,
+      "words": ["Carries data as pulses of light", "Immune to electrical interference", "Supports very long distances at high speed", "Thin strands of glass or plastic", "More expensive to install than copper", "Used for backbone and long-haul connections", "No electrical signal at all", "The fastest common cabling type", "Light travelling down glass instead of electricity down metal"]
+    },
+    {
+      "id": "rj45-connector",
+      "category": "Network cabling",
+      "answer": "RJ45 connector",
+      "aliases": [],
+      "strict": false,
+      "words": ["Plug on the end of a network cable", "Clicks into place in a socket", "Slightly larger than a telephone plug", "Terminates twisted-pair cabling", "Found on the back of routers and switches", "Eight small metal contacts inside", "The familiar plastic clip-in plug", "What you actually plug into a network port", "The standard ending for wired network cables"]
+    },
+    {
+      "id": "patch-cable",
+      "category": "Network cabling",
+      "answer": "Patch cable",
+      "aliases": [],
+      "strict": false,
+      "words": ["Short length connecting nearby equipment", "Links a device to a wall socket or panel", "Factory-made and ready to use", "Not meant for long distances", "Common behind desks and in comms cabinets", "The final short hop in a wiring system", "Pre-terminated at both ends", "A short, flexible finishing connection", "Bridges the last short distance between fixed wiring and a device"]
+    },
+    {
+      "id": "crimping-tool",
+      "category": "Network cabling",
+      "answer": "Crimping tool",
+      "aliases": [],
+      "strict": false,
+      "words": ["Attaches a connector to a cable end", "Squeezes metal contacts onto the wires", "Essential for making custom cable lengths", "Used alongside a wire stripper", "Turns loose wires into a finished, usable cable", "Physically presses the plug onto the cable", "A hand-operated piece of workshop kit", "Makes the final permanent connection", "What turns bare wire into a usable lead"]
+    },
+    {
+      "id": "cable-tester",
+      "category": "Network cabling",
+      "answer": "Cable tester",
+      "aliases": [],
+      "strict": false,
+      "words": ["Confirms a new lead actually works", "Confirms each wire reaches the other end correctly", "Spots miswired or broken connections", "Used after making a new lead", "Two parts, one at each end", "Lights or tones confirm each connection", "Saves troubleshooting a fault later", "Verifies before you trust a connection", "Confirms a connection before it's trusted"]
+    },
+    {
+      "id": "crosstalk",
+      "category": "Network cabling",
+      "answer": "Crosstalk",
+      "aliases": [],
+      "strict": false,
+      "words": ["Signal leaking between nearby wires", "Causes interference on an adjacent pair", "Reduced by twisting wire pairs", "Worse with cheaper or damaged cable", "Can degrade a connection's quality", "One signal bleeding into another", "A form of electrical interference between cables", "Unwanted signal bleeding from a neighbour", "Minimised by good cable design and separation"]
+    }
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "schemaVersion": 1,
+  "id": "computing-project",
+  "title": "Computing: Project, Design & Testing",
+  "puzzles": [
+    {
+      "id": "sdlc",
+      "category": "Software development lifecycle",
+      "answer": "SDLC",
+      "aliases": [],
+      "strict": false,
+      "words": ["Structured stages for building software", "Runs from first idea to retirement", "Different models follow the same general stages", "Helps keep large projects organised", "Each stage feeds into the next", "Software development lifecycle", "The whole journey a piece of software goes through", "A roadmap from concept to completion", "Covers the full life of a software project"]
+    },
+    {
+      "id": "requirements-analysis",
+      "category": "Software development lifecycle",
+      "answer": "Requirements analysis",
+      "aliases": [],
+      "strict": false,
+      "words": ["Works out exactly what's needed", "Happens before any design begins", "Involves talking to the people who'll use it", "Mistakes here are costly to fix later", "Produces a clear specification to build from", "Figuring out what 'done' should actually look like", "The listening stage before any building starts", "Turns vague wishes into concrete needs", "Finding out precisely what must be delivered"]
+    },
+    {
+      "id": "feasibility-study",
+      "category": "Software development lifecycle",
+      "answer": "Feasibility study",
+      "aliases": [],
+      "strict": false,
+      "words": ["Checks whether a project is worth doing", "Considers cost, time and technical difficulty", "Carried out before serious work begins", "Can result in a project being abandoned early", "Weighs benefit against practical difficulty", "The 'should we even attempt this?' stage", "A reality check before committing resources", "Decides if an idea is actually achievable", "Early investigation into whether something is realistic"]
+    },
+    {
+      "id": "design-specification",
+      "category": "Software development lifecycle",
+      "answer": "Design specification",
+      "aliases": [],
+      "strict": false,
+      "words": ["Detailed plan before any coding starts", "Describes structure, not finished code", "Guides developers during building", "Translates requirements into a technical plan", "Reviewed and agreed before implementation", "The blueprint developers actually build from", "Bridges what's needed and how it'll be built", "A detailed plan, not the thing itself yet", "Technical plan precise enough to build from"]
+    },
+    {
+      "id": "implementation",
+      "category": "Software development lifecycle",
+      "answer": "Implementation",
+      "aliases": [],
+      "strict": false,
+      "words": ["Where the actual building happens", "Plans and designs become real code", "Follows the design stage directly", "The visible, hands-on-keyboard stage", "Comes before testing in most models", "Turning a plan into a working reality", "The stage most people picture as 'programming'", "Design meets reality at this point", "Converting a specification into working software"]
+    },
+    {
+      "id": "deployment",
+      "category": "Software development lifecycle",
+      "answer": "Deployment",
+      "aliases": [],
+      "strict": false,
+      "words": ["Releasing software for real use", "Follows successful testing", "Can be gradual or all at once", "Might involve migrating existing data", "The moment users actually get access", "Going live, for real", "Shipping it out into the world", "Handover from developers to actual users", "Making a finished product available to its audience"]
+    },
+    {
+      "id": "maintenance-sdlc",
+      "category": "Software development lifecycle",
+      "answer": "Maintenance",
+      "aliases": [],
+      "strict": false,
+      "words": ["Ongoing work after release", "Fixes issues discovered by real users", "Includes updates as needs change over time", "Often the longest stage overall", "Keeps software relevant and working", "The long tail after launch day", "Never really finishes once software is live", "Keeping something useful long after release", "The care and upkeep stage after going live"]
+    },
+    {
+      "id": "waterfall-model",
+      "category": "Software development lifecycle",
+      "answer": "Waterfall model",
+      "aliases": [],
+      "strict": false,
+      "words": ["Strict sequence of stages, one at a time", "Each stage finishes before the next begins", "Hard to go back once you've moved on", "Works well when requirements are fixed early", "Named for its one-directional flow", "Flows downward, stage by stage, no going back", "Rigid but predictable, step by step", "Plan everything up front, then follow it exactly", "A linear path through fixed, ordered stages"]
+    },
+    {
+      "id": "agile",
+      "category": "Software development lifecycle",
+      "answer": "Agile",
+      "aliases": [],
+      "strict": false,
+      "words": ["Works in short, repeated cycles", "Welcomes changing requirements", "Delivers working pieces frequently", "Relies on regular feedback from users", "Flexible rather than fixed up front", "Small steps, constant feedback, frequent delivery", "Embraces change rather than resisting it", "Build a bit, check in, adjust, repeat", "Iterative approach built around frequent reassessment"]
+    },
+    {
+      "id": "prototype",
+      "category": "Software development lifecycle",
+      "answer": "Prototype",
+      "aliases": [],
+      "strict": false,
+      "words": ["Early working version to try out ideas", "Not meant for final release", "Helps gather feedback before full development", "Can be rough and incomplete on purpose", "Reduces risk of building the wrong thing", "A rough draft you can actually interact with", "Built to learn from, not to ship", "Lets people react to something concrete early", "A testable early version, not the finished product"]
+    },
+    {
+      "id": "functional-requirement",
+      "category": "Requirements and project management",
+      "answer": "Functional requirement",
+      "aliases": [],
+      "strict": false,
+      "words": ["Describes what the system must actually do", "A specific feature or capability", "\"The system shall allow login\"", "Directly testable against the finished product", "Focuses on behaviour, not quality attributes", "What it does, not how well it does it", "A concrete action the system must support", "Describes a capability, not a quality standard", "The 'it must do this' kind of specification"]
+    },
+    {
+      "id": "non-functional-requirement",
+      "category": "Requirements and project management",
+      "answer": "Non-functional requirement",
+      "aliases": [],
+      "strict": false,
+      "words": ["Describes a quality, not an action", "Covers speed, security and reliability", "Must handle 1000 users at once", "Just as important as what the system does", "Often harder to test precisely", "How well it does things, not what it does", "Quality standards rather than specific features", "The 'it must perform like this' kind of specification", "Shapes experience without adding a new capability"]
+    },
+    {
+      "id": "acceptance-criteria",
+      "category": "Requirements and project management",
+      "answer": "Acceptance criteria",
+      "aliases": [],
+      "strict": false,
+      "words": ["Defines when a piece of work counts as done", "Agreed before work begins", "Used to check delivered work against expectations", "Specific and measurable, not vague", "Prevents disagreement about 'finished'", "The checklist that decides if it's truly complete", "Sets a clear line between done and not done", "Written so there's no argument about completion", "Conditions that must be met for sign-off"]
+    },
+    {
+      "id": "user-story",
+      "category": "Requirements and project management",
+      "answer": "User story",
+      "aliases": [],
+      "strict": false,
+      "words": ["Short description written from someone's perspective", "\"...so that I can...\" structure", "Focuses on value, not technical detail", "Common building block in flexible, iterative planning", "Kept deliberately small and specific", "A tiny slice of value, written simply", "Describes a need, not a solution", "Written in plain, everyday language", "Captures what someone wants and why they want it"]
+    },
+    {
+      "id": "stakeholder",
+      "category": "Requirements and project management",
+      "answer": "Stakeholder",
+      "aliases": [],
+      "strict": false,
+      "words": ["Anyone affected by or interested in a project", "Not necessarily a technical person", "Can include customers, managers and end users", "Opinions matter even without hands-on involvement", "Consulted throughout, not just at the start", "Someone with a real interest in the outcome", "Doesn't have to build it to care about it", "Affected by the result, whether or not they're involved", "Anyone with a genuine stake in how it turns out"]
+    },
+    {
+      "id": "milestone",
+      "category": "Requirements and project management",
+      "answer": "Milestone",
+      "aliases": [],
+      "strict": false,
+      "words": ["A significant checkpoint in a plan", "Marks completion of a major stage", "Used to track overall progress", "Not a task itself, more a marker", "Helps spot delays early", "A flag planted to show real progress", "Marks 'we got here', not a task to do", "Useful for checking a project is on track", "A notable point along a longer timeline"]
+    },
+    {
+      "id": "gantt-chart",
+      "category": "Requirements and project management",
+      "answer": "Gantt chart",
+      "aliases": [],
+      "strict": false,
+      "words": ["Visual timeline of tasks", "Bars show duration and overlap", "Shows dependencies between tasks", "Common tool for planning a schedule", "Makes it easy to see what's running late", "A bar-based picture of a whole schedule", "Shows who's doing what, and for how long", "Overlapping bars reveal where tasks depend on each other", "A visual plan stretched across a calendar"]
+    },
+    {
+      "id": "critical-path",
+      "category": "Requirements and project management",
+      "answer": "Critical path",
+      "aliases": [],
+      "strict": false,
+      "words": ["The sequence that determines the shortest possible finish", "Delay anywhere along it delays the whole project", "Other tasks may have slack, this doesn't", "Identified through project scheduling techniques", "The longest chain of dependent tasks", "No room for delay anywhere along this chain", "Finishing on time depends entirely on this sequence", "The one sequence that can't afford to slip", "The tasks that truly dictate the overall deadline"]
+    },
+    {
+      "id": "risk-register",
+      "category": "Requirements and project management",
+      "answer": "Risk register",
+      "aliases": [],
+      "strict": false,
+      "words": ["Living list of things that could go wrong", "Rates likelihood and potential impact", "Updated regularly throughout a project", "Includes planned responses for each entry", "Turns vague worries into tracked, managed items", "A running log of what might derail things", "Each worry written down, rated, and owned", "Keeps potential problems visible instead of forgotten", "A structured record of possible threats to a project"]
+    },
+    {
+      "id": "wireframe",
+      "category": "Design and user experience",
+      "answer": "Wireframe",
+      "aliases": [],
+      "strict": false,
+      "words": ["Basic layout sketch of a screen", "No colours or real content yet", "Focuses on structure, not appearance", "Quick to produce and easy to change", "Used early to agree on layout", "A skeleton before any visual polish", "Boxes and placeholders, nothing fancy", "Shows where things go, not how they look", "The structural sketch before any real design begins"]
+    },
+    {
+      "id": "mock-up",
+      "category": "Design and user experience",
+      "answer": "Mock-up",
+      "aliases": [],
+      "strict": false,
+      "words": ["Realistic-looking but non-functional design", "Shows colours, fonts and real styling", "More detailed than a basic layout sketch", "Nothing on it actually works yet", "Used to agree on visual look before building", "Looks finished, but nothing actually clicks", "A convincing picture of the eventual product", "Visual polish without any real functionality behind it", "A high-fidelity preview, purely for appearance"]
+    },
+    {
+      "id": "storyboard",
+      "category": "Design and user experience",
+      "answer": "Storyboard",
+      "aliases": [],
+      "strict": false,
+      "words": ["Sequence of panels showing a journey through a process", "Illustrates how a user moves screen to screen", "Used in both design and media planning", "Shows flow more than a single static design", "Each panel is a step in the overall sequence", "A sequence of frames telling a user's journey", "Shows the story unfolding step by step", "One frame per moment in a longer sequence", "Maps the before, during and after of an experience"]
+    },
+    {
+      "id": "prototype-testing",
+      "category": "Design and user experience",
+      "answer": "Prototype testing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Trying out an early version with real users", "Happens before full development is committed to", "Reveals confusing or unclear parts early", "Cheaper to fix problems at this stage", "Observes real reactions, not just opinions", "Watching real people struggle with an early draft", "Catches confusing design before it's expensive to fix", "Feedback gathered from an unfinished, testable draft", "Learning what works before building the real thing"]
+    },
+    {
+      "id": "user-interface",
+      "category": "Design and user experience",
+      "answer": "User interface",
+      "aliases": [],
+      "strict": false,
+      "words": ["What someone actually sees and touches", "Buttons, menus and screens", "The visual and interactive surface of a system", "Judged on clarity and ease of use", "Different from how the system works underneath", "The part people actually interact with directly", "Everything you click, tap or look at", "The surface layer people judge first", "The visible, touchable part of a system"]
+    },
+    {
+      "id": "user-experience",
+      "category": "Design and user experience",
+      "answer": "User experience",
+      "aliases": [],
+      "strict": false,
+      "words": ["Overall feeling of using something", "Covers emotion as well as function", "Broader than just the visible screens", "Includes ease, enjoyment and frustration", "Shaped by every interaction, not just one screen", "How it feels, start to finish, not just how it looks", "The whole journey, not a single moment of it", "Wider than the interface, covers the entire impression left", "Judged by satisfaction, not just whether it works"]
+    },
+    {
+      "id": "usability",
+      "category": "Design and user experience",
+      "answer": "Usability",
+      "aliases": [],
+      "strict": false,
+      "words": ["How easy something is to use", "Measured by how quickly tasks get done", "Poor versions cause frustration and errors", "Tested by observing real people trying it", "A core measure of good design", "Can you actually get things done without a struggle", "Ease of use, measured rather than assumed", "Fewer mistakes and less confusion when done well", "Judged by how smoothly people can achieve their goal"]
+    },
+    {
+      "id": "consistency",
+      "category": "Design and user experience",
+      "answer": "Consistency",
+      "aliases": [],
+      "strict": false,
+      "words": ["Same patterns used throughout", "Reduces the need to relearn each screen", "Builds confidence through familiarity", "Buttons behave the same way everywhere", "A hallmark of well thought out design", "Learn it once, recognise it everywhere after", "Predictability that builds trust over time", "The same rules applied again and again", "Familiar patterns repeated rather than reinvented each time"]
+    },
+    {
+      "id": "affordance",
+      "category": "Design and user experience",
+      "answer": "Affordance",
+      "aliases": [],
+      "strict": false,
+      "words": ["A visual clue about how something works", "A button looks pressable because of its design", "Suggests the correct action without instructions", "Reduces the need for explicit explanation", "Shapes a thing suggest its own function", "Looks like what it does, almost instinctively", "The subtle hint that says 'click me'", "Design that explains itself without words", "Visual suggestion of how an object should be used"]
+    },
+    {
+      "id": "feedback-design",
+      "category": "Design and user experience",
+      "answer": "Feedback",
+      "aliases": [],
+      "strict": false,
+      "words": ["Confirms an action actually happened", "A button changing colour when pressed", "Reassures the person something is working", "Missing this leaves people uncertain and confused", "Can be visual, audio or both", "The system's way of saying 'got it'", "Confirms, reassures, and prevents repeated clicking", "Lets someone know their action registered", "A small signal that something just occurred"]
+    },
+    {
+      "id": "unit-testing",
+      "category": "Testing and quality assurance",
+      "answer": "Unit testing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Checks the smallest pieces individually", "Usually automated and run frequently", "Isolates one function at a time", "Catches problems early, close to the source", "Run constantly during development", "Checking the tiniest building blocks on their own", "One small piece checked in isolation", "Automated checks run every time code changes", "The first, smallest level of checking code works"]
+    },
+    {
+      "id": "integration-testing",
+      "category": "Testing and quality assurance",
+      "answer": "Integration testing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Checks that separate parts work together", "Comes after individual pieces are tested alone", "Reveals problems at the connection points", "Each part might work fine on its own yet still fail here", "Focuses on the joins, not the pieces", "Where two things that worked alone get combined", "Checks the handshake between components", "Problems appear only once pieces meet", "Confirms separately built pieces cooperate correctly"]
+    },
+    {
+      "id": "system-testing",
+      "category": "Testing and quality assurance",
+      "answer": "System testing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Tests the whole thing as one complete product", "Happens after all the pieces are joined together", "Checks overall behaviour, not individual parts", "Closer to how a real user would experience it", "Confirms the product as a whole meets requirements", "Everything together, behaving as intended", "The full product, tested end to end", "No longer about pieces, just the whole experience", "Checks the complete, assembled product works properly"]
+    },
+    {
+      "id": "acceptance-testing",
+      "category": "Testing and quality assurance",
+      "answer": "Acceptance testing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Confirms the product meets what was actually asked for", "Often carried out by the client or end user", "Final check before formal sign-off", "Measured against agreed criteria from earlier", "Decides whether the work is truly accepted", "The customer's final 'yes, this is what I wanted'", "Checked against the original ask, not just correctness", "The gate between finished and formally accepted", "Confirms real needs were actually met"]
+    },
+    {
+      "id": "regression-testing",
+      "category": "Testing and quality assurance",
+      "answer": "Regression testing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Confirms nothing that used to work has broken", "Repeated after every change is made", "Protects against unintended side effects", "Often automated because it's run so often", "Checks old functionality still behaves correctly", "Making sure yesterday's fix didn't break today's feature", "Re-running old checks after something new changes", "Guards against accidentally undoing previous progress", "Confirms new changes haven't damaged what already worked"]
+    },
+    {
+      "id": "smoke-testing",
+      "category": "Testing and quality assurance",
+      "answer": "Smoke testing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Quick check that the basics actually work", "Run before deeper checks begin", "Fails fast if something major is broken", "Doesn't go into fine detail", "A first-pass sanity check", "Does it even switch on, basically", "A shallow but fast first look", "Saves time by catching obvious breakage early", "The quickest possible 'is this even usable' check"]
+    },
+    {
+      "id": "alpha-testing",
+      "category": "Testing and quality assurance",
+      "answer": "Alpha testing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Carried out internally, before any public release", "Done by the development team or close colleagues", "Happens earlier than checks by outside users", "Still likely to contain rough edges", "First real check beyond the individual developer", "Kept in-house, before anyone outside sees it", "The earliest organised round of trying it out", "Internal eyes only, at this stage", "In-house checks before the wider world sees it"]
+    },
+    {
+      "id": "beta-testing",
+      "category": "Testing and quality assurance",
+      "answer": "Beta testing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Carried out by real users outside the organisation", "Happens closer to the final release", "Surfaces issues an internal check might miss", "Participants often sign up voluntarily", "Later and more public than the previous checking stage", "Real people, real conditions, before full launch", "The public dress rehearsal before release", "Feedback from genuine outsiders, not the development team", "Wider, external trial shortly before general release"]
+    },
+    {
+      "id": "test-case",
+      "category": "Testing and quality assurance",
+      "answer": "Test case",
+      "aliases": [],
+      "strict": false,
+      "words": ["A specific scenario to check", "States the input and the expected outcome", "Can pass or fail clearly", "Written before or during checking", "One of many that together cover a feature", "A single, specific 'try this, expect that' check", "Defines exactly what should happen for one scenario", "The individual building block of a checking effort", "One concrete situation worth checking deliberately"]
+    },
+    {
+      "id": "test-data",
+      "category": "Testing and quality assurance",
+      "answer": "Test data",
+      "aliases": [],
+      "strict": false,
+      "words": ["Values used specifically to check behaviour", "Includes normal, extreme and invalid examples", "Chosen deliberately, not randomly", "Covers both expected and edge-case situations", "Feeds into a scenario to check real behaviour", "Deliberately chosen values, not just random numbers", "Picked to probe both the ordinary and the extreme", "The actual inputs fed into a planned check", "Carefully selected values meant to reveal problems"]
+    },
+    {
+      "id": "boundary-value-analysis",
+      "category": "Testing techniques and debugging",
+      "answer": "Boundary value analysis",
+      "aliases": [],
+      "strict": false,
+      "words": ["Focuses on the edges of acceptable input", "Checks just inside and just outside a limit", "Errors often cluster around these extreme points", "More efficient than checking every possible input", "Targets where off-by-one mistakes usually hide", "Testing right where things are most likely to break", "Probes the edges rather than the comfortable middle", "The limits are where the real risk usually sits", "Checks right at the edge of what's allowed"]
+    },
+    {
+      "id": "equivalence-partitioning",
+      "category": "Testing techniques and debugging",
+      "answer": "Equivalence partitioning",
+      "aliases": [],
+      "strict": false,
+      "words": ["Groups similar inputs together", "Assumes one example represents a whole group", "Reduces the number of tests needed", "Splits valid and invalid input into sensible groups", "One representative value stands in for the rest", "Testing smartly rather than testing everything", "Why test ten similar cases when one will do", "Sorts possible inputs into sensible, representative groups", "Efficient coverage without checking every single value"]
+    },
+    {
+      "id": "decision-table",
+      "category": "Testing techniques and debugging",
+      "answer": "Decision table",
+      "aliases": [],
+      "strict": false,
+      "words": ["Maps combinations of conditions to outcomes", "Useful when several rules interact", "Ensures no combination is accidentally missed", "Rows and columns lay out every possibility", "Turns complex logic into a clear grid", "Every combination of conditions, laid out clearly", "Complicated 'if this and that' logic made visible", "A grid guaranteeing nothing gets overlooked", "Systematic way of covering tangled conditional logic"]
+    },
+    {
+      "id": "state-transition-testing",
+      "category": "Testing techniques and debugging",
+      "answer": "State transition testing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Checks movement between different modes", "Useful for logins, orders and similar step-based processes", "Confirms valid changes work and invalid ones are blocked", "Based on a diagram of allowed changes", "Looks at what happens, not just where things end up", "Checking the journey between modes, not just each mode alone", "Confirms you can't skip steps you shouldn't be able to", "Checks both the allowed paths and the blocked ones", "Verifies a system moves between stages correctly"]
+    },
+    {
+      "id": "static-testing",
+      "category": "Testing techniques and debugging",
+      "answer": "Static testing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Examines code without actually running it", "Includes reading through code by eye", "Catches issues earlier and more cheaply", "Doesn't need a working build to begin", "Finds problems before execution is even possible", "Checking without ever pressing run", "Spotting issues just by reading, not executing", "Reviewing the plan rather than watching it in action", "Analysis that happens before anything actually executes"]
+    },
+    {
+      "id": "dynamic-testing",
+      "category": "Testing techniques and debugging",
+      "answer": "Dynamic testing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Requires the software to actually run", "Observes real behaviour, not just the code itself", "Complements an earlier, non-running review stage", "Reveals issues only visible while executing", "Needs a working version to carry out", "Watching it actually behave, not just reading about it", "Only possible once there's something running to try", "Reveals problems that only show up in motion", "Based on what actually happens once it runs"]
+    },
+    {
+      "id": "black-box-testing",
+      "category": "Testing techniques and debugging",
+      "answer": "Black box testing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Tester has no view of the internal code", "Judges only inputs and outputs", "Mimics how a real user experiences the system", "Doesn't require any programming knowledge", "Focuses purely on whether behaviour is correct", "Checking from the outside, with the lid shut", "No peeking inside, only results matter", "Judged purely by what goes in and what comes out", "Treats the system as a sealed, unknown mechanism"]
+    },
+    {
+      "id": "white-box-testing",
+      "category": "Testing techniques and debugging",
+      "answer": "White box testing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Tester can see the actual code", "Checks internal logic and pathways directly", "Requires programming knowledge to carry out", "Can target specific lines or branches", "Opposite approach to a sealed, external-only method", "Checking with the lid fully open", "Every path through the logic can be examined", "Requires understanding what's happening under the surface", "Examines the internal workings directly, not just outcomes"]
+    },
+    {
+      "id": "debugging",
+      "category": "Testing techniques and debugging",
+      "answer": "Debugging",
+      "aliases": [],
+      "strict": false,
+      "words": ["Hunting down the cause of a fault", "Follows the discovery of a problem", "Often uses tools to pause and inspect execution", "Involves forming and testing a hypothesis", "Ends once the real cause is found and fixed", "Named after an early literal insect in the hardware", "Tracking a problem back to its actual source", "Part detective work, part careful experimentation", "The process of finding and fixing what's wrong"]
+    },
+    {
+      "id": "exception-handling",
+      "category": "Testing techniques and debugging",
+      "answer": "Exception handling",
+      "aliases": [],
+      "strict": false,
+      "words": ["Deals gracefully with unexpected situations", "Stops one problem crashing the whole program", "Written to anticipate things going wrong", "Try and catch are common keywords involved", "Keeps a program running despite an unexpected hiccup", "Planning for the unexpected, on purpose", "Catches trouble before it brings everything down", "A safety net built into the code itself", "Lets a program recover instead of crashing outright"]
+    },
+    {
+      "id": "continuous-integration",
+      "category": "DevOps and code quality",
+      "answer": "Continuous integration",
+      "aliases": [],
+      "strict": false,
+      "words": ["Merges everyone's changes frequently", "Automated checks run on every merge", "Catches conflicts and errors early", "Encourages small, frequent updates over big ones", "A shared project stays in a working state more often", "Little and often, rather than one big risky merge", "Automated checks fire the moment changes land", "Keeps a shared codebase healthy through constant small merges", "Frequent, automated combining of everyone's latest work"]
+    },
+    {
+      "id": "continuous-delivery",
+      "category": "DevOps and code quality",
+      "answer": "Continuous delivery",
+      "aliases": [],
+      "strict": false,
+      "words": ["Keeps software always ready to release", "Builds on frequent merging and automated checks", "A human still decides when to actually release", "Reduces the drama around any single release", "Every change is release-ready, even if not yet released", "Release-ready at any moment, by choice", "Removes the last-minute scramble before launch", "Always deployable, though not always deployed", "Keeps the path to release short and low-risk"]
+    },
+    {
+      "id": "continuous-deployment",
+      "category": "DevOps and code quality",
+      "answer": "Continuous deployment",
+      "aliases": [],
+      "strict": false,
+      "words": ["Releases changes automatically once checks pass", "No manual approval step before going live", "Requires strong automated testing to be safe", "Fastest possible route from code to users", "Every successful change reaches production immediately", "No human gatekeeper at the very last step", "Passes its checks, then ships itself automatically", "The fully automated end of the release spectrum", "Straight from approved change to live, with no pause"]
+    },
+    {
+      "id": "pipeline",
+      "category": "DevOps and code quality",
+      "answer": "Pipeline",
+      "aliases": [],
+      "strict": false,
+      "words": ["Automated sequence of build and test steps", "Runs every time new code is submitted", "Can stop automatically if a stage fails", "Removes repetitive manual work", "Carries a change through several automatic checks", "A conveyor belt of automated checks and builds", "Each stage must pass before the next one runs", "Turns a manual chore into a repeatable, automatic process", "The automated path code travels from commit to release"]
+    },
+    {
+      "id": "repository",
+      "category": "DevOps and code quality",
+      "answer": "Repository",
+      "aliases": [],
+      "strict": false,
+      "words": ["Central place where project code lives", "Tracks the full history of changes", "Can be shared among a whole team", "Often hosted online for collaboration", "More than just a folder, it remembers everything", "The project's home, past and present", "Where every version of the code is kept", "A shared base everyone pulls from and pushes to", "Stores not just code, but its entire history"]
+    },
+    {
+      "id": "commit",
+      "category": "DevOps and code quality",
+      "answer": "Commit",
+      "aliases": [],
+      "strict": false,
+      "words": ["A saved snapshot of changes", "Comes with a short message explaining it", "Can be reviewed or reversed later", "Smaller and more frequent is usually better", "Builds up the project's recorded history", "A labelled checkpoint in the project's story", "One small, explained step in a longer history", "Creates a point you could always return to", "Records exactly what changed, and roughly why"]
+    },
+    {
+      "id": "branch",
+      "category": "DevOps and code quality",
+      "answer": "Branch",
+      "aliases": [],
+      "strict": false,
+      "words": ["Separate line of development", "Lets work happen without disturbing the main version", "Eventually combined back into the main line", "Useful for trying features safely", "Many can exist for different pieces of work at once", "A safe side path away from the main line", "Experiment freely without risking the shared version", "Splits off, then rejoins once the work is ready", "An independent copy of history to work on safely"]
+    },
+    {
+      "id": "merge-conflict",
+      "category": "DevOps and code quality",
+      "answer": "Merge conflict",
+      "aliases": [],
+      "strict": false,
+      "words": ["Happens when two changes clash", "Requires a person to decide the correct outcome", "Common when editing the same lines separately", "Blocks an automatic combination of changes", "Resolved before work can safely continue", "Two versions disagreeing about the same spot", "The system asking a human to settle a disagreement", "Can't be auto-resolved, needs a judgement call", "Two sets of changes that can't be combined automatically"]
+    },
+    {
+      "id": "code-review",
+      "category": "DevOps and code quality",
+      "answer": "Code review",
+      "aliases": [],
+      "strict": false,
+      "words": ["Another person checks work before it's accepted", "Catches mistakes a single author might miss", "Spreads knowledge of the project across the team", "Often required before changes can be merged", "Improves quality through a second pair of eyes", "A second opinion before changes go any further", "Shared understanding, built one checked change at a time", "Standard gate before new work joins the shared project", "Peer feedback applied before changes are accepted"]
+    },
+    {
+      "id": "refactoring",
+      "category": "DevOps and code quality",
+      "answer": "Refactoring",
+      "aliases": [],
+      "strict": false,
+      "words": ["Improves structure without changing behaviour", "Makes code clearer or easier to maintain", "External behaviour stays exactly the same", "Often done once something works, to tidy it up", "Reduces future difficulty making changes", "Tidying up without changing what it actually does", "Behaviour identical, internals noticeably improved", "Pays down complexity before it becomes a real problem", "Cleaning up the inside while the outside stays the same"]
+    }
+  ]
+}

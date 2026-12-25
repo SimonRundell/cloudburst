@@ -2,6 +2,12 @@
   "packs": [
     { "id": "xmas-films", "title": "Christmas Films", "file": "xmas-films.json" },
     { "id": "books", "title": "Books", "file": "books.json" },
-    { "id": "computing-starter", "title": "Computing Starter", "file": "computing-starter.json" }
+    { "id": "computing-programming", "title": "Computing: Programming & Algorithms", "file": "computing-programming.json" },
+    { "id": "computing-data", "title": "Computing: Web, Databases & Data", "file": "computing-data.json" },
+    { "id": "computing-networking", "title": "Computing: Networking", "file": "computing-networking.json" },
+    { "id": "computing-hardware", "title": "Computing: Hardware & Systems", "file": "computing-hardware.json" },
+    { "id": "computing-cybersecurity", "title": "Computing: Cyber Security", "file": "computing-cybersecurity.json" },
+    { "id": "computing-project", "title": "Computing: Project, Design & Testing", "file": "computing-project.json" },
+    { "id": "computing-society", "title": "Computing: Digital Society & Emerging Tech", "file": "computing-society.json" }
   ]
 }

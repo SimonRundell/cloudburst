@@ -1,0 +1,807 @@
+{
+  "schemaVersion": 1,
+  "id": "computing-hardware",
+  "title": "Computing: Hardware & Systems",
+  "puzzles": [
+    {
+      "id": "cpu",
+      "category": "Hardware components",
+      "answer": "CPU",
+      "aliases": [],
+      "strict": false,
+      "words": ["Carries out instructions", "Often called the brain of a computer", "Fetches, decodes and executes", "Speed measured in gigahertz", "Can have multiple cores", "Works with RAM constantly", "Central processing unit", "Every instruction passes through here", "The part that actually computes"]
+    },
+    {
+      "id": "alu",
+      "category": "Hardware components",
+      "answer": "ALU",
+      "aliases": [],
+      "strict": false,
+      "words": ["Performs calculations and comparisons", "Part of the processor itself", "Handles addition and subtraction", "Also makes greater-than and equals decisions", "Works alongside a decision-making companion part", "Arithmetic logic unit", "Where the actual maths happens", "The calculator inside the processor", "Does the number-crunching work"]
+    },
+    {
+      "id": "control-unit",
+      "category": "Hardware components",
+      "answer": "Control unit",
+      "aliases": [],
+      "strict": false,
+      "words": ["Directs the other processor components", "Manages the fetch-decode-execute cycle", "Doesn't calculate, just coordinates", "Sends signals telling other parts what to do", "The processor's internal conductor", "Works closely with the calculating part", "Keeps everything in the right order", "The timing and coordination part", "Makes sure each step happens in sequence"]
+    },
+    {
+      "id": "ram",
+      "category": "Hardware components",
+      "answer": "RAM",
+      "aliases": [],
+      "strict": false,
+      "words": ["Temporary working memory", "Loses its contents when powered off", "More of it helps multitasking", "Much faster than storage drives", "Holds what's currently in use", "Random access memory", "Cleared on every restart", "The desk a computer works on, not the filing cabinet", "Short-term, not permanent"]
+    },
+    {
+      "id": "rom",
+      "category": "Hardware components",
+      "answer": "ROM",
+      "aliases": [],
+      "strict": false,
+      "words": ["Keeps its contents without power", "Holds essential startup instructions", "Normally not rewritable during everyday use", "Present before an operating system even loads", "Much smaller capacity than working memory", "Read-only memory", "Permanent, factory-set instructions", "Survives a power cut, unlike working memory", "What the machine reads before anything else loads"]
+    },
+    {
+      "id": "cache-memory",
+      "category": "Hardware components",
+      "answer": "Cache",
+      "aliases": [],
+      "strict": false,
+      "words": ["Very fast, very small memory", "Sits between the processor and main memory", "Stores recently or frequently used data", "Several levels, each a different size and speed", "Reduces waiting time for common requests", "Trades capacity for raw speed", "The processor's own quick-access shelf", "Smaller and faster than general working memory", "Keeps the most-used items within instant reach"]
+    },
+    {
+      "id": "gpu",
+      "category": "Hardware components",
+      "answer": "GPU",
+      "aliases": [],
+      "strict": false,
+      "words": ["Specialises in parallel calculations", "Renders images and video", "Essential for gaming performance", "Also used for AI and data processing", "Many simple cores rather than few powerful ones", "Graphics processing unit", "Handles visuals so the main processor doesn't have to", "Built for massive repeated calculations at once", "Draws everything you see on screen"]
+    },
+    {
+      "id": "motherboard",
+      "category": "Hardware components",
+      "answer": "Motherboard",
+      "aliases": [],
+      "strict": false,
+      "words": ["Connects every major component together", "Large circuit board inside the case", "Every other part plugs into this", "Holds sockets, slots and connectors", "The physical backbone of a computer", "Determines what parts are even compatible", "Everything else attaches to this one board", "The literal foundation of the hardware", "Where all the pieces physically meet"]
+    },
+    {
+      "id": "psu",
+      "category": "Hardware components",
+      "answer": "PSU",
+      "aliases": [],
+      "strict": false,
+      "words": ["Converts mains electricity for internal use", "Supplies every component with the right voltage", "Rated by maximum wattage", "Failure here can stop the whole machine", "Sits inside the case, often at the back", "Power supply unit", "The electrical heart feeding everything else", "Transforms incoming power into something usable", "Without it, nothing inside gets any power at all"]
+    },
+    {
+      "id": "heat-sink",
+      "category": "Hardware components",
+      "answer": "Heat sink",
+      "aliases": [],
+      "strict": false,
+      "words": ["Draws warmth away from a hot component", "Metal fins increase surface area", "Often paired with a fan", "Stops a processor running too hot", "Passive cooling component", "Sits directly on top of the chip it cools", "Spreads and releases unwanted warmth", "A metal radiator for electronics", "Keeps a hard-working chip at a safe temperature"]
+    },
+    {
+      "id": "hdd",
+      "category": "Storage and peripherals",
+      "answer": "HDD",
+      "aliases": [],
+      "strict": false,
+      "words": ["Spinning magnetic storage", "Mechanical moving parts inside", "Cheaper per gigabyte than its faster rival", "Slower than more modern storage", "Vulnerable to knocks while running", "Hard disk drive", "Data stored on spinning platters", "An older but still common storage type", "Reads and writes using a moving arm"]
+    },
+    {
+      "id": "ssd",
+      "category": "Storage and peripherals",
+      "answer": "SSD",
+      "aliases": [],
+      "strict": false,
+      "words": ["No moving parts", "Much faster than older spinning storage", "More expensive per gigabyte", "Uses flash memory internally", "Quieter and more shock-resistant", "Solid state drive", "Boots a computer noticeably faster", "The modern default for everyday devices", "Storage with nothing physically spinning inside"]
+    },
+    {
+      "id": "optical-disc",
+      "category": "Storage and peripherals",
+      "answer": "Optical disc",
+      "aliases": [],
+      "strict": false,
+      "words": ["Read using a laser", "CDs, DVDs and Blu-rays", "Data stored as tiny pits and lands", "Falling out of everyday use", "Portable and relatively cheap to produce", "Needs a drive with a spinning tray", "Shiny, round, and read by light", "An older portable storage format", "Reflective surface read with a beam, not magnetism"]
+    },
+    {
+      "id": "flash-memory",
+      "category": "Storage and peripherals",
+      "answer": "Flash memory",
+      "aliases": [],
+      "strict": false,
+      "words": ["Keeps data without power", "Found in USB sticks and storage cards", "No moving parts at all", "Also used inside modern fast storage drives", "Rewritable many times", "Compact and shock-resistant", "The technology behind a USB stick", "Non-moving, non-volatile storage", "Small, portable, and surprisingly durable"]
+    },
+    {
+      "id": "raid",
+      "category": "Storage and peripherals",
+      "answer": "RAID",
+      "aliases": [],
+      "strict": false,
+      "words": ["Combines multiple drives together", "Can improve speed, safety, or both", "Several numbered configurations exist", "Protects against a single drive failing", "Used in servers and important storage systems", "Redundant array of independent disks", "Strength and safety through combining drives", "Turns several drives into one logical unit", "Spreads or duplicates data across drives"]
+    },
+    {
+      "id": "peripheral",
+      "category": "Storage and peripherals",
+      "answer": "Peripheral",
+      "aliases": [],
+      "strict": false,
+      "words": ["Connected to, but not part of, the core unit", "Keyboards, mice and printers qualify", "Input, output, or both", "Not essential for basic processing itself", "Adds capability to a base system", "External to the main processing hardware", "Plugged in rather than built in", "Expands what a computer can do or sense", "Anything attached externally for input or output"]
+    },
+    {
+      "id": "scanner",
+      "category": "Storage and peripherals",
+      "answer": "Scanner",
+      "aliases": [],
+      "strict": false,
+      "words": ["Converts a physical document into a digital image", "Input device for paper-based material", "Often paired with text recognition software", "Captures an image line by line", "Found in offices alongside printers", "Turns paper into a file", "Light sensor moving across a page", "Digitises something physical", "Makes a digital copy of a printed page"]
+    },
+    {
+      "id": "ocr",
+      "category": "Storage and peripherals",
+      "answer": "OCR",
+      "aliases": [],
+      "strict": false,
+      "words": ["Turns a scanned image into editable text", "Recognises letter shapes automatically", "Used to digitise printed documents", "Makes scanned text searchable", "Optical character recognition", "Reads text the way a person would", "Converts pixels into actual characters", "Lets you edit what was once just a picture of text", "Extracts real text from an image of writing"]
+    },
+    {
+      "id": "touchscreen",
+      "category": "Storage and peripherals",
+      "answer": "Touchscreen",
+      "aliases": [],
+      "strict": false,
+      "words": ["Combines display and input in one", "Responds to finger or stylus contact", "Common on phones and tablets", "Removes the need for separate buttons", "Detects pressure or capacitance changes", "Input and output in a single surface", "Interact directly with what you see", "No separate pointing device needed", "The screen itself becomes the controller"]
+    },
+    {
+      "id": "resolution",
+      "category": "Storage and peripherals",
+      "answer": "Resolution",
+      "aliases": [],
+      "strict": false,
+      "words": ["Number of tiny dots making up an image", "Higher means more visible detail", "Described as width by height", "Affects file size directly", "1920 x 1080 is a common example", "More dots packed into the same space", "A measure of image or screen sharpness", "Determines how much detail can be shown", "Finer detail comes from more of these per inch"]
+    },
+    {
+      "id": "operating-system",
+      "category": "Operating systems",
+      "answer": "Operating system",
+      "aliases": [],
+      "strict": false,
+      "words": ["Manages hardware on behalf of other programs", "Windows, macOS, Linux", "Runs before any application can start", "Allocates processor time fairly", "Provides the interface users interact with", "Software that manages everything else", "The layer between hardware and applications", "Starts the moment a device powers on", "The foundation every other program relies on"]
+    },
+    {
+      "id": "kernel",
+      "category": "Operating systems",
+      "answer": "Kernel",
+      "aliases": [],
+      "strict": false,
+      "words": ["The innermost core of the system software", "Directly manages memory and the processor", "Mediates between hardware and everything else", "Crashing here can crash the whole machine", "Loaded first during startup", "Has the highest level of privilege", "The part closest to the hardware itself", "Everything else relies on this core layer", "The trusted inner core doing the real work"]
+    },
+    {
+      "id": "device-driver",
+      "category": "Operating systems",
+      "answer": "Device driver",
+      "aliases": [],
+      "strict": false,
+      "words": ["Translates between hardware and the system software", "Needed for a printer or graphics card to work", "Specific to one piece of equipment", "Missing one can mean hardware doesn't function", "Updated separately from the system itself", "Lets generic software talk to specific hardware", "A translator for one particular piece of kit", "Without it, hardware sits unused", "Bridges the gap between a part and the system"]
+    },
+    {
+      "id": "file-system",
+      "category": "Operating systems",
+      "answer": "File system",
+      "aliases": [],
+      "strict": false,
+      "words": ["Organises how storage is structured", "NTFS, FAT32, ext4 are examples", "Tracks where every stored item physically sits", "Provides folders and naming structure", "Different storage devices may use different ones", "Invisible structure behind every folder you see", "Keeps track of free and used space", "The filing scheme behind every drive", "Turns raw storage into something usable and organised"]
+    },
+    {
+      "id": "process-os",
+      "category": "Operating systems",
+      "answer": "Process",
+      "aliases": [],
+      "strict": false,
+      "words": ["A program actually running", "Has its own allocated memory space", "Can be paused, resumed or ended", "Tracked by the system software", "Different from the file sitting unopened on a drive", "Shown in a task manager", "A running instance of a program", "What's actually active right now", "The live, executing version of a program"]
+    },
+    {
+      "id": "thread",
+      "category": "Operating systems",
+      "answer": "Thread",
+      "aliases": [],
+      "strict": false,
+      "words": ["Smallest unit of execution within a program", "A single one can run on one processor core", "Multiple of these can run in parallel", "Share memory within the same running program", "Lets one program do several things at once", "A sub-task inside a bigger running program", "Enables responsiveness during heavy work", "One strand of execution among possibly many", "Lets a single program multitask internally"]
+    },
+    {
+      "id": "multitasking",
+      "category": "Operating systems",
+      "answer": "Multitasking",
+      "aliases": [],
+      "strict": false,
+      "words": ["Appears to run several programs at once", "Processor switches between tasks rapidly", "Each program gets a tiny time slice", "Feels simultaneous but usually isn't truly parallel", "Managed by the operating system", "Keeps the system feeling responsive", "Juggling, not genuinely doing everything together", "Switches fast enough to seem continuous", "Shares processor time across several running programs"]
+    },
+    {
+      "id": "virtual-memory",
+      "category": "Operating systems",
+      "answer": "Virtual memory",
+      "aliases": [],
+      "strict": false,
+      "words": ["Uses storage space to extend the working area", "Lets a system run more than physically fits", "Much slower than the real thing it's extending", "Pages swapped in and out as needed", "Prevents crashes when space runs low", "Borrows disk space to pretend there's more room", "A safety net when the usual space fills up", "Trades speed for extra breathing room", "Extends capacity at the cost of performance"]
+    },
+    {
+      "id": "gui",
+      "category": "Operating systems",
+      "answer": "GUI",
+      "aliases": [],
+      "strict": false,
+      "words": ["Windows, icons and a pointer", "Visual way of interacting with a computer", "Easier for beginners than typed commands", "Relies heavily on a mouse or touch", "Graphical user interface", "What most people picture as 'using a computer'", "Point and click instead of type and enter", "Friendlier, but less precise for some tasks", "The visual, clickable way of controlling a system"]
+    },
+    {
+      "id": "cli",
+      "category": "Operating systems",
+      "answer": "CLI",
+      "aliases": [],
+      "strict": false,
+      "words": ["Typed commands instead of pointing and selecting", "Faster for experienced users", "Steeper learning curve for beginners", "Common for server administration", "No icons or windows involved", "Command line interface", "Text in, text out", "The 'black screen with typing' way of working", "Precise control through written instructions"]
+    },
+    {
+      "id": "cloud-computing",
+      "category": "Cloud and virtualisation",
+      "answer": "Cloud computing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Resources accessed over the internet", "No need to own the physical hardware", "Pay for only what you use", "Scales up or down as demand changes", "Someone else maintains the servers", "Storage and processing power on demand", "Renting processing power rather than owning it", "Accessed remotely rather than locally installed", "Delivered as a service over a network, not a box"]
+    },
+    {
+      "id": "iaas",
+      "category": "Cloud and virtualisation",
+      "answer": "IaaS",
+      "aliases": [],
+      "strict": false,
+      "words": ["Rents the basic building blocks", "Virtual servers, storage and networking", "You still manage the operating system yourself", "Most flexible, but most hands-on cloud option", "Think of it as renting raw hardware", "Infrastructure as a service", "The foundation layer, rented rather than owned", "More control, more responsibility", "Bare computing resources, delivered remotely"]
+    },
+    {
+      "id": "paas",
+      "category": "Cloud and virtualisation",
+      "answer": "PaaS",
+      "aliases": [],
+      "strict": false,
+      "words": ["Provides a ready-made environment for building software", "Underlying servers are managed for you", "Developers focus on code, not infrastructure", "Sits between raw resources and finished applications", "Platform as a service", "A workbench provided, tools included", "Removes the hassle of server setup", "Build without worrying what it runs on", "A development platform delivered over the internet"]
+    },
+    {
+      "id": "saas",
+      "category": "Cloud and virtualisation",
+      "answer": "SaaS",
+      "aliases": [],
+      "strict": false,
+      "words": ["Ready-to-use application over the internet", "No installation on your own machine", "Accessed through a browser usually", "Provider handles all the maintenance", "Subscription is common", "Software as a service", "Fully finished software, rented rather than bought", "Email and office tools are common examples", "Used instantly, maintained entirely by someone else"]
+    },
+    {
+      "id": "virtual-machine",
+      "category": "Cloud and virtualisation",
+      "answer": "Virtual machine",
+      "aliases": [],
+      "strict": false,
+      "words": ["A computer simulated inside another computer", "Behaves like a separate, real device", "Several can run on one physical device", "Isolated from others running alongside it", "Useful for testing without risking the real system", "Software pretending to be hardware", "Runs its own complete operating system", "A computer running inside another computer", "Lets one computer behave as if it were several"]
+    },
+    {
+      "id": "hypervisor",
+      "category": "Cloud and virtualisation",
+      "answer": "Hypervisor",
+      "aliases": [],
+      "strict": false,
+      "words": ["Creates and manages simulated machines", "Shares real hardware between several guests", "Can run directly on hardware or inside an operating system", "Keeps each guest isolated from the others", "The software making virtualisation possible", "Allocates real resources to virtual ones", "The layer that makes 'many computers in one' work", "Oversees several simulated machines at once", "The manager behind every virtual machine"]
+    },
+    {
+      "id": "container",
+      "category": "Cloud and virtualisation",
+      "answer": "Container",
+      "aliases": [],
+      "strict": false,
+      "words": ["Packages an application with everything it needs", "Lighter weight than a full simulated computer", "Shares the host's core system software", "Starts up much faster than a full virtual machine", "Ensures consistent behaviour across different machines", "Runs the same regardless of where it's deployed", "A portable, self-contained package for software", "'Works on my machine' solved by packaging it all together", "Isolated, but without duplicating a whole operating system"]
+    },
+    {
+      "id": "scalability",
+      "category": "Cloud and virtualisation",
+      "answer": "Scalability",
+      "aliases": [],
+      "strict": false,
+      "words": ["Ability to handle growing demand", "More resources added as needed", "A key advantage of cloud-based systems", "Avoids a service collapsing under popularity", "Can grow without a complete redesign", "Growth without breaking", "Coping gracefully as usage increases", "Handles success without falling over", "Designed to grow rather than strain"]
+    },
+    {
+      "id": "elasticity",
+      "category": "Cloud and virtualisation",
+      "answer": "Elasticity",
+      "aliases": [],
+      "strict": false,
+      "words": ["Automatically expands and shrinks resources", "Responds to real-time demand changes", "Avoids paying for unused capacity", "Resources added quickly, then released again", "A dynamic, automatic form of growth and shrinkage", "Stretches to meet a surge, then relaxes back", "Pay only while the extra capacity is actually needed", "Automatic resizing based on current load", "Grows and shrinks on its own, without manual effort"]
+    },
+    {
+      "id": "high-availability",
+      "category": "Cloud and virtualisation",
+      "answer": "High availability",
+      "aliases": [],
+      "strict": false,
+      "words": ["Designed to stay running almost all the time", "Backup systems ready to take over instantly", "Minimises unplanned downtime", "Measured in 'nines' of uptime percentage", "Critical for services that can't afford to go dark", "Built with redundancy from the start", "Keeps working even if one part fails", "Always-on by careful design", "Failure in one place doesn't stop the whole service"]
+    },
+    {
+      "id": "embedded-system",
+      "category": "Digital systems and architecture",
+      "answer": "Embedded system",
+      "aliases": [],
+      "strict": false,
+      "words": ["Built into a larger device for one purpose", "Not a general-purpose computer", "Found in washing machines and cars", "Usually invisible to the person using it", "Dedicated to a single specific job", "Runs quietly inside everyday objects", "Purpose-built, not multi-purpose", "Computing hidden inside something else entirely", "A hidden computer doing one job well"]
+    },
+    {
+      "id": "microcontroller",
+      "category": "Digital systems and architecture",
+      "answer": "Microcontroller",
+      "aliases": [],
+      "strict": false,
+      "words": ["Processor, memory and inputs on a single chip", "Brains behind many embedded devices", "Common in hobbyist electronics projects", "Cheap and low-power by design", "Runs simple, dedicated instructions", "A tiny, self-contained computer on one chip", "Found inside countless everyday appliances", "Small enough to fit almost anywhere", "The compact chip powering a dedicated device"]
+    },
+    {
+      "id": "sensor",
+      "category": "Digital systems and architecture",
+      "answer": "Sensor",
+      "aliases": [],
+      "strict": false,
+      "words": ["Detects something in the physical world", "Converts a physical quantity into a signal", "Temperature, light and motion are common examples", "Feeds information into a system", "The 'eyes and ears' of an embedded device", "Input side of a monitoring system", "Measures rather than acts", "Turns the physical world into readable data", "Provides the information, doesn't take the action"]
+    },
+    {
+      "id": "actuator",
+      "category": "Digital systems and architecture",
+      "answer": "Actuator",
+      "aliases": [],
+      "strict": false,
+      "words": ["Creates physical movement or change", "Responds to a system's decision", "Motors and valves are common examples", "The 'doing' part of an automated system", "Converts a signal into real-world action", "Output side of a control system", "Acts rather than measures", "Turns a decision into real movement", "Does something, rather than observing something"]
+    },
+    {
+      "id": "firmware",
+      "category": "Digital systems and architecture",
+      "answer": "Firmware",
+      "aliases": [],
+      "strict": false,
+      "words": ["Software built into a device's hardware", "Rarely changed by the everyday user", "Controls very basic, low-level behaviour", "Updated occasionally, not constantly", "Sits between hardware and other software", "Closer to hardware than typical applications", "Permanent-ish instructions baked into a device", "The quiet layer most people never see", "Essential, low-level, and rarely touched directly"]
+    },
+    {
+      "id": "real-time-system",
+      "category": "Digital systems and architecture",
+      "answer": "Real-time system",
+      "aliases": [],
+      "strict": false,
+      "words": ["Must respond within a guaranteed deadline", "Used where delay could be dangerous", "Found in medical devices and vehicle controls", "Predictability matters more than raw speed", "A late response counts as a failure", "A strict requirement, not a bonus", "Guarantees matter more than average performance", "Correctness includes responding on cue", "Built so delay itself becomes a failure"]
+    },
+    {
+      "id": "internet-of-things",
+      "category": "Digital systems and architecture",
+      "answer": "Internet of Things",
+      "aliases": ["IoT"],
+      "strict": false,
+      "words": ["Everyday objects connected to a network", "Smart thermostats and fitness trackers", "Devices that weren't traditionally online", "Collects and shares data automatically", "Raises new privacy and security questions", "Ordinary objects gaining network connectivity", "Billions of small connected devices", "Turns household objects into data sources", "Connected gadgets beyond traditional computers"]
+    },
+    {
+      "id": "edge-computing",
+      "category": "Digital systems and architecture",
+      "answer": "Edge computing",
+      "aliases": [],
+      "strict": false,
+      "words": ["Processes information close to where it's collected", "Reduces delay compared to a distant data centre", "Useful when an instant response matters", "Less data needs sending over a long distance", "Processing happens locally, not remotely", "Brings the processing closer to the source", "Reduces reliance on a round trip to a faraway server", "Local decision-making instead of a long-distance request", "Keeps processing near where the action happens"]
+    },
+    {
+      "id": "digital-twin",
+      "category": "Digital systems and architecture",
+      "answer": "Digital twin",
+      "aliases": [],
+      "strict": false,
+      "words": ["A virtual replica of a real-world object", "Updated continuously using live sensor data", "Used to test changes without affecting the real thing", "Mirrors behaviour of an actual physical system", "Common in engineering and manufacturing", "A simulation kept in sync with reality", "Lets you experiment safely before touching the real version", "The real thing's software shadow", "A live, synced model of something physical"]
+    },
+    {
+      "id": "system-architecture",
+      "category": "Digital systems and architecture",
+      "answer": "System architecture",
+      "aliases": [],
+      "strict": false,
+      "words": ["Overall structure of how components fit together", "Describes relationships, not just individual parts", "Decided early in a project's design", "Affects performance, cost and reliability", "The blueprint for how everything connects", "High-level design before the details are filled in", "Shapes how easily a solution can grow later", "The big-picture plan behind a built solution", "How the major pieces are organised together"]
+    },
+    {
+      "id": "bit",
+      "category": "Data representation",
+      "answer": "Bit",
+      "aliases": [],
+      "strict": false,
+      "words": ["Smallest unit of digital information", "Either a 0 or a 1", "Everything digital ultimately breaks down to these", "Eight of them typically make a larger unit", "The fundamental building block of binary", "On or off, nothing in between", "One single binary digit", "The atom of computing", "As small as digital information gets"]
+    },
+    {
+      "id": "nibble",
+      "category": "Data representation",
+      "answer": "Nibble",
+      "aliases": [],
+      "strict": false,
+      "words": ["Half of a common storage unit", "Four binary digits together", "Fits neatly into one hexadecimal character", "Rarely discussed outside low-level computing", "Smaller than the common eight-digit grouping", "A playful name for a small grouping", "Four bits, grouped as one", "A quarter the size of a common byte", "Just enough digits for one hex symbol"]
+    },
+    {
+      "id": "byte",
+      "category": "Data representation",
+      "answer": "Byte",
+      "aliases": [],
+      "strict": false,
+      "words": ["Eight binary digits grouped together", "Common unit for measuring storage", "Enough combinations to represent one character", "Building block behind every larger storage unit", "Standard grouping in most computing contexts", "Can represent 256 different values", "The everyday unit of digital storage", "One character often fits in exactly this much", "A standard-sized handful of binary digits"]
+    },
+    {
+      "id": "kilobyte",
+      "category": "Data representation",
+      "answer": "Kilobyte",
+      "aliases": [],
+      "strict": false,
+      "words": ["Roughly a thousand of the standard storage unit", "A short plain text document's rough size", "Small by modern standards", "1024 in strict binary terms", "Bigger than a single grouping of eight digits", "Smaller than the next common storage unit up", "Early storage was measured in these", "A modest chunk of digital information", "Noticeably bigger than a single everyday unit, much smaller than today's files"]
+    },
+    {
+      "id": "megabyte",
+      "category": "Data representation",
+      "answer": "Megabyte",
+      "aliases": [],
+      "strict": false,
+      "words": ["About a million of the standard storage unit", "Typical size of a short song file", "Common unit for everyday files", "Bigger than a thousand-unit grouping", "Smaller than the next step up again", "A reasonably sized photo or document", "Where most everyday file sizes used to sit", "A familiar everyday measure of file size", "Comfortably bigger than a simple text file"]
+    },
+    {
+      "id": "binary",
+      "category": "Data representation",
+      "answer": "Binary",
+      "aliases": [],
+      "strict": false,
+      "words": ["Base two number system", "Only two possible digits", "The language computers ultimately use", "Every piece of digital data reduces to this", "On and off represented numerically", "Underpins every other data format", "The most fundamental computing number system", "Just two digits, endlessly combined", "What everything eventually becomes inside a machine"]
+    },
+    {
+      "id": "hexadecimal",
+      "category": "Data representation",
+      "answer": "Hexadecimal",
+      "aliases": [],
+      "strict": false,
+      "words": ["Base sixteen number system", "Uses digits and letters together", "Shorter way to write long binary values", "Common in colour codes and memory addresses", "Letters A to F extend the usual digits", "Compact shorthand for binary", "Groups of four binary digits become one symbol", "A tidier way of writing awkward binary numbers", "Often prefixed to show it isn't ordinary decimal"]
+    },
+    {
+      "id": "ascii",
+      "category": "Data representation",
+      "answer": "ASCII",
+      "aliases": [],
+      "strict": false,
+      "words": ["Maps numbers to English letters and symbols", "Uses seven or eight digits per character", "An early standard for representing text", "Limited to a small character set", "Still underlies many modern formats", "American standard code for information interchange", "The original way computers represented plain text", "Numbers standing in for familiar characters", "Enough codes for basic English text, not much more"]
+    },
+    {
+      "id": "unicode",
+      "category": "Data representation",
+      "answer": "Unicode",
+      "aliases": [],
+      "strict": false,
+      "words": ["Represents characters from virtually every language", "Successor to a more limited older standard", "Includes emoji as well as letters", "Supports scripts an older standard never could", "Uses variable numbers of digits per character", "A truly global character encoding standard", "Covers far more than just English text", "Built to represent the whole world's writing", "The modern, much bigger character standard"]
+    },
+    {
+      "id": "pixel",
+      "category": "Data representation",
+      "answer": "Pixel",
+      "aliases": [],
+      "strict": false,
+      "words": ["Smallest controllable point on a screen", "Each one holds its own colour value", "Millions combine to form a photo", "More per inch means sharper detail", "Building block of any digital image", "A tiny coloured square or dot", "The screen equivalent of a single data point", "Zoom in far enough and you'll see these individually", "The dot that everything visual is built from"]
+    },
+    {
+      "id": "bitmap-image",
+      "category": "Media and compression",
+      "answer": "Bitmap image",
+      "aliases": [],
+      "strict": false,
+      "words": ["Made of a fixed grid of coloured dots", "Loses sharpness when scaled up", "Photographs are typically stored this way", "File size grows with more detail captured", "Every dot's colour stored individually", "Resolution-dependent by nature", "Stretch it too far and it blurs", "A photo-style picture made of countless tiny squares", "Detail fixed at the moment it was captured"]
+    },
+    {
+      "id": "vector-graphic",
+      "category": "Media and compression",
+      "answer": "Vector graphic",
+      "aliases": [],
+      "strict": false,
+      "words": ["Described using mathematical shapes", "Scales to any size without losing quality", "Common for logos and illustrations", "Smaller file size for simple designs", "Stored as instructions, not individual dots", "Redrawn freshly at any size", "Shapes rather than a fixed grid of dots", "Stretch it as far as you like, it stays sharp", "Mathematics behind the picture, not a fixed grid"]
+    },
+    {
+      "id": "lossy-compression",
+      "category": "Media and compression",
+      "answer": "Lossy compression",
+      "aliases": [],
+      "strict": false,
+      "words": ["Discards some information permanently", "Produces a much smaller file", "Common for photos and everyday audio", "Original cannot be perfectly recovered afterwards", "Trades a little quality for a lot of space", "Removes detail unlikely to be noticed", "Smaller, but never quite the same again", "Good enough quality, significantly smaller size", "Permanently sacrifices a little quality for size"]
+    },
+    {
+      "id": "lossless-compression",
+      "category": "Media and compression",
+      "answer": "Lossless compression",
+      "aliases": [],
+      "strict": false,
+      "words": ["Shrinks a file without losing any detail", "Original can be perfectly rebuilt afterwards", "Used for documents and some image formats", "Smaller file, zero quality sacrificed", "Less space saved than its more aggressive rival", "Reversible shrinking of a file", "Nothing discarded, just represented more efficiently", "Every bit comes back exactly as it was", "Efficient packing with nothing thrown away"]
+    },
+    {
+      "id": "sampling-rate",
+      "category": "Media and compression",
+      "answer": "Sampling rate",
+      "aliases": [],
+      "strict": false,
+      "words": ["How often a sound wave is measured", "Measured in thousands of times per second", "Higher means more faithful audio reproduction", "Affects file size and audio quality together", "CD-quality audio uses a common standard value", "Snapshots taken of a continuous wave", "More snapshots per second, truer sound", "Turns continuous sound into discrete measurements", "How frequently audio is measured for digital storage"]
+    },
+    {
+      "id": "bit-depth",
+      "category": "Media and compression",
+      "answer": "Bit depth",
+      "aliases": [],
+      "strict": false,
+      "words": ["How many shades or levels can be represented", "Higher means smoother gradients or sound", "Affects colour range in an image", "Also affects dynamic range in audio", "More storage used for more possible values", "Determines precision, not frequency", "Governs how many distinct levels are available", "Fine or coarse steps between extremes", "Precision of each individual measurement taken"]
+    },
+    {
+      "id": "frame-rate",
+      "category": "Media and compression",
+      "answer": "Frame rate",
+      "aliases": [],
+      "strict": false,
+      "words": ["How many still images appear each second", "Higher feels smoother to the eye", "Measured for video and games alike", "24, 30 and 60 are common values", "Choppy motion often means this is too low", "Smoothness of movement depends on this", "Flicking through stills fast enough to look fluid", "Describes motion smoothness, not image sharpness", "How quickly successive pictures are shown"]
+    },
+    {
+      "id": "codec",
+      "category": "Media and compression",
+      "answer": "Codec",
+      "aliases": [],
+      "strict": false,
+      "words": ["Compresses and decompresses media", "Needed to play back a video or audio file", "Different formats need different ones", "Balances quality against file size", "Works behind the scenes during playback", "Coder-decoder", "The translator making playback possible", "Packs media down, then unpacks it to play", "What actually squeezes and restores media files"]
+    },
+    {
+      "id": "metadata",
+      "category": "Media and compression",
+      "answer": "Metadata",
+      "aliases": [],
+      "strict": false,
+      "words": ["Information about a file, not its main content", "Includes things like date taken or author", "Hidden unless you look for it specifically", "Can reveal more than people realise", "Travels along with the file itself", "Describes a file without being the file's content", "Data about data", "The file's own background details", "Tucked inside, describing what the file is"]
+    },
+    {
+      "id": "file-format",
+      "category": "Media and compression",
+      "answer": "File format",
+      "aliases": [],
+      "strict": false,
+      "words": ["Defines how contents are structured internally", "Shown by the three or four letters after the dot", "Determines which programs can open it", "Some are open, others proprietary", "Different ones suit different purposes", "The internal recipe something follows", "Decides compatibility between programs", "What .jpg, .pdf and .mp3 all describe", "The rules behind how contents are organised"]
+    },
+    {
+      "id": "clock-speed",
+      "category": "Computer systems performance",
+      "answer": "Clock speed",
+      "aliases": [],
+      "strict": false,
+      "words": ["How many cycles a processor completes each second", "Measured in gigahertz", "Higher generally means faster processing", "Not the only factor in real-world performance", "Set by an internal timing signal", "Can sometimes be increased beyond factory settings", "The processor's internal heartbeat rate", "A number often quoted but not the whole story", "Ticks per second driving every instruction forward"]
+    },
+    {
+      "id": "core",
+      "category": "Computer systems performance",
+      "answer": "Core",
+      "aliases": [],
+      "strict": false,
+      "words": ["An independent processing unit within a chip", "Modern processors usually have several", "Each can work on a separate task", "Enables genuine parallel processing", "More of them can help with suitable workloads", "A chip within a chip, essentially", "Lets a single processor multitask for real", "Allows true simultaneous execution, not just switching quickly", "Each one its own mini processing unit"]
+    },
+    {
+      "id": "thread-scheduling",
+      "category": "Computer systems performance",
+      "answer": "Thread scheduling",
+      "aliases": [],
+      "strict": false,
+      "words": ["Decides which task runs next", "Managed by the operating system", "Balances fairness against urgency", "Happens many times every second", "Keeps a system feeling responsive overall", "The referee deciding whose turn it is", "Juggles competing demands for processor time", "Invisible decision-making behind smooth multitasking", "Chooses order and priority among waiting tasks"]
+    },
+    {
+      "id": "cache-hit",
+      "category": "Computer systems performance",
+      "answer": "Cache hit",
+      "aliases": [],
+      "strict": false,
+      "words": ["Requested information was already close by", "Much faster than fetching from further away", "A good outcome for performance", "Happens when something was recently or often used", "Improves speed without extra computation", "The lucky, fast outcome", "Found exactly where hoped, instantly", "No need to go further afield this time", "A quick win for overall system speed"]
+    },
+    {
+      "id": "cache-miss",
+      "category": "Computer systems performance",
+      "answer": "Cache miss",
+      "aliases": [],
+      "strict": false,
+      "words": ["Requested information wasn't close by after all", "Forces a slower fetch from further away", "Costs more time than its lucky counterpart", "Happens for rarely used information", "A less favourable outcome for performance", "The unlucky, slower outcome", "Not found nearby, must look elsewhere", "A small performance penalty paid occasionally", "Means going the long way round this time"]
+    },
+    {
+      "id": "bus",
+      "category": "Computer systems performance",
+      "answer": "Bus",
+      "aliases": [],
+      "strict": false,
+      "words": ["Pathway carrying signals between components", "Width affects how much can travel at once", "Several specialised ones exist in a system", "Shared route rather than a direct private link", "Connects major hardware components together", "Think of it as an internal highway", "Carries information, not passengers, despite the name", "The internal wiring everything travels along", "A shared communication channel inside a computer"]
+    },
+    {
+      "id": "address-bus",
+      "category": "Computer systems performance",
+      "answer": "Address bus",
+      "aliases": [],
+      "strict": false,
+      "words": ["Carries memory locations, not the values themselves", "Width determines how much memory can be referenced", "Works alongside a companion pathway carrying the actual values", "One-directional in simple systems", "Specifies where, not what", "Points to a location rather than its contents", "The 'which shelf' pathway, not the 'what's on it' one", "Determines the maximum memory a system can use", "Tells the system where to look, not what to fetch"]
+    },
+    {
+      "id": "data-bus",
+      "category": "Computer systems performance",
+      "answer": "Data bus",
+      "aliases": [],
+      "strict": false,
+      "words": ["Carries the actual values being transferred", "Width affects how much moves per cycle", "Works alongside a companion pathway specifying locations", "Two-directional, unlike some other internal pathways", "Moves the real content between parts", "Carries what, not where", "The 'what's on the shelf' pathway, not the location one", "Wider versions move more at once", "Transports the actual values, not their addresses"]
+    },
+    {
+      "id": "interrupt",
+      "category": "Computer systems performance",
+      "answer": "Interrupt",
+      "aliases": [],
+      "strict": false,
+      "words": ["Signal that pauses normal execution", "Demands immediate attention", "Can come from hardware or software", "Processor saves its place before responding", "Normal work resumes once it's handled", "A tap on the shoulder for the processor", "Something urgent cutting in line", "Pauses the current task to deal with something pressing", "A request that jumps the normal queue"]
+    },
+    {
+      "id": "boot-process",
+      "category": "Computer systems performance",
+      "answer": "Boot process",
+      "aliases": [],
+      "strict": false,
+      "words": ["Sequence of steps when a device powers on", "Starts with checks built into permanent memory", "Loads the operating system into working memory", "Ends with a usable, ready system", "Can be interrupted to access setup settings", "The journey from powered-off to ready-to-use", "Everything that happens before you see a desktop", "A fixed sequence followed every single startup", "The wake-up routine every device goes through"]
+    },
+    {
+      "id": "operating-system-installation",
+      "category": "Installation and maintenance",
+      "answer": "Operating system installation",
+      "aliases": [],
+      "strict": false,
+      "words": ["Puts the core software onto a device for the first time", "Often involves preparing the storage drive first", "Can be done from a disc or a USB drive", "Followed by installing individual programs afterwards", "A major step before a device is usable", "Lays down the foundation software from scratch", "The very first big software setup on new hardware", "Gets a blank machine ready to actually be used", "Deploying the base software a device needs to run"]
+    },
+    {
+      "id": "driver-installation",
+      "category": "Installation and maintenance",
+      "answer": "Driver installation",
+      "aliases": [],
+      "strict": false,
+      "words": ["Adds support for a specific piece of hardware", "Often happens automatically nowadays", "Needed before new equipment works properly", "Can require a restart to finish", "Sometimes downloaded directly from a manufacturer", "Teaches the system how to use something new", "Fills the gap between generic software and specific hardware", "Gets fresh hardware properly recognised and usable", "Finishing touch before new equipment actually works"]
+    },
+    {
+      "id": "patch",
+      "category": "Installation and maintenance",
+      "answer": "Patch",
+      "aliases": [],
+      "strict": false,
+      "words": ["Small fix applied to existing software", "Often addresses a security weakness", "Smaller in scope than a full new version", "Applied without replacing the whole program", "Released as problems are discovered", "A targeted repair, not a redesign", "Closes a specific gap or fixes a specific bug", "Quick, focused correction between bigger releases", "A small correction slotted into existing software"]
+    },
+    {
+      "id": "update",
+      "category": "Installation and maintenance",
+      "answer": "Update",
+      "aliases": [],
+      "strict": false,
+      "words": ["Brings software to its latest minor version", "Can include new features as well as fixes", "Usually free for existing users", "Smaller step than a full major version change", "Applied regularly to stay current", "Keeps existing software current, not brand new", "The routine refresh most software prompts for", "A step forward, but not a complete overhaul", "Regular refinement rather than a whole new product"]
+    },
+    {
+      "id": "upgrade",
+      "category": "Installation and maintenance",
+      "answer": "Upgrade",
+      "aliases": [],
+      "strict": false,
+      "words": ["Moves to a significantly newer version or better hardware", "Can involve a cost unlike routine fixes", "Bigger leap than a simple refresh", "Might require new compatible equipment", "Brings substantial new capability", "A meaningful step up, not just a tweak", "Often the bigger, paid-for sibling of a routine refresh", "Sometimes hardware, sometimes software, always a step forward", "A genuine leap forward, not a minor touch-up"]
+    },
+    {
+      "id": "disk-partition",
+      "category": "Installation and maintenance",
+      "answer": "Disk partition",
+      "aliases": [],
+      "strict": false,
+      "words": ["Divides one physical drive into separate sections", "Each section can hold its own file system", "Useful for keeping systems and personal files apart", "Appears to the user as separate drives", "Set up before or during installation", "Splits one drive into logically separate pieces", "One physical drive, multiple usable sections", "Carves a single drive into distinct areas", "Keeps different kinds of content cleanly separated"]
+    },
+    {
+      "id": "formatting",
+      "category": "Installation and maintenance",
+      "answer": "Formatting",
+      "aliases": [],
+      "strict": false,
+      "words": ["Prepares a drive to store files", "Erases existing content in the process", "Sets up the structure a file system needs", "Necessary before first use of new storage", "Can also be used to wipe a drive clean", "Resets a drive to a clean, usable state", "Gets raw storage ready to actually hold files", "Clears everything and lays the groundwork fresh", "Prepares empty storage to be filled properly"]
+    },
+    {
+      "id": "system-image",
+      "category": "Installation and maintenance",
+      "answer": "System image",
+      "aliases": [],
+      "strict": false,
+      "words": ["Complete snapshot of a working setup", "Includes installed programs and settings together", "Used to restore everything at once after a failure", "Larger than backing up personal files alone", "Captures the whole working state, not just documents", "A full copy, ready to restore everything in one go", "Freezes an entire working setup for safekeeping", "Rebuilds a machine exactly as it was", "Covers the whole machine's state, not just data"]
+    },
+    {
+      "id": "restore-point",
+      "category": "Installation and maintenance",
+      "answer": "Restore point",
+      "aliases": [],
+      "strict": false,
+      "words": ["Saved snapshot of settings at a moment in time", "Lets you undo a recent change that caused problems", "Created automatically before major changes", "Smaller in scope than a full system backup", "Useful after a bad driver or update", "A rewind button for recent configuration changes", "Snapshot focused on settings, not personal files", "Quick undo for recent system-level changes", "A safety net taken just before risky changes"]
+    },
+    {
+      "id": "preventive-maintenance",
+      "category": "Installation and maintenance",
+      "answer": "Preventive maintenance",
+      "aliases": [],
+      "strict": false,
+      "words": ["Carried out before a problem actually occurs", "Includes regular cleaning and checks", "Reduces the chance of unexpected failure", "Scheduled rather than reactive", "Cheaper in the long run than fixing a crisis", "Looking after equipment before it breaks down", "Routine care to avoid bigger problems later", "An ounce of upkeep instead of a pound of repair", "Planned care rather than waiting for a breakdown"]
+    },
+    {
+      "id": "help-desk",
+      "category": "Digital support and service management",
+      "answer": "Help desk",
+      "aliases": [],
+      "strict": false,
+      "words": ["First point of contact for technical problems", "Logs and tracks reported issues", "Often works through phone, chat or email", "Front line of IT support", "Escalates complex issues onward if needed", "Where a stuck user turns first", "The friendly first stop for tech trouble", "Takes the initial report and starts the process", "Where problems are first reported and recorded"]
+    },
+    {
+      "id": "service-desk",
+      "category": "Digital support and service management",
+      "answer": "Service desk",
+      "aliases": [],
+      "strict": false,
+      "words": ["Broader than a simple contact point for faults alone", "Also handles requests, not just problems", "Central hub for all IT support interactions", "Often follows a formal, structured process", "Covers the wider relationship with users", "A wider version of a familiar first-contact role", "Handles requests as well as things going wrong", "The organised hub behind all IT interactions", "More structured and complete than a basic contact line"]
+    },
+    {
+      "id": "incident-itsm",
+      "category": "Digital support and service management",
+      "answer": "Incident",
+      "aliases": [],
+      "strict": false,
+      "words": ["An unplanned interruption to normal service", "Logged so it can be tracked and resolved", "Priority depends on how much impact it causes", "Different from a request for something new", "Something going wrong, reported and tracked", "The 'something's broken' report", "An unexpected disruption needing a fix", "What gets logged when service stops working properly", "Reported, tracked, and eventually resolved"]
+    },
+    {
+      "id": "problem-management",
+      "category": "Digital support and service management",
+      "answer": "Problem management",
+      "aliases": [],
+      "strict": false,
+      "words": ["Looks for the underlying cause behind repeated faults", "Aims to prevent the same fault recurring", "Goes deeper than fixing one instance", "Can involve long-term investigation", "Reduces future reported faults overall", "Treats the disease, not just the symptom", "Looks past the immediate fix to the real cause", "Aims for fewer repeat reports in future", "Addresses the root issue behind recurring faults"]
+    },
+    {
+      "id": "change-management",
+      "category": "Digital support and service management",
+      "answer": "Change management",
+      "aliases": [],
+      "strict": false,
+      "words": ["Controls how modifications are planned and approved", "Reduces risk from unplanned alterations", "Involves assessing impact before acting", "Documents who approved what and when", "Applies to systems as well as processes", "Keeps modifications deliberate, not accidental", "A formal approval process before altering live systems", "Careful planning before anything in production is touched", "Structured oversight for anything that might disrupt service"]
+    },
+    {
+      "id": "escalation",
+      "category": "Digital support and service management",
+      "answer": "Escalation",
+      "aliases": [],
+      "strict": false,
+      "words": ["Passing an issue to someone with more expertise", "Happens when the first point of contact can't resolve it", "Can also happen when time limits are exceeded", "Moves a case up a level of seniority", "A structured 'pass it up the chain' process", "Handing something trickier further up the ladder", "Moves an unresolved issue to the next tier", "What happens when the first attempt isn't enough", "Bumping something up when frontline support can't fix it"]
+    },
+    {
+      "id": "sla",
+      "category": "Digital support and service management",
+      "answer": "SLA",
+      "aliases": [],
+      "strict": false,
+      "words": ["Formal agreement about expected service standards", "Specifies response and resolution time targets", "Breaching it can have contractual consequences", "Agreed between a provider and a customer", "Sets measurable expectations in writing", "Service level agreement", "The promise written down and measured against", "Defines what 'good enough' actually means, in writing", "Targets a provider is formally held to"]
+    },
+    {
+      "id": "knowledge-base",
+      "category": "Digital support and service management",
+      "answer": "Knowledge base",
+      "aliases": [],
+      "strict": false,
+      "words": ["Collected library of solutions and guidance", "Helps resolve common issues without repeated escalation", "Grows as new problems are documented", "Searchable reference for support staff and users", "Captures lessons so they aren't relearned each time", "A shared memory of past fixes", "Where solved problems get written down for next time", "Turns past fixes into future shortcuts", "A searchable record of what's already been solved"]
+    },
+    {
+      "id": "troubleshooting",
+      "category": "Digital support and service management",
+      "answer": "Troubleshooting",
+      "aliases": [],
+      "strict": false,
+      "words": ["Systematic process of finding and fixing a fault", "Starts with gathering information about the symptoms", "Narrows down possible causes one by one", "Tests a hypothesis before moving to the next", "Common everyday IT support skill", "Working through a fault logically, step by step", "Eliminating possibilities until the real cause is found", "The detective work behind fixing a reported fault", "Methodical diagnosis rather than guesswork"]
+    },
+    {
+      "id": "root-cause-analysis",
+      "category": "Digital support and service management",
+      "answer": "Root cause analysis",
+      "aliases": [],
+      "strict": false,
+      "words": ["Digs past the symptoms to the real origin", "Asks 'why' repeatedly to get to the bottom of it", "Aims to prevent recurrence, not just patch it once", "Often follows a significant or repeated incident", "Looks beyond the obvious, immediate trigger", "Treats the actual origin, not just the visible effect", "Keeps asking why until the true origin is found", "Goes deeper than the first, obvious explanation", "Finding the true starting point of a repeated fault"]
+    }
+  ]
+}

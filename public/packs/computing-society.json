@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "id": "computing-society",
+  "title": "Computing: Digital Society & Emerging Tech",
+  "puzzles": [
+    {
+      "id": "copyright",
+      "category": "Ethics, law and professional practice",
+      "answer": "Copyright",
+      "aliases": [],
+      "strict": false,
+      "words": ["Protects original creative work automatically", "No formal registration usually required", "Covers code, music, writing and images alike", "Lasts for a set number of years", "Gives the creator control over copying and use", "Kicks in the moment something original is made", "Protects the expression, not just the idea", "Automatic protection, no paperwork needed to start it", "Gives creators the final say over their own work"]
+    },
+    {
+      "id": "software-licence",
+      "category": "Ethics, law and professional practice",
+      "answer": "Software licence",
+      "aliases": [],
+      "strict": false,
+      "words": ["Legal terms for using a program", "Defines what you're actually allowed to do with it", "Can restrict copying, sharing or modifying", "Accepted, often unread, before installation", "Different kinds offer very different levels of freedom", "The rulebook you agreed to without reading", "Spells out what's permitted, and what definitely isn't", "Sits between the creator's rights and your actual use", "The agreement governing how a program may be used"]
+    },
+    {
+      "id": "open-source-licence",
+      "category": "Ethics, law and professional practice",
+      "answer": "Open source licence",
+      "aliases": [],
+      "strict": false,
+      "words": ["Grants permission to view and change the underlying work", "Often requires sharing improvements back", "Still carries real legal conditions attached", "Free to use doesn't mean free of any rules", "Encourages community contribution and transparency", "Freedom with conditions, not a free-for-all", "Freely available, but still with genuine obligations", "Permission to inspect, modify and redistribute, with terms", "The legal basis behind freely available, editable projects"]
+    },
+    {
+      "id": "gdpr",
+      "category": "Ethics, law and professional practice",
+      "answer": "GDPR",
+      "aliases": [],
+      "strict": false,
+      "words": ["Major regulation protecting personal information", "Applies across the European Union and beyond", "Gives individuals rights over their own records", "Requires organisations to justify what they collect", "Breaches can lead to significant financial penalties", "General data protection regulation", "A big, heavily enforced privacy regulation", "Forces organisations to treat personal information carefully", "The regulation behind endless cookie consent banners"]
+    },
+    {
+      "id": "data-protection-act",
+      "category": "Ethics, law and professional practice",
+      "answer": "Data Protection Act",
+      "aliases": [],
+      "strict": false,
+      "words": ["UK legislation governing personal information", "Works alongside a wider European framework", "Sets out principles organisations must follow", "Gives individuals the right to see their own records", "Applies to how organisations collect and store information", "British law sitting alongside the bigger European regulation", "Covers how UK organisations must handle personal records", "National legislation enforcing responsible information handling", "The UK's own legal framework for personal information"]
+    },
+    {
+      "id": "computer-misuse-act",
+      "category": "Ethics, law and professional practice",
+      "answer": "Computer Misuse Act",
+      "aliases": [],
+      "strict": false,
+      "words": ["UK law covering unauthorised digital access", "Criminalises breaking into systems without permission", "Covers hacking as well as spreading malicious software", "Predates modern data protection legislation", "Makes certain digital intrusions a criminal offence", "The UK law that makes hacking illegal", "Covers unauthorised access, not just data privacy", "Targets the intrusion itself, not just its results", "Criminalises unauthorised entry into digital systems"]
+    },
+    {
+      "id": "equality-act",
+      "category": "Ethics, law and professional practice",
+      "answer": "Equality Act",
+      "aliases": [],
+      "strict": false,
+      "words": ["UK legislation against unfair treatment", "Covers disability among other protected groups", "Relevant to digital accessibility requirements", "Requires reasonable adjustments to be made", "Applies well beyond just computing contexts", "Underpins the legal case for accessible design", "Protects against discrimination across many areas of life", "Relevant whenever a digital service excludes disabled users", "Legal grounding behind reasonable accessibility adjustments"]
+    },
+    {
+      "id": "intellectual-property",
+      "category": "Ethics, law and professional practice",
+      "answer": "Intellectual property",
+      "aliases": [],
+      "strict": false,
+      "words": ["Ownership of an idea or creation", "Covers inventions, designs and creative works", "Includes copyright, trademarks and patents together", "Protects value that isn't physical", "Can be licensed, sold or defended legally", "Ownership of something you can't physically hold", "Covers created value, not physical possessions", "The broad umbrella covering copyright and patents alike", "Legal recognition that an idea or creation belongs to someone"]
+    },
+    {
+      "id": "professional-conduct",
+      "category": "Ethics, law and professional practice",
+      "answer": "Professional conduct",
+      "aliases": [],
+      "strict": false,
+      "words": ["Expected standard of behaviour at work", "Covers honesty, competence and respect for others", "Often set out by an industry body", "Breaching it can affect someone's career", "Guides decisions where the law alone doesn't", "The unwritten rules on top of the written law", "Acting properly even when nobody's strictly checking", "Industry expectations beyond the bare legal minimum", "How a competent, trustworthy practitioner is expected to behave"]
+    },
+    {
+      "id": "environmental-impact",
+      "category": "Ethics, law and professional practice",
+      "answer": "Environmental impact",
+      "aliases": [],
+      "strict": false,
+      "words": ["Effect of technology on the planet", "Includes energy use and electronic waste", "Data centres consume significant resources", "A growing consideration in system design", "Weighed alongside cost and performance now", "The planet's bill for all this computing", "Increasingly factored into responsible design decisions", "Energy, waste and resources, not just code quality", "The ecological cost behind the convenience of technology"]
+    },
+    {
+      "id": "e-commerce",
+      "category": "Digital business and service delivery",
+      "answer": "E-commerce",
+      "aliases": [],
+      "strict": false,
+      "words": ["Buying and selling conducted online", "Relies on secure payment processing", "Removed the need for a physical shop for many businesses", "Grew massively alongside home internet access", "Covers everything from marketplaces to single online stores", "Shopping without ever entering a physical building", "Transactions happening entirely over the internet", "The online alternative to a traditional storefront", "Trade conducted entirely through a website or app"]
+    },
+    {
+      "id": "e-government",
+      "category": "Digital business and service delivery",
+      "answer": "E-government",
+      "aliases": [],
+      "strict": false,
+      "words": ["Public services delivered digitally", "Includes online tax returns and applications", "Aims to make official processes more convenient", "Raises questions about digital exclusion", "Reduces reliance on paper forms and queues", "Official public services, available without visiting an office", "Bureaucracy, but online instead of in person", "Digital front door to official services", "Official processes moved from paper to a screen"]
+    },
+    {
+      "id": "crm",
+      "category": "Digital business and service delivery",
+      "answer": "CRM",
+      "aliases": [],
+      "strict": false,
+      "words": ["Tracks interactions with customers over time", "Centralises contact history and preferences", "Helps a business personalise its communication", "Used heavily in sales and support teams", "Customer relationship management", "Keeps every customer interaction in one place", "Software built around maintaining good customer relationships", "Remembers customers so a business doesn't have to", "A system for managing ongoing customer relationships"]
+    },
+    {
+      "id": "erp",
+      "category": "Digital business and service delivery",
+      "answer": "ERP",
+      "aliases": [],
+      "strict": false,
+      "words": ["Joins up core business functions in one system", "Covers finance, stock and staffing together", "Reduces duplicated effort across departments", "Large organisations often rely heavily on one", "A well-known category of business management software", "One system tying together many business departments", "Avoids separate departments working from separate records", "The backbone system behind a large organisation's operations", "Integrates processes that might otherwise sit in separate silos"]
+    },
+    {
+      "id": "e-learning",
+      "category": "Digital business and service delivery",
+      "answer": "E-learning",
+      "aliases": [],
+      "strict": false,
+      "words": ["Education delivered through digital means", "Allows study away from a physical classroom", "Grew rapidly in popularity during recent years", "Includes videos, quizzes and online discussion", "Flexible around a learner's own schedule", "Studying without needing to be in one physical place", "Education that fits around your own timetable", "Classroom content delivered through a screen instead", "Educational content and activity delivered digitally"]
+    },
+    {
+      "id": "teleworking",
+      "category": "Digital business and service delivery",
+      "answer": "Teleworking",
+      "aliases": ["Remote working"],
+      "strict": false,
+      "words": ["Working away from a traditional office", "Relies on reliable internet and communication tools", "Became far more common in recent years", "Raises questions about security outside the office", "Blurs the line between home and workplace", "Doing the job without commuting to an office at all", "The office, wherever you happen to open a laptop", "Work carried out away from a central location", "Connected well enough to work from almost anywhere"]
+    },
+    {
+      "id": "automation",
+      "category": "Digital business and service delivery",
+      "answer": "Automation",
+      "aliases": [],
+      "strict": false,
+      "words": ["Tasks carried out without ongoing human input", "Reduces repetitive manual effort", "Can run on a schedule or trigger", "Raises concerns about certain jobs changing", "Frees people up for less repetitive work", "Letting a machine handle the repetitive bits", "Doing the boring parts so people don't have to", "Set it running once, let it repeat itself", "Replacing repeated manual effort with a self-running process"]
+    },
+    {
+      "id": "artificial-intelligence",
+      "category": "Digital business and service delivery",
+      "answer": "Artificial intelligence",
+      "aliases": ["AI"],
+      "strict": false,
+      "words": ["Systems that mimic aspects of human reasoning", "Covers a broad range of techniques and applications", "Includes recognising patterns and making predictions", "Raises ethical questions about bias and oversight", "Broader umbrella term than one specific technique", "Machines doing tasks that once needed a human mind", "The broad field, not any single specific method", "Technology aiming to replicate aspects of thinking", "An umbrella covering many different 'smart' techniques"]
+    },
+    {
+      "id": "machine-learning",
+      "category": "Digital business and service delivery",
+      "answer": "Machine learning",
+      "aliases": ["ML"],
+      "strict": false,
+      "words": ["Improves performance using lots of past examples", "Doesn't follow explicitly hand-written rules", "Trained using large amounts of past data", "A specific approach within a wider field", "Used for things like recommendations and predictions", "Gets better the more examples it's shown", "Picks up patterns instead of following fixed instructions", "A particular technique within the broader 'smart computing' field", "Trained on data rather than explicitly programmed line by line"]
+    },
+    {
+      "id": "generative-ai",
+      "category": "Digital business and service delivery",
+      "answer": "Generative AI",
+      "aliases": [],
+      "strict": false,
+      "words": ["Produces new content rather than just analysing it", "Can create text, images or audio", "Trained on vast amounts of existing material", "Raises fresh questions about originality and accuracy", "A recent, rapidly growing area of interest", "Creates something new instead of just sorting or predicting", "Writes, draws or composes rather than simply classifying", "The content-creating branch of smart computing", "Produces fresh material based on patterns it has learned"]
+    },
+    {
+      "id": "smart-device",
+      "category": "Emerging technology and IoT",
+      "answer": "Smart device",
+      "aliases": [],
+      "strict": false,
+      "words": ["Connects to a network for added features", "More capable than its traditional, offline equivalent", "Can be monitored or controlled remotely", "Often collects data about its own use", "Umbrella term for many connected gadgets", "An everyday object made noticeably more capable by connectivity", "Adds a network connection to something ordinary", "Gains remote control at the cost of needing a connection", "A gadget gaining new ability purely through connectivity"]
+    },
+    {
+      "id": "wearable-technology",
+      "category": "Emerging technology and IoT",
+      "answer": "Wearable technology",
+      "aliases": [],
+      "strict": false,
+      "words": ["Worn directly on the body", "Tracks health or activity continuously", "Smartwatches and fitness bands are examples", "Syncs data to a paired phone or app", "Designed to be unobtrusive during everyday life", "Computing small enough to wear without thinking about it", "Tracks you throughout the day, quietly", "Electronics that live on your wrist or clothing", "Compact devices designed to be worn continuously"]
+    },
+    {
+      "id": "smart-home",
+      "category": "Emerging technology and IoT",
+      "answer": "Smart home",
+      "aliases": [],
+      "strict": false,
+      "words": ["Household devices connected and controllable remotely", "Includes lighting, heating and security together", "Often managed through a single app or voice assistant", "Raises questions about privacy inside the house", "Automates everyday domestic routines", "A house where the devices talk to each other", "Lighting and heating controlled from a phone, not a switch", "Domestic routines handled automatically rather than manually", "Everyday household devices networked together for convenience"]
+    },
+    {
+      "id": "rfid",
+      "category": "Emerging technology and IoT",
+      "answer": "RFID",
+      "aliases": [],
+      "strict": false,
+      "words": ["Identifies objects using radio signals", "Doesn't require direct line of sight", "Used in contactless stock tracking", "Found in security passes and tagging systems", "Radio frequency identification", "Reads a tag without even needing to see it", "Lets a scanner identify something from a short distance", "The invisible technology behind many swipe-free passes", "Wireless tagging used throughout logistics and access control"]
+    },
+    {
+      "id": "nfc",
+      "category": "Emerging technology and IoT",
+      "answer": "NFC",
+      "aliases": [],
+      "strict": false,
+      "words": ["Works only over a very short distance", "Used for contactless payments", "Devices must be held close together to connect", "Common in modern smartphones", "Near field communication", "Tap-to-pay technology on a phone or card", "Needs devices practically touching to work at all", "The short-range tech behind a contactless tap", "Extremely short-range wireless connection for quick exchanges"]
+    },
+    {
+      "id": "gps",
+      "category": "Emerging technology and IoT",
+      "answer": "GPS",
+      "aliases": [],
+      "strict": false,
+      "words": ["Determines location using satellites", "Used for navigation apps and mapping", "Relies on signals from multiple satellites at once", "Accuracy can suffer indoors or in cities", "Global positioning system", "Satellites telling a device exactly where it is", "The technology behind turn-by-turn directions", "Pinpoints location by listening to orbiting satellites", "Satellite-based positioning used in countless everyday apps"]
+    },
+    {
+      "id": "5g",
+      "category": "Emerging technology and IoT",
+      "answer": "5G",
+      "aliases": [],
+      "strict": false,
+      "words": ["Latest widely deployed mobile network standard", "Offers significantly faster speeds than its predecessor", "Supports many more connected devices at once", "Enables lower delay for real-time applications", "Infrastructure for the growing number of connected devices", "The mobile network generation after the previous standard", "Faster, more capable successor to earlier mobile networks", "Built to support an explosion of connected gadgets", "Current-generation mobile network supporting high-speed connectivity"]
+    },
+    {
+      "id": "bluetooth",
+      "category": "Emerging technology and IoT",
+      "answer": "Bluetooth",
+      "aliases": [],
+      "strict": false,
+      "words": ["Short-range wireless connection between devices", "Common for headphones and other accessories", "Pairs two devices before they can communicate", "Lower power than many other wireless methods", "Named after a historical Scandinavian figure", "Wireless technology behind countless paired accessories", "Why headphones no longer need a cable", "Short-range pairing technology for nearby accessories", "Connects nearby devices without any physical cable"]
+    },
+    {
+      "id": "qr-code",
+      "category": "Emerging technology and IoT",
+      "answer": "QR code",
+      "aliases": [],
+      "strict": false,
+      "words": ["Square pattern scanned by a camera", "Links instantly to a website or piece of information", "Became far more common during recent years", "Readable from various angles and distances", "Stands for a fast-reading scannable pattern", "A scannable square linking straight to a destination", "Point a camera at it, arrive somewhere instantly", "Became a familiar sight on menus and posters", "A printed pattern that opens a link when scanned"]
+    },
+    {
+      "id": "cloud-storage",
+      "category": "Emerging technology and IoT",
+      "answer": "Cloud storage",
+      "aliases": [],
+      "strict": false,
+      "words": ["Files kept on remote servers, not locally", "Accessible from multiple devices at once", "Often includes automatic backup and sharing", "Depends on an internet connection to use fully", "Maintained by a third-party provider", "Your files, kept safe on someone else's servers", "Available anywhere, as long as you're connected", "No longer tied to a single physical device", "Remote space reachable from any connected device"]
+    },
+    {
+      "id": "screen-reader",
+      "category": "Digital inclusion and accessibility",
+      "answer": "Screen reader",
+      "aliases": [],
+      "strict": false,
+      "words": ["Converts a visual display into speech", "Essential tool for blind and low-vision users", "Relies on well-structured, labelled content", "Reads buttons, links and headings aloud", "Navigates using keyboard commands, not a mouse", "Turns a visual interface into something audible", "Depends entirely on good underlying structure to work well", "Lets someone browse without ever looking at a display", "Assistive software that speaks a page's content aloud"]
+    },
+    {
+      "id": "alt-text",
+      "category": "Digital inclusion and accessibility",
+      "answer": "Alt text",
+      "aliases": [],
+      "strict": false,
+      "words": ["Written description attached to an image", "Read aloud by assistive software", "Shown if an image fails to load", "Should describe meaning, not just appearance", "Easy to add, often forgotten", "The words standing in for a picture", "What a screen reader says instead of showing a picture", "A short description doing an image's job for it", "Written words standing in for an image that can't be seen"]
+    },
+    {
+      "id": "captioning",
+      "category": "Digital inclusion and accessibility",
+      "answer": "Captioning",
+      "aliases": [],
+      "strict": false,
+      "words": ["Text version of spoken audio", "Helps deaf and hard-of-hearing viewers", "Also useful in noisy or silent environments", "Synced to appear alongside the matching speech", "Can be generated automatically or written by hand", "Subtitles for speech, synced to the moment it's said", "Makes audio content accessible without needing to hear it", "Useful whether you can't hear or simply can't right now", "Turns spoken words into text displayed in real time"]
+    },
+    {
+      "id": "colour-contrast",
+      "category": "Digital inclusion and accessibility",
+      "answer": "Colour contrast",
+      "aliases": [],
+      "strict": false,
+      "words": ["Difference in brightness between text and background", "Measured against defined accessibility guidelines", "Poor levels make text hard to read", "Especially important for visually impaired users", "Checked using dedicated measuring tools", "How clearly text stands out from what's behind it", "Low difference here makes reading genuinely difficult", "A measurable standard, not just a visual preference", "The readability gap between foreground and background shades"]
+    },
+    {
+      "id": "keyboard-navigation",
+      "category": "Digital inclusion and accessibility",
+      "answer": "Keyboard navigation",
+      "aliases": [],
+      "strict": false,
+      "words": ["Using a site or app without a mouse", "Tab key moves between interactive elements", "Essential for many users with motor impairments", "Relies on a clear, visible focus indicator", "A core accessibility requirement for any interface", "Getting around entirely without ever touching a mouse", "Tabbing from one control to the next in order", "Depends on always being able to see where focus sits", "Full control through the keys alone, no pointer needed"]
+    },
+    {
+      "id": "semantic-html",
+      "category": "Digital inclusion and accessibility",
+      "answer": "Semantic HTML",
+      "aliases": [],
+      "strict": false,
+      "words": ["Markup chosen for meaning, not just appearance", "Headings and buttons marked as what they actually are", "Helps assistive technology understand a page's structure", "Improves both accessibility and searchability", "Avoids using generic elements for everything", "Naming things properly instead of just making them look right", "Structure that actually describes what each part is for", "Why a button should be marked up as a button", "Markup that tells assistive technology what things truly are"]
+    },
+    {
+      "id": "responsive-interface",
+      "category": "Digital inclusion and accessibility",
+      "answer": "Responsive interface",
+      "aliases": [],
+      "strict": false,
+      "words": ["Adjusts to different screen sizes and input methods", "Benefits users with varying devices and needs", "Avoids forcing one fixed layout on everyone", "Can improve usability for assistive technology too", "Considers more than just desktop and mobile alone", "Comfortable to use whatever device someone has", "Adapts rather than assuming everyone's setup is identical", "Flexible enough to suit varied needs, not just varied screens", "Designed to work well across a wide range of situations"]
+    },
+    {
+      "id": "digital-divide",
+      "category": "Digital inclusion and accessibility",
+      "answer": "Digital divide",
+      "aliases": [],
+      "strict": false,
+      "words": ["Gap between those with and without good access", "Covers device ownership as well as connectivity", "Affects education and employment opportunities", "Can relate to cost, location or skills", "A barrier beyond just individual disability", "The gap between the connected and the left behind", "Not everyone starts from the same access or skill level", "Affects opportunity long before any single website is involved", "A broader inequality in access to technology and connectivity"]
+    },
+    {
+      "id": "assistive-technology",
+      "category": "Digital inclusion and accessibility",
+      "answer": "Assistive technology",
+      "aliases": [],
+      "strict": false,
+      "words": ["Tools that help people overcome a barrier", "Ranges from simple aids to complex software", "Tailored to a specific need or disability", "Works best alongside genuinely accessible design", "Includes screen readers among many other tools", "Any tool designed to bridge a particular barrier", "Ranges from a simple switch to complex adaptive software", "Only works as well as the design it's applied to", "Equipment built specifically to support someone's particular need"]
+    },
+    {
+      "id": "inclusive-design",
+      "category": "Digital inclusion and accessibility",
+      "answer": "Inclusive design",
+      "aliases": [],
+      "strict": false,
+      "words": ["Considers diverse needs from the very start", "Benefits far more people than its original target group", "Treats accessibility as integral, not an afterthought", "Avoids retrofitting fixes after launch", "Good for everyone, not just the originally intended group", "Planned from day one with everyone in mind", "Often ends up helping far beyond the original intended group", "Building it in from the start, rather than bolting it on later", "Planning for a wide range of needs right from the outset"]
+    }
+  ]
+}
