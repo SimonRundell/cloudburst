@@ -31,14 +31,14 @@
       "words": [
         "Marvel",
         "Thanos",
-        "golden gauntlet",
+        "golden glove",
         "snap",
         "Wakanda",
         "Titan",
         "Doctor Strange",
-        "six cosmic stones",
+        "six stones",
         "2018",
-        "Earth's mightiest heroes"
+        "Earth's Mightiest Heroes"
       ]
     },
     {
@@ -68,7 +68,7 @@
       "strict": false,
       "words": [
         "Marvel",
-        "evil AI villain",
+        "rogue AI",
         "Sokovia",
         "Vision",
         "Wanda",
@@ -76,7 +76,7 @@
         "Tony Stark",
         "Hulkbuster",
         "2015",
-        "Earth's mightiest heroes"
+        "Earth's Mightiest Heroes"
       ]
     },
     {
@@ -152,7 +152,7 @@
         "cave",
         "armour",
         "2008",
-        "Jericho missile demo"
+        "genius, billionaire, playboy, philanthropist"
       ]
     },
     {
@@ -182,7 +182,7 @@
       "strict": false,
       "words": [
         "Marvel",
-        "Ben Kingsley twist",
+        "Trevor Slattery",
         "Aldrich Killian",
         "Pepper Potts",
         "house attack",
@@ -221,14 +221,14 @@
       "words": [
         "Marvel",
         "Aether",
-        "Svartalfheim army",
+        "Svartalfheim",
         "Malekith",
         "Asgard",
         "Loki",
         "Jane Foster",
         "Infinity Stone",
         "2013",
-        "Odin's son"
+        "Odinson"
       ]
     },
     {
@@ -260,13 +260,13 @@
         "Marvel",
         "Gorr",
         "Jane Foster",
-        "Jane's transformation",
+        "hammer-wielding warrior",
         "Zeus",
         "Guardians",
         "Stormbreaker",
         "New Asgard",
         "2022",
-        "Asgardian prince"
+        "Odinson"
       ]
     },
     {
@@ -304,7 +304,7 @@
         "Sovereign",
         "family",
         "2017",
-        "Yondu's funeral"
+        "Star-Lord's crew"
       ]
     },
     {
@@ -315,13 +315,13 @@
       "strict": false,
       "words": [
         "Marvel",
-        "mad scientist villain",
+        "mad geneticist",
         "Rocket",
         "Lylla",
         "Adam Warlock",
         "Counter-Earth",
         "Groot",
-        "Rocket's backstory arc",
+        "Star-Lord's crew",
         "2023",
         "animal experiments"
       ]
@@ -355,7 +355,7 @@
         "Marvel",
         "Wanda",
         "America Chavez",
-        "alternate universes",
+        "parallel universes",
         "Illuminati",
         "Darkhold",
         "Wong",
@@ -399,7 +399,7 @@
         "Ironheart",
         "vibranium nation",
         "2022",
-        "legacy passed down"
+        "the hero's mantle"
       ]
     },
     {
@@ -409,7 +409,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "superhero studio",
+        "MCU",
         "Carol Danvers",
         "Skrulls",
         "Kree",
@@ -454,7 +454,7 @@
         "Yellowjacket",
         "Pym Particles",
         "shrinking",
-        "subatomic world",
+        "subatomic realm",
         "2015",
         "heist"
       ]
@@ -469,13 +469,13 @@
         "Marvel",
         "Janet van Dyne",
         "Ghost",
-        "subatomic world",
+        "subatomic realm",
         "Scott Lang",
         "Hope",
         "Pym Particles",
         "Luis",
         "2018",
-        "Evangeline Lilly's role"
+        "shrinking heroine"
       ]
     },
     {
@@ -487,14 +487,14 @@
       "words": [
         "Marvel",
         "Kang",
-        "subatomic world",
+        "shrinking dimension",
         "Cassie Lang",
         "MODOK",
         "Janet",
         "Hope",
         "Scott Lang",
         "2023",
-        "Paul Rudd's hero"
+        "the shrinking Avenger"
       ]
     },
     {
@@ -513,7 +513,7 @@
         "General Ross",
         "green giant",
         "2008",
-        "Edward Norton's role"
+        "Edward Norton"
       ]
     },
     {
@@ -543,8 +543,8 @@
       "strict": false,
       "words": [
         "Marvel",
-        "Simu Liu's role",
-        "power bracelets",
+        "Simu Liu",
+        "ancient armbands",
         "Xu Wenwu",
         "Katy",
         "Ta Lo",
@@ -641,8 +641,8 @@
         "Miles Morales",
         "Gwen Stacy",
         "Kingpin",
-        "cartoon pig hero",
-        "black-and-white hero",
+        "Peter Porker",
+        "monochrome detective hero",
         "Prowler",
         "Brooklyn",
         "2018",
@@ -658,12 +658,12 @@
       "words": [
         "Sony",
         "Miles Morales",
-        "multiversal police force",
+        "the guardian task force",
         "Miguel O'Hara",
         "Gwen Stacy",
         "Spot",
         "Earth-42",
-        "alternate dimensions",
+        "alternate realities",
         "2023",
         "animation"
       ]
@@ -684,7 +684,7 @@
         "Tom Hardy",
         "lobster tank",
         "2018",
-        "alien parasite"
+        "black alien suit"
       ]
     },
     {
@@ -695,15 +695,15 @@
       "strict": false,
       "words": [
         "Sony",
-        "serial killer symbiote",
-        "Woody Harrelson's role",
+        "crimson symbiote",
+        "Woody Harrelson",
         "Eddie Brock",
         "Shriek",
         "symbiote",
         "red",
         "San Francisco",
         "2021",
-        "black symbiote hero"
+        "alien suit host"
       ]
     },
     {
@@ -716,7 +716,7 @@
         "Sony",
         "Knull",
         "Eddie Brock",
-        "alien symbiote",
+        "alien suit host",
         "symbiotes",
         "Toxin",
         "horse",
@@ -760,7 +760,7 @@
         "Peter",
         "time travel",
         "2018",
-        "Ryan Reynolds' hero"
+        "Merc with a Mouth"
       ]
     },
     {
@@ -771,8 +771,8 @@
       "strict": false,
       "words": [
         "Marvel",
-        "adamantium claws",
-        "Ryan Reynolds' hero",
+        "clawed mutant",
+        "Merc with a Mouth",
         "TVA",
         "Hugh Jackman",
         "multiverse",
@@ -817,7 +817,7 @@
         "Magneto",
         "mutants",
         "2003",
-        "Professor X's school"
+        "mutant team"
       ]
     },
     {
@@ -836,7 +836,7 @@
         "Beast",
         "mutants",
         "2006",
-        "Professor X's school"
+        "mutant team"
       ]
     },
     {
@@ -872,9 +872,9 @@
         "Mystique",
         "Quicksilver",
         "1973",
-        "dystopian setting",
+        "altered timeline",
         "2014",
-        "Professor X's school"
+        "mutant team"
       ]
     },
     {
@@ -885,7 +885,7 @@
       "strict": false,
       "words": [
         "Marvel",
-        "ancient mutant villain",
+        "En Sabah Nur",
         "Egypt",
         "Magneto",
         "Psylocke",
@@ -905,7 +905,7 @@
       "words": [
         "Marvel",
         "Jean Grey",
-        "cosmic power surge",
+        "cosmic entity",
         "space mission",
         "Mystique",
         "Magneto",
@@ -942,7 +942,7 @@
       "strict": false,
       "words": [
         "Marvel",
-        "ageing Wolverine",
+        "Wolverine's farewell",
         "Laura",
         "Professor X",
         "X-23",
@@ -968,7 +968,7 @@
         "Doctor Doom",
         "Baxter Building",
         "cosmic rays",
-        "Jessica Alba",
+        "Ioan Gruffudd",
         "team"
       ]
     },
@@ -980,9 +980,9 @@
       "strict": false,
       "words": [
         "Marvel",
-        "Galactus's herald",
+        "the cosmic herald",
         "Galactus",
-        "superhero family team",
+        "the superhero team",
         "Doom",
         "wedding",
         "cosmic",
@@ -1007,7 +1007,7 @@
         "Galactus",
         "Shalla-Bal",
         "2025",
-        "superhero household"
+        "the super-powered family"
       ]
     },
     {
@@ -1132,8 +1132,8 @@
       "strict": false,
       "words": [
         "DC",
-        "Henry Cavill's hero",
-        "Ben Affleck's hero",
+        "Clark Kent",
+        "Bruce Wayne",
         "Wonder Woman",
         "Doomsday",
         "Lex Luthor",
@@ -1159,7 +1159,7 @@
         "Metropolis",
         "Henry Cavill",
         "2013",
-        "red cape hero"
+        "last son of Krypton"
       ]
     },
     {
@@ -1195,9 +1195,9 @@
         "Cyborg",
         "Flash",
         "Knightmare",
-        "HBO Max release",
+        "director's cut",
         "2021",
-        "superhero team-up"
+        "the DC supergroup"
       ]
     },
     {
@@ -1235,7 +1235,7 @@
         "Steve Trevor",
         "gold armour",
         "2020",
-        "Gal Gadot's hero"
+        "Gal Gadot"
       ]
     },
     {
@@ -1272,7 +1272,7 @@
         "Atlanna",
         "underwater",
         "2023",
-        "Jason Momoa's hero",
+        "Jason Momoa",
         "sequel"
       ]
     },
@@ -1310,7 +1310,7 @@
         "dragon",
         "foster family",
         "2023",
-        "Zachary Levi's hero",
+        "Zachary Levi",
         "sequel"
       ]
     },
@@ -1387,7 +1387,7 @@
         "alien armour",
         "2023",
         "Khaji-Da",
-        "Latino superhero debut"
+        "the scarab-powered hero"
       ]
     },
     {
@@ -1406,7 +1406,7 @@
         "Atom Smasher",
         "JSA",
         "2022",
-        "ancient champion"
+        "the ancient champion"
       ]
     },
     {
@@ -1442,7 +1442,7 @@
         "Krypto",
         "Lex Luthor",
         "Metropolis",
-        "brand new DCU",
+        "franchise reboot",
         "Daily Planet",
         "Man of Steel"
       ]
@@ -1455,7 +1455,7 @@
       "strict": false,
       "words": [
         "DC",
-        "plastic brick world",
+        "building brick toys",
         "Will Arnett",
         "Joker",
         "Gotham",
@@ -1478,7 +1478,7 @@
         "Wyldstyle",
         "Lord Business",
         "Everything Is Awesome",
-        "plastic brick world",
+        "building brick toys",
         "Batman",
         "2014",
         "animation",
@@ -1501,7 +1501,7 @@
         "Quidditch",
         "Hagrid",
         "2001",
-        "magical artifact"
+        "Flamel's creation"
       ]
     },
     {
@@ -1520,7 +1520,7 @@
         "flying car",
         "2002",
         "The Boy Who Lived",
-        "underground lair"
+        "secret room"
       ]
     },
     {
@@ -1558,7 +1558,7 @@
         "Voldemort",
         "2005",
         "The Boy Who Lived",
-        "four magical tasks"
+        "magical cup"
       ]
     },
     {
@@ -1596,7 +1596,7 @@
         "Dumbledore",
         "2009",
         "The Boy Who Lived",
-        "mysterious textbook owner"
+        "Snape's secret identity"
       ]
     },
     {
@@ -1614,8 +1614,8 @@
         "Godric's Hollow",
         "The Boy Who Lived",
         "2010",
-        "three magical objects",
-        "first half of finale"
+        "three mythical objects",
+        "opening chapter"
       ]
     },
     {
@@ -1633,7 +1633,7 @@
         "Voldemort",
         "The Boy Who Lived",
         "2011",
-        "three magical objects",
+        "three mythical objects",
         "finale"
       ]
     },
@@ -1686,7 +1686,7 @@
         "District 13",
         "President Coin",
         "Peeta",
-        "rebel symbol pin",
+        "the rebel symbol",
         "rebellion",
         "propaganda",
         "2014",
@@ -1766,7 +1766,7 @@
         "Grievers",
         "WCKD",
         "2014",
-        "stone walls",
+        "labyrinth",
         "dystopia"
       ]
     },
@@ -1781,7 +1781,7 @@
         "Brenda",
         "Jorge",
         "WCKD",
-        "burned wasteland",
+        "burnt wasteland",
         "Cranks",
         "2015",
         "maze",
@@ -1910,7 +1910,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "animatronic bear mascot",
+        "the bear mascot",
         "Mike Schmidt",
         "Abby",
         "animatronics",
@@ -1929,10 +1929,10 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "SEGA mascot",
+        "Sega's mascot",
         "Dr Robotnik",
         "Tom Wachowski",
-        "fastest thing alive",
+        "spiky blue hero",
         "rings",
         "Green Hills",
         "Jim Carrey",
@@ -1948,7 +1948,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "SEGA mascot",
+        "Sega's mascot",
         "Tails",
         "Knuckles",
         "Master Emerald",
@@ -1967,7 +1967,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "SEGA mascot",
+        "Sega's mascot",
         "Shadow",
         "Gerald Robotnik",
         "Maria",
@@ -1976,7 +1976,7 @@
         "Jim Carrey",
         "2024",
         "video game",
-        "trio of heroes"
+        "the hero trio"
       ]
     },
     {
@@ -1986,7 +1986,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "video game plumber",
+        "the plumber hero",
         "Luigi",
         "Peach",
         "Bowser",
@@ -2011,10 +2011,10 @@
         "Mewtwo",
         "Lucy Stevens",
         "Mr Mime",
-        "video game creatures",
+        "the video game franchise",
         "2019",
         "Ryan Reynolds",
-        "mystery-solving"
+        "fedora-wearing sleuth"
       ]
     },
     {
@@ -2032,7 +2032,7 @@
         "magical board game",
         "avatars",
         "2017",
-        "deadly rainforest",
+        "tropical wilderness",
         "reboot"
       ]
     },
@@ -2065,12 +2065,12 @@
         "Jack Sparrow",
         "Will Turner",
         "Elizabeth Swann",
-        "Barbossa's ship",
+        "the ghostly galleon",
         "Barbossa",
-        "ancient medallion treasure",
+        "ancient treasure",
         "Aztec",
         "2003",
-        "high seas crew",
+        "swashbucklers",
         "rum"
       ]
     },
@@ -2089,8 +2089,8 @@
         "Elizabeth Swann",
         "heart",
         "2006",
-        "high seas crew",
-        "locked wooden box"
+        "swashbucklers",
+        "wooden box"
       ]
     },
     {
@@ -2107,7 +2107,7 @@
         "Jack Sparrow",
         "Beckett",
         "2007",
-        "high seas crew",
+        "swashbucklers",
         "maelstrom",
         "sequel"
       ]
@@ -2126,7 +2126,7 @@
         "mermaids",
         "Penelope Cruz",
         "2011",
-        "high seas crew",
+        "swashbucklers",
         "Barbossa",
         "sequel"
       ]
@@ -2145,7 +2145,7 @@
         "Poseidon's Trident",
         "Jack Sparrow",
         "2017",
-        "high seas crew",
+        "swashbucklers",
         "Barbossa",
         "sequel"
       ]
@@ -2163,7 +2163,7 @@
         "Legolas",
         "Gimli",
         "Mordor",
-        "cursed golden band",
+        "the golden band",
         "Shire",
         "2001",
         "Middle-earth"
@@ -2233,7 +2233,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "Benedict Cumberbatch's voice role",
+        "the fearsome drake",
         "Lake-town",
         "Mirkwood",
         "Bilbo",
@@ -2257,11 +2257,11 @@
         "Azog",
         "Dale",
         "Bilbo",
-        "multiple warring forces",
+        "warring factions",
         "Smaug",
         "2014",
         "Middle-earth",
-        "final confrontation"
+        "final conflict"
       ]
     },
     {
@@ -2280,7 +2280,7 @@
         "Jakku",
         "2015",
         "lightsaber",
-        "galaxy far, far away"
+        "a galaxy far, far away"
       ]
     },
     {
@@ -2298,8 +2298,8 @@
         "Porgs",
         "Resistance",
         "2017",
-        "ancient order of knights",
-        "galaxy far, far away"
+        "lightsaber knights",
+        "a galaxy far, far away"
       ]
     },
     {
@@ -2317,7 +2317,7 @@
         "Resistance",
         "Sith",
         "2019",
-        "galaxy far, far away",
+        "a galaxy far, far away",
         "sequel trilogy"
       ]
     },
@@ -2330,13 +2330,13 @@
       "words": [
         "Jyn Erso",
         "Cassian Andor",
-        "secret weapon blueprints",
+        "the stolen schematics",
         "Scarif",
         "K-2SO",
         "Darth Vader",
         "Rebellion",
         "2016",
-        "galaxy far, far away",
+        "a galaxy far, far away",
         "prequel"
       ]
     },
@@ -2347,14 +2347,14 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "Alden Ehrenreich's role",
+        "the charming rogue",
         "Chewbacca",
         "Lando Calrissian",
         "Millennium Falcon",
         "Kessel Run",
         "Qi'ra",
         "2018",
-        "galaxy far, far away",
+        "a galaxy far, far away",
         "origin",
         "smuggler"
       ]
@@ -2374,7 +2374,7 @@
         "Podracing",
         "Jar Jar Binks",
         "1999",
-        "galaxy far, far away",
+        "a galaxy far, far away",
         "prequel"
       ]
     },
@@ -2393,7 +2393,7 @@
         "clone army",
         "Obi-Wan",
         "2002",
-        "galaxy far, far away",
+        "a galaxy far, far away",
         "prequel"
       ]
     },
@@ -2412,7 +2412,7 @@
         "Padmé",
         "Obi-Wan",
         "2005",
-        "galaxy far, far away",
+        "a galaxy far, far away",
         "prequel"
       ]
     },
@@ -2444,12 +2444,12 @@
       "words": [
         "Optimus Prime",
         "Sam Witwicky",
-        "ancient evil mastermind",
+        "the ancient Decepticon founder",
         "Devastator",
         "Egypt",
         "Decepticons",
         "2009",
-        "robots in disguise",
+        "alien robots",
         "robots",
         "sequel"
       ]
@@ -2461,7 +2461,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "yellow Autobot scout",
+        "the yellow Autobot",
         "Charlie Watson",
         "Cybertron",
         "Sector 7",
@@ -2487,7 +2487,7 @@
         "Noah Diaz",
         "Mirage",
         "2023",
-        "robots in disguise",
+        "alien robots",
         "beast mode",
         "Optimus Prime"
       ]
@@ -2508,7 +2508,7 @@
         "Jeff Goldblum",
         "1993",
         "Steven Spielberg",
-        "island attraction"
+        "the dinosaur resort"
       ]
     },
     {
@@ -2603,7 +2603,7 @@
         "Payakan",
         "2022",
         "tulkun",
-        "ocean clan life"
+        "the ocean world"
       ]
     },
     {
@@ -2670,7 +2670,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "1954 security hearing",
+        "father of the atomic bomb",
         "Christopher Nolan",
         "Manhattan Project",
         "Cillian Murphy",
@@ -2689,11 +2689,11 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "pink plastic utopia",
+        "the plastic utopia",
         "Ken",
         "Margot Robbie",
         "Ryan Gosling",
-        "Kate McKinnon's role",
+        "the discontinued doll",
         "Gloria",
         "Mattel",
         "2023",
@@ -2746,7 +2746,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "ocean voyager princess",
+        "the ocean-chosen voyager",
         "Maui",
         "Te Fiti",
         "Pua",
@@ -2849,7 +2849,7 @@
         "To infinity and beyond",
         "1995",
         "Pixar",
-        "plastic playthings",
+        "playthings",
         "animation"
       ]
     },
@@ -2864,11 +2864,11 @@
         "Buzz",
         "Jessie",
         "Stinky Pete",
-        "collector's shop heist",
+        "the collectibles shop",
         "Andy",
         "1999",
         "Pixar",
-        "plastic playthings",
+        "playthings",
         "sequel"
       ]
     },
@@ -2888,7 +2888,7 @@
         "incinerator",
         "2010",
         "Pixar",
-        "plastic playthings"
+        "playthings"
       ]
     },
     {
@@ -2907,7 +2907,7 @@
         "antique shop",
         "2019",
         "Pixar",
-        "plastic playthings"
+        "playthings"
       ]
     },
     {
@@ -2918,7 +2918,7 @@
       "strict": false,
       "words": [
         "Marlin",
-        "Marlin's missing son",
+        "the missing son",
         "Dory",
         "Bruce",
         "Sydney",
@@ -2936,7 +2936,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "forgetful blue tang",
+        "the forgetful blue fish",
         "Marlin",
         "Nemo",
         "Hank",
@@ -3012,7 +3012,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "swamp-dwelling hero",
+        "the swamp-dwelling ogre",
         "Donkey",
         "Fiona",
         "Lord Farquaad",
@@ -3031,7 +3031,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "swamp-dwelling hero",
+        "the swamp-dwelling ogre",
         "Donkey",
         "Fiona",
         "Fairy Godmother",
@@ -3078,7 +3078,7 @@
         "2011",
         "DreamWorks",
         "sequel",
-        "martial arts fighting style"
+        "martial arts"
       ]
     },
     {
@@ -3091,13 +3091,13 @@
         "Po",
         "Kai",
         "Li Shan",
-        "hidden valley home",
+        "a hidden village",
         "chi",
         "Oogway",
         "2016",
         "DreamWorks",
         "sequel",
-        "martial arts fighting style"
+        "martial arts"
       ]
     },
     {
@@ -3115,7 +3115,7 @@
         "2024",
         "DreamWorks",
         "sequel",
-        "martial arts fighting style",
+        "martial arts",
         "Dragon Warrior"
       ]
     },
@@ -3135,7 +3135,7 @@
         "Stoick",
         "2010",
         "DreamWorks",
-        "winged fire-breathers"
+        "giant winged reptiles"
       ]
     },
     {
@@ -3154,7 +3154,7 @@
         "2014",
         "DreamWorks",
         "sequel",
-        "winged fire-breathers"
+        "giant winged reptiles"
       ]
     },
     {
@@ -3168,12 +3168,12 @@
         "Toothless",
         "Light Fury",
         "Grimmel",
-        "secret utopia below the clouds",
+        "the uncharted sanctuary",
         "Berk",
         "2019",
         "DreamWorks",
         "sequel",
-        "winged fire-breathers"
+        "giant winged reptiles"
       ]
     },
     {
@@ -3259,7 +3259,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "future supervillain boss",
+        "the future supervillain",
         "Wild Knuckles",
         "Vicious 6",
         "yellow henchmen",
@@ -3301,7 +3301,7 @@
         "Brightbill",
         "Fink",
         "island",
-        "stranded android",
+        "the stranded machine",
         "geese",
         "2024",
         "DreamWorks",
@@ -3335,7 +3335,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "street urchin hero",
+        "the street urchin hero",
         "Jasmine",
         "Genie",
         "Jafar",
@@ -3355,7 +3355,7 @@
       "strict": false,
       "words": [
         "Belle",
-        "cursed prince",
+        "the cursed prince",
         "Gaston",
         "Lumiere",
         "Cogsworth",
@@ -3373,7 +3373,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "disguised warrior daughter",
+        "the disguised warrior daughter",
         "Mushu",
         "Shan Yu",
         "Li Shang",
@@ -3430,7 +3430,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "big-fisted arcade character",
+        "the game's bad guy",
         "Vanellope",
         "Fix-It Felix",
         "Sugar Rush",
@@ -3468,8 +3468,8 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "lonely Hawaiian girl",
-        "blue alien experiment",
+        "the lonely island girl",
+        "the blue alien creature",
         "Experiment 626",
         "Nani",
         "Jumba",
@@ -3491,7 +3491,7 @@
         "Sally",
         "Oogie Boogie",
         "Halloween Town",
-        "rival holiday world",
+        "the snowy holiday realm",
         "Tim Burton",
         "1993",
         "stop motion",
@@ -3506,7 +3506,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "curious young heroine",
+        "the curious young girl",
         "Other Mother",
         "button eyes",
         "Wybie",
@@ -3582,7 +3582,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "cave-dwelling grump",
+        "the grumpy green recluse",
         "Whoville",
         "Cindy Lou Who",
         "Max",
@@ -3848,7 +3848,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "the King himself",
+        "the King of Rock and Roll",
         "Austin Butler",
         "Colonel Tom Parker",
         "Baz Luhrmann",
@@ -3908,7 +3908,7 @@
         "Benoit Blanc",
         "Miles Bron",
         "private island",
-        "detective puzzle",
+        "a tangled murder plot",
         "Daniel Craig",
         "Janelle Monáe",
         "2022",
@@ -3952,7 +3952,7 @@
         "2009",
         "detective",
         "London",
-        "Baker Street resident"
+        "Baker Street's detective"
       ]
     },
     {
@@ -3962,7 +3962,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "man with no past",
+        "the agent who forgot himself",
         "Matt Damon",
         "amnesia",
         "Treadstone",
@@ -4000,7 +4000,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "legendary Navy aviator",
+        "the veteran pilot's call sign",
         "Rooster",
         "Hangman",
         "Iceman",
@@ -4066,7 +4066,7 @@
         "2023",
         "cars",
         "family",
-        "street racing franchise"
+        "the racing franchise"
       ]
     },
     {
@@ -4076,12 +4076,12 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "tinnitus-suffering lead",
+        "the young wheelman",
         "Ansel Elgort",
         "Debora",
         "Doc",
         "Edgar Wright",
-        "music-synced wheelman",
+        "the music-synced escape expert",
         "music",
         "2017",
         "heist",
@@ -4114,7 +4114,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "Keanu Reeves' hero",
+        "the legendary hitman",
         "Donnie Yen",
         "Caine",
         "Osaka",
@@ -4342,7 +4342,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "pub-crawling hero",
+        "the reluctant zombie fighter",
         "Ed",
         "Liz",
         "Winchester",
@@ -4437,7 +4437,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "man who doesn't know he's filmed",
+        "the unaware TV star",
         "Jim Carrey",
         "Christof",
         "Seahaven",
@@ -4458,7 +4458,7 @@
       "words": [
         "Andy Dufresne",
         "Red",
-        "fictional Maine prison",
+        "the fictional state prison",
         "prison",
         "Morgan Freeman",
         "Tim Robbins",
@@ -4475,10 +4475,10 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "slow-witted Alabama man",
+        "the slow-witted narrator",
         "Jenny",
         "Bubba",
-        "Stupid is as stupid does",
+        "the famous cross-country jog",
         "chocolates",
         "Vietnam",
         "Tom Hanks",
@@ -4596,7 +4596,7 @@
         "dance",
         "horror",
         "2022",
-        "uncanny valley doll",
+        "the murderous AI companion",
         "toy",
         "android"
       ]
@@ -4665,7 +4665,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "young chocolatier dreamer",
+        "the eccentric chocolatier",
         "Timothée Chalamet",
         "Oompa Loompa",
         "Noodle",
@@ -4685,14 +4685,14 @@
       "strict": false,
       "words": [
         "Willy Wonka",
-        "poor golden-ticket winner",
+        "the poor golden-ticket winner",
         "Golden Tickets",
         "Oompa Loompas",
         "Veruca Salt",
         "Augustus Gloop",
         "2005",
         "Tim Burton",
-        "mysterious candy empire",
+        "the mysterious sweet empire",
         "Johnny Depp"
       ]
     },
@@ -4746,10 +4746,10 @@
         "Susan",
         "Peter",
         "Aslan",
-        "icy queen villain",
-        "magical closet portal",
+        "the icy queen villain",
+        "the magical cabinet",
         "2005",
-        "snow-covered fantasy realm",
+        "the snowy magical realm",
         "Turkish delight"
       ]
     },
@@ -4760,7 +4760,7 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "demigod son of Poseidon",
+        "the young demigod hero",
         "Annabeth",
         "Grover",
         "Poseidon",
@@ -4769,7 +4769,7 @@
         "Medusa",
         "2010",
         "Greek mythology",
-        "Zeus's stolen weapon"
+        "the master bolt theft"
       ]
     },
     {
@@ -4779,10 +4779,10 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "bank teller NPC",
+        "the background character",
         "Ryan Reynolds",
         "NPC",
-        "sandbox game city",
+        "the sandbox game city",
         "Millie",
         "Keys",
         "Taika Waititi",
@@ -4802,7 +4802,7 @@
         "Mr Miyagi",
         "Cobra Kai",
         "wax on wax off",
-        "original Cobra Kai film",
+        "the original 80s classic",
         "martial arts training",
         "Ralph Macchio",
         "tournament",
@@ -4817,10 +4817,10 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "Rocky's protégé",
+        "the legendary boxer's son",
         "Rocky Balboa",
         "Michael B Jordan",
-        "the late boxing champion father",
+        "Rocky's late rival",
         "boxing",
         "Philadelphia",
         "2015",
@@ -4861,7 +4861,7 @@
         "Riley Poole",
         "Abigail Chase",
         "2004",
-        "historical clue hunt",
+        "a historical quest",
         "Knights Templar",
         "history",
         "map"
@@ -4912,11 +4912,11 @@
       "aliases": [],
       "strict": false,
       "words": [
-        "daydreaming photo editor",
+        "the daydreaming photo editor",
         "Ben Stiller",
         "Greenland",
         "Iceland",
-        "missing photo negative",
+        "a famous photo publication",
         "2013",
         "daydream",
         "adventure",
@@ -4956,7 +4956,7 @@
         "Ralph Fiennes",
         "Wes Anderson",
         "2014",
-        "fictional mountain resort",
+        "the pink establishment",
         "painting",
         "pink",
         "comedy"

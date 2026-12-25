@@ -397,6 +397,19 @@ than trusting the summary at face value (still 135 flagged, unchanged).
 Relaunched with an explicit instruction to perform the edits itself rather
 than delegate further, which then worked and was independently re-verified.
 
+A second, unexpected copy of this same confusion followed: the first
+(delegating) agent's own spawned sub-agent eventually finished on its own
+and genuinely fixed `films.json` — that result arrived, was verified
+(0/261 errors) and committed. The explicitly-relaunched retry agent then
+*also* finished independently afterwards, found the file already changed
+from what it had captured as "before," discarded that and reapplied its
+own from-scratch replacements for the same 135 puzzles. Both versions were
+fully valid; kept the later one (also 0/261 errors, structurally verified
+against the original 126 untouched puzzles) rather than reverting, since
+there was no quality reason to prefer one over the other. Net effect: two
+genuine, independent passes happened on the same file by accident, not one
+broken pass — no content was lost either way.
+
 ## Version 1 scope — complete
 
 All of design.md section 1's "in version 1" list is built: solo play, JSON
