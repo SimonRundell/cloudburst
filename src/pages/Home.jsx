@@ -70,10 +70,6 @@ export default function Home() {
           ))}
         </div>
       )}
-
-      <p>
-        <Link to="/editor">Open the puzzle editor</Link>
-      </p>
     </div>
   );
 }
