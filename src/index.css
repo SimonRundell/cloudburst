@@ -27,6 +27,8 @@
   --colour-border: #15130f;
   --colour-focus: #1f5fbf;
   --colour-icon-muted: #888888;
+  --colour-btn-bg: #ffd400;
+  --colour-btn-bg-hover: #e0bb00;
 
   /* Poster colour blocks, cycled for pack cards and similar groups */
   --colour-block-1: #b03d1d;
@@ -238,8 +240,8 @@ textarea {
   padding: var(--space-2) var(--space-6);
   border: var(--border-width) solid var(--colour-text);
   border-radius: var(--radius-md);
-  background: var(--colour-primary);
-  color: var(--colour-primary-ink);
+  background: var(--colour-btn-bg);
+  color: var(--colour-text);
   font-weight: bold;
   cursor: pointer;
   box-shadow: var(--shadow-sm);
@@ -247,7 +249,7 @@ textarea {
 }
 
 .btn:hover {
-  background: var(--colour-primary-hover);
+  background: var(--colour-btn-bg-hover);
   transform: translate(-1px, -1px);
   box-shadow: var(--shadow-md);
 }
@@ -740,8 +742,8 @@ kbd {
   padding: var(--space-2) var(--space-6);
   border: var(--border-width) solid var(--colour-text);
   border-radius: var(--radius-md);
-  background: var(--colour-primary);
-  color: var(--colour-primary-ink);
+  background: var(--colour-btn-bg);
+  color: var(--colour-text);
   font-weight: bold;
   font-family: inherit;
   font-size: inherit;
@@ -751,7 +753,7 @@ kbd {
 }
 
 .file-input::file-selector-button:hover {
-  background: var(--colour-primary-hover);
+  background: var(--colour-btn-bg-hover);
   transform: translate(-1px, -1px);
   box-shadow: var(--shadow-md);
 }
